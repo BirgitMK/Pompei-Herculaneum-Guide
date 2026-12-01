@@ -1,252 +1,905 @@
 {
-  "version": 1,
-  "languages": ["de", "en"],
-  "sites": {
-    "pompeii": {
-      "name": { "de": "Pompeji", "en": "Pompeii" },
-      "center": [40.7495, 14.4880],
-      "zoom": 16
-    },
-    "herculaneum": {
-      "name": { "de": "Herculaneum", "en": "Herculaneum" },
-      "center": [40.8059, 14.3479],
-      "zoom": 18
-    }
+ "version": 2,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "sites": {
+  "pompeii": {
+   "name": {
+    "de": "Pompeji",
+    "en": "Pompeii"
+   },
+   "center": [
+    40.7495,
+    14.488
+   ],
+   "zoom": 16
   },
-  "stops": [
-    {
-      "id": "pompeii-porta-marina",
-      "site": "pompeii",
-      "address": "Porta Marina",
-      "coords": [40.7484, 14.4826],
-      "coordsVerified": false,
-      "radius": 25,
-      "images": [],
-      "title": { "de": "Porta Marina", "en": "Porta Marina" },
-      "orientation": {
-        "de": "Das Stadttor am Haupteingang. Die steile, gepflasterte Rampe führt hinauf in die Stadt.",
-        "en": "The city gate at the main entrance. The steep paved ramp leads up into the town."
-      },
-      "text": {
-        "de": "Die Porta Marina öffnete sich nach Westen, zum Meer hin, das in der Antike deutlich näher lag als heute. Das Tor hat zwei Durchgänge: einen schmalen für Fußgänger und einen breiteren für Lasttiere. Wagen kamen die steile Rampe kaum hinauf, der Warenverkehr lief über andere Tore. Wer hier eintritt, geht denselben Weg wie die Händler, die vom Hafen an der Sarno-Mündung in die Stadt kamen.",
-        "en": "Porta Marina opened to the west, towards the sea, which lay much closer in antiquity than it does today. The gate has two passages: a narrow one for pedestrians and a wider one for pack animals. Carts could barely climb the steep ramp, so wheeled traffic used other gates. Walking in here, you follow the route of traders coming up from the harbour at the mouth of the Sarno."
-      }
-    },
-    {
-      "id": "pompeii-basilica",
-      "site": "pompeii",
-      "address": "VIII 1",
-      "coords": [40.7487, 14.4843],
-      "coordsVerified": false,
-      "radius": 25,
-      "images": [],
-      "title": { "de": "Basilika", "en": "Basilica" },
-      "orientation": {
-        "de": "Rechts der Straße zum Forum, kurz vor dem Platz: ein großer Saal mit Stümpfen mächtiger Ziegelsäulen.",
-        "en": "On the right of the street leading to the Forum, just before the square: a large hall with the stumps of massive brick columns."
-      },
-      "text": {
-        "de": "Die Basilika entstand im späten 2. Jahrhundert v. Chr. und gehört zu den ältesten bekannten Bauten dieses Typs. Hier wurde Recht gesprochen und Handel getrieben. Am hinteren Ende sieht man das erhöhte Tribunal, auf dem die Magistrate saßen. Die Säulen bestehen aus keilförmig gemauerten Ziegeln, die ursprünglich verputzt waren und wie Marmor wirken sollten.",
-        "en": "The Basilica was built in the late 2nd century BC and is among the oldest known buildings of its type. It served as a law court and a place of business. At the far end is the raised tribunal where the magistrates sat. The columns are built from wedge-shaped bricks, originally plastered to look like marble."
-      }
-    },
-    {
-      "id": "pompeii-temple-apollo",
-      "site": "pompeii",
-      "address": "VII 7, 32",
-      "coords": [40.7493, 14.4845],
-      "coordsVerified": false,
-      "radius": 22,
-      "images": [],
-      "title": { "de": "Apollontempel", "en": "Temple of Apollo" },
-      "orientation": {
-        "de": "Westlich des Forums, hinter einer Mauer: ein Tempel auf hohem Podium im Säulenhof, davor die Bronzestatue Apolls als Bogenschütze.",
-        "en": "West of the Forum, behind a wall: a temple on a high podium inside a colonnaded court, with a bronze statue of Apollo as an archer."
-      },
-      "text": {
-        "de": "Der Apollonkult gehört zu den ältesten in Pompeji, das Heiligtum reicht bis ins 6. Jahrhundert v. Chr. zurück. Die heutige Anlage stammt aus samnitischer Zeit und wurde später römisch umgestaltet. Die Bronzestatuen von Apollo und Diana sind Kopien, die Originale stehen im Archäologischen Nationalmuseum Neapel. Vor der Tempeltreppe steht der Altar, an dem geopfert wurde.",
-        "en": "The cult of Apollo is one of the oldest in Pompeii, with the sanctuary dating back to the 6th century BC. The present complex is Samnite and was later remodelled under Rome. The bronze statues of Apollo and Diana are copies; the originals are in the National Archaeological Museum in Naples. The altar for sacrifices stands in front of the temple steps."
-      }
-    },
-    {
-      "id": "pompeii-forum",
-      "site": "pompeii",
-      "address": "Forum",
-      "coords": [40.7490, 14.4849],
-      "coordsVerified": false,
-      "radius": 40,
-      "images": [],
-      "title": { "de": "Forum", "en": "Forum" },
-      "orientation": {
-        "de": "Der große, lang gestreckte Platz. Am Nordende der Jupitertempel, dahinter der Vesuv.",
-        "en": "The large, elongated square. The Temple of Jupiter stands at the north end, with Vesuvius behind it."
-      },
-      "text": {
-        "de": "Das Forum war das politische, religiöse und wirtschaftliche Zentrum der Stadt. Wagen waren hier ausgeschlossen, die Zugänge sind durch Stufen und Steine gesperrt. Die Blickachse ist bewusst inszeniert: Der Jupitertempel steht so, dass der Vesuv genau dahinter aufragt. Viele Gebäude ringsum waren beim Ausbruch 79 n. Chr. noch Baustellen, denn das Erdbeben von 62 oder 63 n. Chr. hatte schwere Schäden hinterlassen.",
-        "en": "The Forum was the political, religious and commercial centre of the city. Carts were kept out; the entrances are blocked by steps and stones. The sightline is deliberate: the Temple of Jupiter is placed so that Vesuvius rises directly behind it. Many surrounding buildings were still under repair in AD 79, after the earthquake of AD 62 or 63 had caused heavy damage."
-      }
-    },
-    {
-      "id": "pompeii-forum-granary",
-      "site": "pompeii",
-      "address": "VII 7, 29",
-      "coords": [40.7495, 14.4843],
-      "coordsVerified": false,
-      "radius": 18,
-      "images": [],
-      "title": { "de": "Granai del Foro", "en": "Forum Granary" },
-      "orientation": {
-        "de": "An der Westseite des Forums, ein offener Bau mit Gittern. Drinnen Regale mit Amphoren und Gipsabgüssen.",
-        "en": "On the west side of the Forum, an open building behind railings. Inside are shelves of amphorae and plaster casts."
-      },
-      "text": {
-        "de": "Ursprünglich wohl als Markthalle gedacht, dient der Bau heute als Depot für Funde. Am eindrücklichsten sind die Gipsabgüsse von Opfern des Ausbruchs. 1863 entwickelte Giuseppe Fiorelli das Verfahren: Die Körper hatten in der erhärteten Asche Hohlräume hinterlassen, die mit Gips ausgegossen wurden. So sind Haltung, Kleidung und manchmal Gesichtszüge erhalten.",
-        "en": "Probably intended as a market hall, the building now serves as a store for finds. Most striking are the plaster casts of victims of the eruption. Giuseppe Fiorelli developed the method in 1863: the bodies had left hollows in the hardened ash, which were filled with plaster. Posture, clothing and sometimes even facial features survive this way."
-      }
-    },
-    {
-      "id": "pompeii-lupanar",
-      "site": "pompeii",
-      "address": "VII 12, 18",
-      "coords": [40.7496, 14.4870],
-      "coordsVerified": false,
-      "radius": 15,
-      "images": [],
-      "title": { "de": "Lupanar", "en": "Lupanar" },
-      "orientation": {
-        "de": "An einer Straßenecke in einer schmalen Gasse, zweigeschossiges Haus. Oft eine Warteschlange vor der Tür.",
-        "en": "On a street corner in a narrow lane, a two-storey building. There is often a queue at the door."
-      },
-      "text": {
-        "de": "Das Lupanar ist das einzige eindeutig als Bordell gebaute Gebäude Pompejis. Im Erdgeschoss liegen fünf kleine Kammern mit gemauerten Betten. Über den Türen zeigen Fresken erotische Szenen, an den Wänden finden sich über hundert Graffiti von Besuchern. Die Frauen, die hier arbeiteten, waren meist Sklavinnen.",
-        "en": "The Lupanar is the only building in Pompeii clearly built as a brothel. The ground floor has five small rooms with masonry beds. Frescoes above the doors show erotic scenes, and the walls carry more than a hundred graffiti left by visitors. The women who worked here were mostly enslaved."
-      }
-    },
-    {
-      "id": "pompeii-stabian-baths",
-      "site": "pompeii",
-      "address": "VII 1, 8",
-      "coords": [40.7492, 14.4877],
-      "coordsVerified": false,
-      "radius": 30,
-      "images": [],
-      "title": { "de": "Stabianer Thermen", "en": "Stabian Baths" },
-      "orientation": {
-        "de": "An der Kreuzung der Via dell'Abbondanza mit der Via Stabiana. Eingang zu einem großen Hof mit Säulengang.",
-        "en": "At the crossroads of Via dell'Abbondanza and Via Stabiana. The entrance opens onto a large colonnaded courtyard."
-      },
-      "text": {
-        "de": "Die Stabianer Thermen sind die ältesten Bäder Pompejis, ihr Kern stammt aus dem 2. Jahrhundert v. Chr. Um die Palästra, den Sporthof, liegen getrennte Bereiche für Männer und Frauen mit Umkleide, Kaltbad, lauwarmem und heißem Raum. Beheizt wurde über Hohlböden und Wandkanäle, durch die heiße Luft aus dem Ofen strömte. Die Stuckdecken im Männerbad gehören zu den schönsten der Stadt.",
-        "en": "The Stabian Baths are the oldest baths in Pompeii, with a core dating from the 2nd century BC. Around the palaestra, the exercise yard, lie separate sections for men and women, each with changing room, cold, warm and hot rooms. Heating came from raised floors and wall channels carrying hot air from the furnace. The stucco vaults in the men's section are among the finest in the city."
-      }
-    },
-    {
-      "id": "pompeii-house-tragic-poet",
-      "site": "pompeii",
-      "address": "VI 8, 3",
-      "coords": [40.7508, 14.4839],
-      "coordsVerified": false,
-      "radius": 15,
-      "images": [],
-      "title": { "de": "Haus des Tragischen Dichters", "en": "House of the Tragic Poet" },
-      "orientation": {
-        "de": "Kleines Haus an einer Straßenecke nördlich des Forums. Am Eingang hinter Glas das Mosaik eines angeketteten Hundes.",
-        "en": "A small house on a corner north of the Forum. Behind glass at the entrance is the mosaic of a chained dog."
-      },
-      "text": {
-        "de": "Berühmt ist das Haus für das Mosaik am Eingang: ein schwarzer Hund mit der Inschrift CAVE CANEM, Vorsicht vor dem Hund. Seinen Namen verdankt es einem Mosaik, das eine Theaterprobe zeigt. Das Haus ist nicht groß, aber reich ausgemalt, mit Szenen aus der griechischen Mythologie. Edward Bulwer-Lytton machte es in seinem Roman ‚Die letzten Tage von Pompeji‘ zum Wohnhaus seines Helden Glaukos.",
-        "en": "The house is famous for the mosaic at its entrance: a black dog with the inscription CAVE CANEM, beware of the dog. Its name comes from a mosaic showing a theatre rehearsal. The house is not large but richly painted, with scenes from Greek mythology. Edward Bulwer-Lytton made it the home of his hero Glaucus in his novel The Last Days of Pompeii."
-      }
-    },
-    {
-      "id": "pompeii-house-faun",
-      "site": "pompeii",
-      "address": "VI 12, 2",
-      "coords": [40.7512, 14.4848],
-      "coordsVerified": false,
-      "radius": 35,
-      "images": [],
-      "title": { "de": "Casa del Fauno", "en": "House of the Faun" },
-      "orientation": {
-        "de": "An der Via della Fortuna. Im Atrium gleich hinter dem Eingang steht die kleine Bronzefigur eines tanzenden Fauns.",
-        "en": "On Via della Fortuna. A small bronze of a dancing faun stands in the atrium just inside the entrance."
-      },
-      "text": {
-        "de": "Mit rund 3.000 Quadratmetern ist die Casa del Fauno das größte Wohnhaus Pompejis und nimmt einen ganzen Häuserblock ein. Sie entstand im 2. Jahrhundert v. Chr. für eine sehr wohlhabende Familie. In einer Exedra lag das Alexandermosaik mit der Schlacht zwischen Alexander dem Großen und Dareios, aus über einer Million Steinchen. Das Original und der Faun sind in Neapel, vor Ort sieht man Kopien.",
-        "en": "At around 3,000 square metres, the House of the Faun is the largest house in Pompeii and fills an entire block. It was built in the 2nd century BC for a very wealthy family. An exedra held the Alexander Mosaic, showing the battle between Alexander the Great and Darius, made of over a million tesserae. The original and the faun are in Naples; copies are on site."
-      }
-    },
-    {
-      "id": "pompeii-house-vettii",
-      "site": "pompeii",
-      "address": "VI 15, 1",
-      "coords": [40.7521, 14.4848],
-      "coordsVerified": false,
-      "radius": 25,
-      "images": [],
-      "title": { "de": "Casa dei Vettii", "en": "House of the Vettii" },
-      "orientation": {
-        "de": "Im Norden der Stadt, am Vicolo dei Vettii. Im Eingang das Fresko eines Gottes, der seinen Phallus auf eine Waage legt.",
-        "en": "In the north of the town, on Vicolo dei Vettii. In the entrance is a fresco of a god weighing his phallus on a scale."
-      },
-      "text": {
-        "de": "Das Haus gehörte zwei Brüdern, Aulus Vettius Restitutus und Aulus Vettius Conviva, ehemaligen Sklaven, die als Händler reich geworden waren. Ihre Ausmalung im Vierten Stil gehört zum Besten, was Pompeji bietet, darunter ein Fries mit Eroten bei der Arbeit als Winzer, Goldschmiede und Parfümhersteller. Das Fresko des Priapus am Eingang sollte Wohlstand sichern und Unglück abwehren. Nach langer Restaurierung ist das Haus seit 2023 wieder zugänglich.",
-        "en": "The house belonged to two brothers, Aulus Vettius Restitutus and Aulus Vettius Conviva, former slaves who had grown rich in trade. Its Fourth Style paintings are among the best in Pompeii, including a frieze of cupids working as vintners, goldsmiths and perfume makers. The fresco of Priapus at the entrance was meant to secure wealth and ward off misfortune. After a long restoration, the house reopened in 2023."
-      }
-    },
-    {
-      "id": "pompeii-large-theatre",
-      "site": "pompeii",
-      "address": "VIII 7, 20",
-      "coords": [40.7478, 14.4889],
-      "coordsVerified": false,
-      "radius": 35,
-      "images": [],
-      "title": { "de": "Großes Theater", "en": "Large Theatre" },
-      "orientation": {
-        "de": "Im Süden der Stadt, in den Hang gebaut. Von oben blickt man in das halbrunde Zuschauerrund, daneben liegt das kleinere, überdachte Odeion.",
-        "en": "In the south of the town, built into the slope. From the top you look into the semicircular auditorium; the smaller, once-roofed Odeion is next to it."
-      },
-      "text": {
-        "de": "Das Theater entstand im 2. Jahrhundert v. Chr. nach griechischem Vorbild und nutzt den natürlichen Hang. Es fasste rund 5.000 Zuschauer. In augusteischer Zeit ließ die Familie der Holconii es ausbauen und stiftete die Logen und Sitzreihen. Gespielt wurden Tragödien, Komödien und vor allem die beliebten Pantomimen.",
-        "en": "The theatre was built in the 2nd century BC on a Greek model, using the natural slope. It held around 5,000 spectators. Under Augustus the Holconius family paid for its enlargement, including boxes and rows of seats. It staged tragedies, comedies and above all the popular pantomimes."
-      }
-    },
-    {
-      "id": "pompeii-palaestra",
-      "site": "pompeii",
-      "address": "II 7",
-      "coords": [40.7505, 14.4937],
-      "coordsVerified": false,
-      "radius": 50,
-      "images": [],
-      "title": { "de": "Große Palästra", "en": "Great Palaestra" },
-      "orientation": {
-        "de": "Neben dem Amphitheater: ein riesiger, von Säulen umgebener Hof mit Platanenreihen und einem großen Becken in der Mitte.",
-        "en": "Next to the amphitheatre: a huge colonnaded courtyard with rows of plane trees and a large pool in the middle."
-      },
-      "text": {
-        "de": "Die Große Palästra entstand unter Augustus als Trainingsgelände, vor allem für die Jugend der Stadt. In der Mitte lag ein großes Schwimmbecken. Die Platanen sind neu gepflanzt, und zwar dort, wo Archäologen die Wurzelhohlräume der antiken Bäume gefunden haben. Im Hof starben beim Ausbruch zahlreiche Menschen auf der Flucht.",
-        "en": "The Great Palaestra was built under Augustus as a training ground, mainly for the city's young men. A large swimming pool lay at its centre. The plane trees are replanted exactly where archaeologists found the root cavities of the ancient trees. Many people died here while fleeing the eruption."
-      }
-    },
-    {
-      "id": "pompeii-amphitheatre",
-      "site": "pompeii",
-      "address": "II 6",
-      "coords": [40.7509, 14.4955],
-      "coordsVerified": false,
-      "radius": 50,
-      "images": [],
-      "title": { "de": "Amphitheater", "en": "Amphitheatre" },
-      "orientation": {
-        "de": "Am Ostrand der Stadt, an die Stadtmauer gebaut. Außen die Doppeltreppen, die zu den oberen Rängen führen.",
-        "en": "At the eastern edge of the town, built against the city wall. On the outside are the double staircases to the upper seats."
-      },
-      "text": {
-        "de": "Das Amphitheater wurde um 70 v. Chr. gebaut und ist das älteste erhaltene Steinamphitheater der Welt. Es fasste etwa 20.000 Zuschauer, mehr als Pompeji Einwohner hatte. Im Jahr 59 n. Chr. kam es hier zu einer Massenschlägerei zwischen Pompejanern und Besuchern aus Nuceria, mit Toten. Tacitus berichtet, dass der Senat daraufhin Spiele in Pompeji für zehn Jahre verbot.",
-        "en": "The amphitheatre was built around 70 BC and is the oldest surviving stone amphitheatre in the world. It held about 20,000 spectators, more than Pompeii had inhabitants. In AD 59 a riot broke out here between Pompeians and visitors from Nuceria, with deaths. Tacitus reports that the Senate then banned games in Pompeii for ten years."
-      }
-    }
-  ]
+  "herculaneum": {
+   "name": {
+    "de": "Herculaneum",
+    "en": "Herculaneum"
+   },
+   "center": [
+    40.8059,
+    14.3479
+   ],
+   "zoom": 18
+  }
+ },
+ "stops": [
+  {
+   "id": "pompeii-porta-marina",
+   "site": "pompeii",
+   "address": "Porta Marina",
+   "coords": [
+    40.7484,
+    14.4826
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [],
+   "title": {
+    "de": "Porta Marina",
+    "en": "Porta Marina"
+   },
+   "orientation": {
+    "de": "Das Stadttor am Haupteingang. Die steile, gepflasterte Rampe führt hinauf in die Stadt.",
+    "en": "The city gate at the main entrance. The steep paved ramp leads up into the town."
+   },
+   "text": {
+    "de": "Die Porta Marina öffnete sich nach Westen, zum Meer hin, das in der Antike deutlich näher lag als heute. Das Tor hat zwei Durchgänge: einen schmalen für Fußgänger und einen breiteren für Lasttiere. Wagen kamen die steile Rampe kaum hinauf, der Warenverkehr lief über andere Tore. Wer hier eintritt, geht denselben Weg wie die Händler, die vom Hafen an der Sarno-Mündung in die Stadt kamen.",
+    "en": "Porta Marina opened to the west, towards the sea, which lay much closer in antiquity than it does today. The gate has two passages: a narrow one for pedestrians and a wider one for pack animals. Carts could barely climb the steep ramp, so wheeled traffic used other gates. Walking in here, you follow the route of traders coming up from the harbour at the mouth of the Sarno."
+   }
+  },
+  {
+   "id": "pompeii-basilica",
+   "site": "pompeii",
+   "address": "VIII 1",
+   "coords": [
+    40.7487,
+    14.4843
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [],
+   "title": {
+    "de": "Basilika",
+    "en": "Basilica"
+   },
+   "orientation": {
+    "de": "Rechts der Straße zum Forum, kurz vor dem Platz: ein großer Saal mit Stümpfen mächtiger Ziegelsäulen.",
+    "en": "On the right of the street leading to the Forum, just before the square: a large hall with the stumps of massive brick columns."
+   },
+   "text": {
+    "de": "Die Basilika entstand im späten 2. Jahrhundert v. Chr. und gehört zu den ältesten bekannten Bauten dieses Typs. Hier wurde Recht gesprochen und Handel getrieben. Am hinteren Ende sieht man das erhöhte Tribunal, auf dem die Magistrate saßen. Die Säulen bestehen aus keilförmig gemauerten Ziegeln, die ursprünglich verputzt waren und wie Marmor wirken sollten.",
+    "en": "The Basilica was built in the late 2nd century BC and is among the oldest known buildings of its type. It served as a law court and a place of business. At the far end is the raised tribunal where the magistrates sat. The columns are built from wedge-shaped bricks, originally plastered to look like marble."
+   }
+  },
+  {
+   "id": "pompeii-temple-apollo",
+   "site": "pompeii",
+   "address": "VII 7, 32",
+   "coords": [
+    40.7493,
+    14.4845
+   ],
+   "coordsVerified": false,
+   "radius": 22,
+   "images": [],
+   "title": {
+    "de": "Apollontempel",
+    "en": "Temple of Apollo"
+   },
+   "orientation": {
+    "de": "Westlich des Forums, hinter einer Mauer: ein Tempel auf hohem Podium im Säulenhof, davor die Bronzestatue Apolls als Bogenschütze.",
+    "en": "West of the Forum, behind a wall: a temple on a high podium inside a colonnaded court, with a bronze statue of Apollo as an archer."
+   },
+   "text": {
+    "de": "Der Apollonkult gehört zu den ältesten in Pompeji, das Heiligtum reicht bis ins 6. Jahrhundert v. Chr. zurück. Die heutige Anlage stammt aus samnitischer Zeit und wurde später römisch umgestaltet. Die Bronzestatuen von Apollo und Diana sind Kopien, die Originale stehen im Archäologischen Nationalmuseum Neapel. Vor der Tempeltreppe steht der Altar, an dem geopfert wurde.",
+    "en": "The cult of Apollo is one of the oldest in Pompeii, with the sanctuary dating back to the 6th century BC. The present complex is Samnite and was later remodelled under Rome. The bronze statues of Apollo and Diana are copies; the originals are in the National Archaeological Museum in Naples. The altar for sacrifices stands in front of the temple steps."
+   }
+  },
+  {
+   "id": "pompeii-forum",
+   "site": "pompeii",
+   "address": "Forum",
+   "coords": [
+    40.749,
+    14.4849
+   ],
+   "coordsVerified": false,
+   "radius": 40,
+   "images": [],
+   "title": {
+    "de": "Forum",
+    "en": "Forum"
+   },
+   "orientation": {
+    "de": "Der große, lang gestreckte Platz. Am Nordende der Jupitertempel, dahinter der Vesuv.",
+    "en": "The large, elongated square. The Temple of Jupiter stands at the north end, with Vesuvius behind it."
+   },
+   "text": {
+    "de": "Das Forum war das politische, religiöse und wirtschaftliche Zentrum der Stadt. Wagen waren hier ausgeschlossen, die Zugänge sind durch Stufen und Steine gesperrt. Die Blickachse ist bewusst inszeniert: Der Jupitertempel steht so, dass der Vesuv genau dahinter aufragt. Viele Gebäude ringsum waren beim Ausbruch 79 n. Chr. noch Baustellen, denn das Erdbeben von 62 oder 63 n. Chr. hatte schwere Schäden hinterlassen.",
+    "en": "The Forum was the political, religious and commercial centre of the city. Carts were kept out; the entrances are blocked by steps and stones. The sightline is deliberate: the Temple of Jupiter is placed so that Vesuvius rises directly behind it. Many surrounding buildings were still under repair in AD 79, after the earthquake of AD 62 or 63 had caused heavy damage."
+   }
+  },
+  {
+   "id": "pompeii-forum-granary",
+   "site": "pompeii",
+   "address": "VII 7, 29",
+   "coords": [
+    40.7495,
+    14.4843
+   ],
+   "coordsVerified": false,
+   "radius": 18,
+   "images": [],
+   "title": {
+    "de": "Granai del Foro",
+    "en": "Forum Granary"
+   },
+   "orientation": {
+    "de": "An der Westseite des Forums, ein offener Bau mit Gittern. Drinnen Regale mit Amphoren und Gipsabgüssen.",
+    "en": "On the west side of the Forum, an open building behind railings. Inside are shelves of amphorae and plaster casts."
+   },
+   "text": {
+    "de": "Ursprünglich wohl als Markthalle gedacht, dient der Bau heute als Depot für Funde. Am eindrücklichsten sind die Gipsabgüsse von Opfern des Ausbruchs. 1863 entwickelte Giuseppe Fiorelli das Verfahren: Die Körper hatten in der erhärteten Asche Hohlräume hinterlassen, die mit Gips ausgegossen wurden. So sind Haltung, Kleidung und manchmal Gesichtszüge erhalten.",
+    "en": "Probably intended as a market hall, the building now serves as a store for finds. Most striking are the plaster casts of victims of the eruption. Giuseppe Fiorelli developed the method in 1863: the bodies had left hollows in the hardened ash, which were filled with plaster. Posture, clothing and sometimes even facial features survive this way."
+   }
+  },
+  {
+   "id": "pompeii-lupanar",
+   "site": "pompeii",
+   "address": "VII 12, 18",
+   "coords": [
+    40.7496,
+    14.487
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Lupanar",
+    "en": "Lupanar"
+   },
+   "orientation": {
+    "de": "An einer Straßenecke in einer schmalen Gasse, zweigeschossiges Haus. Oft eine Warteschlange vor der Tür.",
+    "en": "On a street corner in a narrow lane, a two-storey building. There is often a queue at the door."
+   },
+   "text": {
+    "de": "Das Lupanar ist das einzige eindeutig als Bordell gebaute Gebäude Pompejis. Im Erdgeschoss liegen fünf kleine Kammern mit gemauerten Betten. Über den Türen zeigen Fresken erotische Szenen, an den Wänden finden sich über hundert Graffiti von Besuchern. Die Frauen, die hier arbeiteten, waren meist Sklavinnen.",
+    "en": "The Lupanar is the only building in Pompeii clearly built as a brothel. The ground floor has five small rooms with masonry beds. Frescoes above the doors show erotic scenes, and the walls carry more than a hundred graffiti left by visitors. The women who worked here were mostly enslaved."
+   }
+  },
+  {
+   "id": "pompeii-stabian-baths",
+   "site": "pompeii",
+   "address": "VII 1, 8",
+   "coords": [
+    40.7492,
+    14.4877
+   ],
+   "coordsVerified": false,
+   "radius": 30,
+   "images": [],
+   "title": {
+    "de": "Stabianer Thermen",
+    "en": "Stabian Baths"
+   },
+   "orientation": {
+    "de": "An der Kreuzung der Via dell'Abbondanza mit der Via Stabiana. Eingang zu einem großen Hof mit Säulengang.",
+    "en": "At the crossroads of Via dell'Abbondanza and Via Stabiana. The entrance opens onto a large colonnaded courtyard."
+   },
+   "text": {
+    "de": "Die Stabianer Thermen sind die ältesten Bäder Pompejis, ihr Kern stammt aus dem 2. Jahrhundert v. Chr. Um die Palästra, den Sporthof, liegen getrennte Bereiche für Männer und Frauen mit Umkleide, Kaltbad, lauwarmem und heißem Raum. Beheizt wurde über Hohlböden und Wandkanäle, durch die heiße Luft aus dem Ofen strömte. Die Stuckdecken im Männerbad gehören zu den schönsten der Stadt.",
+    "en": "The Stabian Baths are the oldest baths in Pompeii, with a core dating from the 2nd century BC. Around the palaestra, the exercise yard, lie separate sections for men and women, each with changing room, cold, warm and hot rooms. Heating came from raised floors and wall channels carrying hot air from the furnace. The stucco vaults in the men's section are among the finest in the city."
+   }
+  },
+  {
+   "id": "pompeii-house-tragic-poet",
+   "site": "pompeii",
+   "address": "VI 8, 3",
+   "coords": [
+    40.7508,
+    14.4839
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Haus des Tragischen Dichters",
+    "en": "House of the Tragic Poet"
+   },
+   "orientation": {
+    "de": "Kleines Haus an einer Straßenecke nördlich des Forums. Am Eingang hinter Glas das Mosaik eines angeketteten Hundes.",
+    "en": "A small house on a corner north of the Forum. Behind glass at the entrance is the mosaic of a chained dog."
+   },
+   "text": {
+    "de": "Berühmt ist das Haus für das Mosaik am Eingang: ein schwarzer Hund mit der Inschrift CAVE CANEM, Vorsicht vor dem Hund. Seinen Namen verdankt es einem Mosaik, das eine Theaterprobe zeigt. Das Haus ist nicht groß, aber reich ausgemalt, mit Szenen aus der griechischen Mythologie. Edward Bulwer-Lytton machte es in seinem Roman ‚Die letzten Tage von Pompeji‘ zum Wohnhaus seines Helden Glaukos.",
+    "en": "The house is famous for the mosaic at its entrance: a black dog with the inscription CAVE CANEM, beware of the dog. Its name comes from a mosaic showing a theatre rehearsal. The house is not large but richly painted, with scenes from Greek mythology. Edward Bulwer-Lytton made it the home of his hero Glaucus in his novel The Last Days of Pompeii."
+   }
+  },
+  {
+   "id": "pompeii-house-faun",
+   "site": "pompeii",
+   "address": "VI 12, 2",
+   "coords": [
+    40.7512,
+    14.4848
+   ],
+   "coordsVerified": false,
+   "radius": 35,
+   "images": [],
+   "title": {
+    "de": "Casa del Fauno",
+    "en": "House of the Faun"
+   },
+   "orientation": {
+    "de": "An der Via della Fortuna. Im Atrium gleich hinter dem Eingang steht die kleine Bronzefigur eines tanzenden Fauns.",
+    "en": "On Via della Fortuna. A small bronze of a dancing faun stands in the atrium just inside the entrance."
+   },
+   "text": {
+    "de": "Mit rund 3.000 Quadratmetern ist die Casa del Fauno das größte Wohnhaus Pompejis und nimmt einen ganzen Häuserblock ein. Sie entstand im 2. Jahrhundert v. Chr. für eine sehr wohlhabende Familie. In einer Exedra lag das Alexandermosaik mit der Schlacht zwischen Alexander dem Großen und Dareios, aus über einer Million Steinchen. Das Original und der Faun sind in Neapel, vor Ort sieht man Kopien.",
+    "en": "At around 3,000 square metres, the House of the Faun is the largest house in Pompeii and fills an entire block. It was built in the 2nd century BC for a very wealthy family. An exedra held the Alexander Mosaic, showing the battle between Alexander the Great and Darius, made of over a million tesserae. The original and the faun are in Naples; copies are on site."
+   }
+  },
+  {
+   "id": "pompeii-house-vettii",
+   "site": "pompeii",
+   "address": "VI 15, 1",
+   "coords": [
+    40.7521,
+    14.4848
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [],
+   "title": {
+    "de": "Casa dei Vettii",
+    "en": "House of the Vettii"
+   },
+   "orientation": {
+    "de": "Im Norden der Stadt, am Vicolo dei Vettii. Im Eingang das Fresko eines Gottes, der seinen Phallus auf eine Waage legt.",
+    "en": "In the north of the town, on Vicolo dei Vettii. In the entrance is a fresco of a god weighing his phallus on a scale."
+   },
+   "text": {
+    "de": "Das Haus gehörte zwei Brüdern, Aulus Vettius Restitutus und Aulus Vettius Conviva, ehemaligen Sklaven, die als Händler reich geworden waren. Ihre Ausmalung im Vierten Stil gehört zum Besten, was Pompeji bietet, darunter ein Fries mit Eroten bei der Arbeit als Winzer, Goldschmiede und Parfümhersteller. Das Fresko des Priapus am Eingang sollte Wohlstand sichern und Unglück abwehren. Nach langer Restaurierung ist das Haus seit 2023 wieder zugänglich.",
+    "en": "The house belonged to two brothers, Aulus Vettius Restitutus and Aulus Vettius Conviva, former slaves who had grown rich in trade. Its Fourth Style paintings are among the best in Pompeii, including a frieze of cupids working as vintners, goldsmiths and perfume makers. The fresco of Priapus at the entrance was meant to secure wealth and ward off misfortune. After a long restoration, the house reopened in 2023."
+   }
+  },
+  {
+   "id": "pompeii-large-theatre",
+   "site": "pompeii",
+   "address": "VIII 7, 20",
+   "coords": [
+    40.7478,
+    14.4889
+   ],
+   "coordsVerified": false,
+   "radius": 35,
+   "images": [],
+   "title": {
+    "de": "Großes Theater",
+    "en": "Large Theatre"
+   },
+   "orientation": {
+    "de": "Im Süden der Stadt, in den Hang gebaut. Von oben blickt man in das halbrunde Zuschauerrund, daneben liegt das kleinere, überdachte Odeion.",
+    "en": "In the south of the town, built into the slope. From the top you look into the semicircular auditorium; the smaller, once-roofed Odeion is next to it."
+   },
+   "text": {
+    "de": "Das Theater entstand im 2. Jahrhundert v. Chr. nach griechischem Vorbild und nutzt den natürlichen Hang. Es fasste rund 5.000 Zuschauer. In augusteischer Zeit ließ die Familie der Holconii es ausbauen und stiftete die Logen und Sitzreihen. Gespielt wurden Tragödien, Komödien und vor allem die beliebten Pantomimen.",
+    "en": "The theatre was built in the 2nd century BC on a Greek model, using the natural slope. It held around 5,000 spectators. Under Augustus the Holconius family paid for its enlargement, including boxes and rows of seats. It staged tragedies, comedies and above all the popular pantomimes."
+   }
+  },
+  {
+   "id": "pompeii-palaestra",
+   "site": "pompeii",
+   "address": "II 7",
+   "coords": [
+    40.7505,
+    14.4937
+   ],
+   "coordsVerified": false,
+   "radius": 50,
+   "images": [],
+   "title": {
+    "de": "Große Palästra",
+    "en": "Great Palaestra"
+   },
+   "orientation": {
+    "de": "Neben dem Amphitheater: ein riesiger, von Säulen umgebener Hof mit Platanenreihen und einem großen Becken in der Mitte.",
+    "en": "Next to the amphitheatre: a huge colonnaded courtyard with rows of plane trees and a large pool in the middle."
+   },
+   "text": {
+    "de": "Die Große Palästra entstand unter Augustus als Trainingsgelände, vor allem für die Jugend der Stadt. In der Mitte lag ein großes Schwimmbecken. Die Platanen sind neu gepflanzt, und zwar dort, wo Archäologen die Wurzelhohlräume der antiken Bäume gefunden haben. Im Hof starben beim Ausbruch zahlreiche Menschen auf der Flucht.",
+    "en": "The Great Palaestra was built under Augustus as a training ground, mainly for the city's young men. A large swimming pool lay at its centre. The plane trees are replanted exactly where archaeologists found the root cavities of the ancient trees. Many people died here while fleeing the eruption."
+   }
+  },
+  {
+   "id": "pompeii-amphitheatre",
+   "site": "pompeii",
+   "address": "II 6",
+   "coords": [
+    40.7509,
+    14.4955
+   ],
+   "coordsVerified": false,
+   "radius": 50,
+   "images": [],
+   "title": {
+    "de": "Amphitheater",
+    "en": "Amphitheatre"
+   },
+   "orientation": {
+    "de": "Am Ostrand der Stadt, an die Stadtmauer gebaut. Außen die Doppeltreppen, die zu den oberen Rängen führen.",
+    "en": "At the eastern edge of the town, built against the city wall. On the outside are the double staircases to the upper seats."
+   },
+   "text": {
+    "de": "Das Amphitheater wurde um 70 v. Chr. gebaut und ist das älteste erhaltene Steinamphitheater der Welt. Es fasste etwa 20.000 Zuschauer, mehr als Pompeji Einwohner hatte. Im Jahr 59 n. Chr. kam es hier zu einer Massenschlägerei zwischen Pompejanern und Besuchern aus Nuceria, mit Toten. Tacitus berichtet, dass der Senat daraufhin Spiele in Pompeji für zehn Jahre verbot.",
+    "en": "The amphitheatre was built around 70 BC and is the oldest surviving stone amphitheatre in the world. It held about 20,000 spectators, more than Pompeii had inhabitants. In AD 59 a riot broke out here between Pompeians and visitors from Nuceria, with deaths. Tacitus reports that the Senate then banned games in Pompeii for ten years."
+   }
+  },
+  {
+   "id": "pompeii-villa-mysteries",
+   "site": "pompeii",
+   "address": "Villa dei Misteri",
+   "coords": [
+    40.7536,
+    14.4774
+   ],
+   "coordsVerified": false,
+   "radius": 40,
+   "images": [],
+   "title": {
+    "de": "Villa dei Misteri",
+    "en": "Villa of the Mysteries"
+   },
+   "orientation": {
+    "de": "Außerhalb der Stadtmauer, gut zehn Minuten zu Fuß hinter der Porta Ercolano. Der berühmte Saal mit dem roten Fries liegt im vorderen Teil der Villa.",
+    "en": "Outside the city wall, a good ten-minute walk beyond Porta Ercolano. The famous room with the red frieze is in the front part of the villa."
+   },
+   "text": {
+    "de": "Stellen Sie sich vor, Sie betreten diesen Raum als junge Frau, kurz vor der Hochzeit. Ringsum, in Lebensgröße, spielt sich ein Ritual ab: Eine Frau liest aus einer Schriftrolle vor, ein Silen spielt die Lyra, eine kniende Frau enthüllt einen verhüllten Gegenstand, eine geflügelte Gestalt hebt die Peitsche. In der Mitte lehnt Dionysos, der Gott des Weines und der Ekstase, im Schoß seiner Gefährtin.\n\nWas genau hier gezeigt wird, weiß niemand sicher. Die meisten deuten den Fries als Einweihung einer Frau in die Mysterien des Dionysos, manche als Vorbereitung einer Braut auf die Ehe. Gewiss ist nur: Kaum ein Raum der Antike wirkt so unmittelbar.",
+    "en": "Imagine entering this room as a young woman about to be married. All around you, life-size, a ritual unfolds: a woman reads from a scroll, a Silenus plays the lyre, a kneeling woman unveils a covered object, a winged figure raises a whip. At the centre, Dionysus, god of wine and ecstasy, reclines in the lap of his companion.\n\nNo one knows for certain what is shown here. Most read the frieze as a woman's initiation into the mysteries of Dionysus; some as a bride being prepared for marriage. What is certain is that few rooms from antiquity feel so immediate."
+   },
+   "more": {
+    "de": "Der Fries entstand um 60 v. Chr. im sogenannten Zweiten Stil, der Wände in illusionistische Architektur und große Figurenszenen verwandelt. Der tiefrote Hintergrund wurde mit Zinnober gemalt, einem teuren Pigment aus Quecksilbersulfid. Die Villa selbst war zuletzt ein Gutshof mit Weinpresse; die Prachträume stammen aus ihrer früheren Blütezeit. Ausgegraben wurde sie ab 1909, systematisch um 1930. Seit der Restaurierung 2015 leuchten die Farben wieder, nachdem frühere Wachsschichten entfernt wurden.",
+    "en": "The frieze dates from around 60 BC, in the so-called Second Style, which turns walls into illusionistic architecture and large figure scenes. The deep red background is cinnabar, an expensive mercury sulphide pigment. By AD 79 the villa was a working farm with a wine press; the grand rooms belong to an earlier, more glamorous phase. It was first dug in 1909 and systematically excavated around 1930. Since the 2015 restoration removed old wax coatings, the colours glow again."
+   }
+  },
+  {
+   "id": "pompeii-tombs-porta-ercolano",
+   "site": "pompeii",
+   "address": "Via dei Sepolcri",
+   "coords": [
+    40.7528,
+    14.48
+   ],
+   "coordsVerified": false,
+   "radius": 40,
+   "images": [],
+   "title": {
+    "de": "Gräberstraße vor der Porta Ercolano",
+    "en": "Street of Tombs at Porta Ercolano"
+   },
+   "orientation": {
+    "de": "Die Straße zwischen der Porta Ercolano und der Villa dei Misteri, gesäumt von Grabmälern, halbrunden Steinbänken und Altären.",
+    "en": "The road between Porta Ercolano and the Villa of the Mysteries, lined with tombs, semicircular stone benches and altars."
+   },
+   "text": {
+    "de": "Wer in Pompeji starb, wurde nicht in der Stadt begraben, sondern an den Straßen davor. Hier sollten die Toten gesehen werden. Reisende lasen im Vorbeigehen ihre Namen, und genau das war gewollt: Erinnert zu werden hieß, weiterzuleben.\n\nAchten Sie auf das Grab der Naevoleia Tyche. Sie war eine freigelassene Sklavin, die es zu Wohlstand gebracht hatte. Auf ihrem Grabmal ließ sie ein Schiff unter vollen Segeln darstellen und den Ehrensitz, der ihrem Mann zustand. Eine Frau, die einmal Besitz war, baute sich hier ein Denkmal, das jeder sehen musste.",
+    "en": "In Pompeii the dead were not buried inside the town but along the roads leading out of it. Here they were meant to be seen. Travellers read their names as they passed, and that was the point: to be remembered was to live on.\n\nLook for the tomb of Naevoleia Tyche. She was a freed slave who had become wealthy. On her monument she had a ship under full sail carved, and the seat of honour her husband was entitled to. A woman who had once been property built herself a memorial that everyone had to see."
+   },
+   "more": {
+    "de": "Die halbrunden Steinbänke, sogenannte scholae, gehören zu Gräbern verdienter Bürger, etwa der Priesterin Mamia. Sie luden Vorbeigehende ein, sich zu setzen, und hielten so den Namen der Verstorbenen im Gespräch. Viele Gräber tragen Inschriften, die Stiftungen, Ämter und Ehrungen aufzählen. Für Freigelassene wie Naevoleia Tyche war das Grabmal oft die einzige Möglichkeit, öffentlich sichtbar zu werden, da ihnen viele Ämter verschlossen blieben.",
+    "en": "The semicircular stone benches, known as scholae, belong to the tombs of distinguished citizens such as the priestess Mamia. They invited passers-by to sit, keeping the name of the dead in conversation. Many tombs carry inscriptions listing endowments, offices and honours. For freed slaves like Naevoleia Tyche, a tomb was often their only chance of public visibility, since many offices were closed to them."
+   }
+  },
+  {
+   "id": "pompeii-house-menander",
+   "site": "pompeii",
+   "address": "I 10, 4",
+   "coords": [
+    40.7484,
+    14.4886
+   ],
+   "coordsVerified": false,
+   "radius": 30,
+   "images": [],
+   "title": {
+    "de": "Casa del Menandro",
+    "en": "House of the Menander"
+   },
+   "orientation": {
+    "de": "Südlich der Via dell'Abbondanza, nicht weit vom Großen Theater. Im Säulengarten hinten rechts das Bildnis eines sitzenden Mannes mit Schriftrolle.",
+    "en": "South of Via dell'Abbondanza, not far from the Large Theatre. At the back right of the colonnaded garden is the portrait of a seated man with a scroll."
+   },
+   "text": {
+    "de": "Im Dezember 1930 stießen die Ausgräber im Keller dieses Hauses auf eine Holztruhe. Darin lagen, sorgfältig in Tuch gewickelt, 118 Gefäße aus Silber: Becher, Teller, Löffel, ein ganzes Tafelservice. Jemand hatte das Familiensilber hier verstaut, vielleicht während Umbauarbeiten, vielleicht in der Hoffnung, wiederzukommen.\n\nDas Haus gehörte zu den vornehmsten der Stadt. Seinen Namen hat es vom Bildnis des griechischen Komödiendichters Menander, das im Garten auf Sie blickt. Eine wohlhabende Familie zeigte so ihre Bildung: Man saß beim Essen unter den Augen eines Klassikers.",
+    "en": "In December 1930 the excavators found a wooden chest in the cellar of this house. Inside, carefully wrapped in cloth, lay 118 pieces of silver: cups, plates, spoons, a whole dinner service. Someone had stored the family silver here, perhaps during building work, perhaps hoping to come back for it.\n\nThis was one of the finest houses in the city. It takes its name from the portrait of the Greek comic poet Menander that looks out over the garden. A wealthy family displayed its learning this way: dinner was taken under the gaze of a classic."
+   },
+   "more": {
+    "de": "Die Casa del Menandro umfasst rund 1.800 Quadratmeter mit eigenem Bad, Wirtschaftstrakt und Stallungen. Inschriften deuten auf die Familie der Poppaei als Besitzer, die mit Poppaea Sabina, der zweiten Frau Neros, verwandt gewesen sein könnte; belegt ist das nicht. Im Haus fand man mehrere Opfer des Ausbruchs, darunter eine Gruppe, die mit Laterne und Werkzeug versucht hatte, sich durch den Schutt zu graben. Das Silber befindet sich heute im Archäologischen Nationalmuseum Neapel.",
+    "en": "The House of the Menander covers some 1,800 square metres, with its own baths, service wing and stables. Inscriptions point to the Poppaei family as owners, possibly related to Poppaea Sabina, Nero's second wife, though this is not proven. Several victims of the eruption were found in the house, including a group who had tried to dig their way out with a lantern and tools. The silver is now in the National Archaeological Museum in Naples."
+   }
+  },
+  {
+   "id": "pompeii-bakery-modestus",
+   "site": "pompeii",
+   "address": "VII 1, 36",
+   "coords": [
+    40.7499,
+    14.4874
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Bäckerei des Modestus",
+    "en": "Bakery of Modestus"
+   },
+   "orientation": {
+    "de": "Nördlich der Stabianer Thermen, am Vicolo Storto. Erkennbar an den sanduhrförmigen Mühlsteinen aus Lavagestein und dem gewölbten Backofen.",
+    "en": "North of the Stabian Baths, on Vicolo Storto. Recognisable by the hourglass-shaped lava millstones and the domed oven."
+   },
+   "text": {
+    "de": "Am Morgen des Ausbruchs wurde hier gebacken. Als die Ausgräber den Ofen öffneten, fanden sie darin 81 Brote, verkohlt, aber in ihrer Form erhalten: runde Laibe, in acht Stücke eingekerbt, damit man sie leicht brechen konnte. Der Bäcker hatte den Ofen beschickt und ist nicht mehr zurückgekommen.\n\nSchauen Sie sich die Mühlen an. Esel oder Sklaven drehten den oberen, sanduhrförmigen Stein um den unteren Kegel, das Getreide rieselte von oben hinein und kam als Mehl heraus. Mahlen, Kneten und Backen geschahen hier unter einem Dach.",
+    "en": "On the morning of the eruption, bread was being baked here. When the excavators opened the oven they found 81 loaves inside, carbonised but intact in shape: round loaves scored into eight segments so they could be broken easily. The baker had loaded the oven and never came back.\n\nTake a look at the mills. Donkeys or slaves turned the upper, hourglass-shaped stone around the lower cone; grain trickled in at the top and came out as flour. Milling, kneading and baking all happened under one roof."
+   },
+   "more": {
+    "de": "In Pompeji sind über dreißig Bäckereien bekannt. Viele verkauften direkt an der Straße, andere belieferten Händler. Das Brot war meist aus Weizen und mit Sauerteig gelockert. Die Mühlsteine bestehen aus Lavagestein, das hart genug war und sich kaum abnutzte; ein Teil stammte aus der Gegend von Orvieto. Die Brote aus dem Ofen des Modestus liegen heute im Archäologischen Nationalmuseum Neapel.",
+    "en": "More than thirty bakeries are known in Pompeii. Many sold straight onto the street; others supplied traders. Bread was mostly wheat, leavened with sourdough. The millstones are lava stone, hard enough to wear slowly; some came from the area around Orvieto. The loaves from Modestus' oven are now in the National Archaeological Museum in Naples."
+   }
+  },
+  {
+   "id": "pompeii-fullery-stephanus",
+   "site": "pompeii",
+   "address": "I 6, 7",
+   "coords": [
+    40.7493,
+    14.4893
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Fullonica des Stephanus",
+    "en": "Fullery of Stephanus"
+   },
+   "orientation": {
+    "de": "An der Via dell'Abbondanza, östlich der Kreuzung mit der Via Stabiana. Im hinteren Teil gemauerte Becken auf mehreren Stufen.",
+    "en": "On Via dell'Abbondanza, east of the crossing with Via Stabiana. At the back are masonry tubs set at different levels."
+   },
+   "text": {
+    "de": "Riechen Sie es? Zum Glück nicht mehr. Hier wurde Kleidung gewaschen, und das wichtigste Reinigungsmittel war Urin. Sein Ammoniak löste Fett und Schmutz. Die Wäscher stellten Gefäße an die Straßenecken, in die Passanten sich erleichterten, und holten den Inhalt regelmäßig ab.\n\nIn den Becken hinten traten Arbeiter stundenlang auf den Stoffen herum, knietief in Lauge. Danach wurde gespült, gebürstet, mit Schwefel gebleicht und gepresst. Die Fullonica war ein ehemaliges Wohnhaus, das man zum Betrieb umgebaut hatte. Das Atrium-Becken diente nun als Spülwanne.",
+    "en": "Can you smell it? Fortunately not any more. Clothes were washed here, and the key cleaning agent was urine. Its ammonia dissolved grease and dirt. Fullers placed jars on street corners for passers-by to relieve themselves in, and collected the contents regularly.\n\nIn the tubs at the back, workers trod the cloth for hours, knee-deep in lye. Then came rinsing, brushing, bleaching with sulphur and pressing. The fullery was a former house converted into a workshop; the atrium pool now served as a rinsing tank."
+   },
+   "more": {
+    "de": "Der Name Stephanus stammt aus einer Wahlinschrift an der Fassade; ob er tatsächlich der Betreiber war, ist nicht sicher. Wäschereien gehörten zu den größeren Gewerben der Stadt, und die Wäscher waren als Zunft organisiert. Ihre Patronin war die Priesterin Eumachia, deren großes Gebäude am Forum ihnen gewidmet ist. Der Kaiser Vespasian erhob übrigens eine Steuer auf den Urin aus öffentlichen Latrinen. Daher stammt der Spruch: Geld stinkt nicht.",
+    "en": "The name Stephanus comes from an election notice on the façade; whether he actually ran the business is uncertain. Fulling was one of the city's larger trades, and the fullers were organised as a guild. Their patron was the priestess Eumachia, whose large building on the Forum is dedicated to them. The emperor Vespasian, incidentally, taxed urine collected from public latrines, which gave rise to the saying that money does not smell."
+   }
+  },
+  {
+   "id": "pompeii-thermopolium-vetutius",
+   "site": "pompeii",
+   "address": "I 8, 8",
+   "coords": [
+    40.7494,
+    14.4905
+   ],
+   "coordsVerified": false,
+   "radius": 12,
+   "images": [],
+   "title": {
+    "de": "Thermopolium des Vetutius Placidus",
+    "en": "Thermopolium of Vetutius Placidus"
+   },
+   "orientation": {
+    "de": "An der Via dell'Abbondanza. Ein gemauerter Ladentresen zur Straße mit eingelassenen Tonkrügen, an der Rückwand ein bemalter Hausaltar.",
+    "en": "On Via dell'Abbondanza. A masonry counter facing the street with clay jars set into it, and a painted household shrine on the back wall."
+   },
+   "text": {
+    "de": "Das ist Fast Food, römisch. Die meisten Menschen in Pompeji hatten zu Hause keine eigene Küche. Sie aßen unterwegs, an Tresen wie diesem. In den eingelassenen Krügen standen Linsen, Bohnen, Oliven, Wein, vielleicht warme Speisen.\n\nAn der Rückwand sehen Sie den Lararium, den Hausaltar: Merkur, der Gott des Handels, und Dionysos, der Gott des Weines, rahmen die Schutzgeister des Hauses. Für einen Gastwirt eine kluge Wahl. In einem der Krüge fanden die Ausgräber eine große Menge Münzen. Vielleicht die Tageseinnahmen vom letzten Morgen.",
+    "en": "This is Roman fast food. Most people in Pompeii had no kitchen of their own at home. They ate out, at counters like this one. The jars set into the counter held lentils, beans, olives, wine, perhaps hot dishes.\n\nOn the back wall is the lararium, the household shrine: Mercury, god of trade, and Dionysus, god of wine, flank the guardian spirits of the house. A clever choice for an innkeeper. In one of the jars the excavators found a large hoard of coins. Perhaps the takings from that last morning."
+   },
+   "more": {
+    "de": "In Pompeji kennt man rund 150 solcher Imbissstuben, oft mit Gastraum dahinter. Hinter dem Tresen lag hier eine Wohnung mit Speiseraum, der Wirt lebte also über oder hinter seinem Geschäft. Die Namen Vetutius Placidus und Ascula stammen aus Inschriften am Gebäude. Ein besonders prächtig bemaltes Thermopolium wurde 2019 in der Regio V freigelegt; Analysen fanden darin Reste von Ente, Schwein, Ziege, Fisch und Schnecken.",
+    "en": "Around 150 such snack bars are known in Pompeii, often with a dining room behind. Here, behind the counter, lay living quarters with a dining room, so the owner lived behind his shop. The names Vetutius Placidus and Ascula come from inscriptions on the building. An especially richly painted thermopolium was uncovered in Regio V in 2019; analysis of its jars found traces of duck, pork, goat, fish and snails."
+   }
+  },
+  {
+   "id": "pompeii-house-octavius-quartio",
+   "site": "pompeii",
+   "address": "II 2, 2",
+   "coords": [
+    40.7503,
+    14.492
+   ],
+   "coordsVerified": false,
+   "radius": 30,
+   "images": [],
+   "title": {
+    "de": "Casa di Octavius Quartio",
+    "en": "House of Octavius Quartio"
+   },
+   "orientation": {
+    "de": "An der Via dell'Abbondanza, auf dem Weg zum Amphitheater. Hinter dem Haus ein langer Garten mit Wasserkanälen und Pergolen.",
+    "en": "On Via dell'Abbondanza, on the way to the amphitheatre. Behind the house is a long garden with water channels and pergolas."
+   },
+   "text": {
+    "de": "Von vorne ein gewöhnliches Stadthaus, von hinten eine Villa im Kleinformat. Der Besitzer hat fast sein ganzes Grundstück einem Garten gewidmet, durch den lange, flache Wasserkanäle führen, mit kleinen Brücken, Brunnen und Statuen. Er ahmte nach, was Reiche auf ihren Landgütern hatten, nur auf einer Stadtparzelle.\n\nAm oberen Kanal lag ein Speiseplatz im Freien, gerahmt von Malereien. Eine zeigt Pyramus und Thisbe, das unglückliche Liebespaar, eine andere Narziss, der sich in sein Spiegelbild verliebt. Wer hier aß, blickte auf Wasser und Geschichten über Wasser.",
+    "en": "From the front, an ordinary town house; from the back, a villa in miniature. The owner gave almost his entire plot to a garden crossed by long, shallow water channels, with little bridges, fountains and statues. He imitated what the rich had on their country estates, only on a town lot.\n\nBy the upper channel was an outdoor dining place framed by paintings. One shows Pyramus and Thisbe, the ill-fated lovers; another Narcissus, who fell in love with his own reflection. Diners here looked out over water and stories about water."
+   },
+   "more": {
+    "de": "Lange hieß das Haus Casa di Loreius Tiburtinus, nach einer Wahlinschrift an der Fassade. Ein Siegelring mit dem Namen Decimus Octavius Quartio führte zur heutigen Benennung. Die Kanäle wurden aus der Wasserleitung gespeist, die Pompeji seit augusteischer Zeit versorgte; fließendes Wasser im Garten war ein Statussymbol. Die Bepflanzung wurde anhand von Wurzelabdrücken rekonstruiert.",
+    "en": "The house was long called the House of Loreius Tiburtinus, after an election notice on its façade. A signet ring bearing the name Decimus Octavius Quartio led to today's name. The channels were fed by the aqueduct that supplied Pompeii from the Augustan period onwards; running water in a garden was a status symbol. The planting has been reconstructed from root cavities."
+   }
+  },
+  {
+   "id": "pompeii-garden-fugitives",
+   "site": "pompeii",
+   "address": "I 21",
+   "coords": [
+    40.7482,
+    14.4958
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [],
+   "title": {
+    "de": "Orto dei Fuggiaschi",
+    "en": "Garden of the Fugitives"
+   },
+   "orientation": {
+    "de": "Im Südosten der Stadt, nahe der Porta Nocera. Unter einem Schutzdach liegen Gipsabgüsse von Menschen in einer Reihe.",
+    "en": "In the south-east of the town, near Porta Nocera. Under a shelter, plaster casts of people lie in a row."
+   },
+   "text": {
+    "de": "Hier sind dreizehn Menschen gestorben, Erwachsene und Kinder. Sie hatten die erste Phase des Ausbruchs überlebt, den stundenlangen Regen aus Bimsstein. Dann versuchten sie, zur Porta Nocera zu gelangen, hinaus aus der Stadt. Sie kamen bis in diesen Garten, einen Weinberg innerhalb der Mauern.\n\nDie Glutwolke, die am Morgen des zweiten Tages kam, ließ ihnen keine Zeit. Manche liegen, als schliefen sie, eine Mutter scheint ein Kind zu halten, ein Mann stützt sich auf den Ellbogen. Bitte nehmen Sie sich hier einen Moment.",
+    "en": "Thirteen people died here, adults and children. They had survived the first phase of the eruption, hours of falling pumice. Then they tried to reach Porta Nocera and get out of the town. They got as far as this garden, a vineyard inside the walls.\n\nThe pyroclastic surge that came on the morning of the second day gave them no time. Some lie as if asleep; a mother seems to hold a child; a man props himself on one elbow. Please take a moment here."
+   },
+   "more": {
+    "de": "Die Gruppe wurde 1961 entdeckt und mit Fiorellis Verfahren abgegossen. Die Abgüsse blieben am Fundort, was in Pompeji selten ist. Neuere DNA-Analysen an anderen Abgüssen haben gezeigt, dass manche traditionelle Deutungen nicht stimmen: Die angebliche Mutter mit Kind war in einem Fall ein nicht verwandter Mann. Solche Befunde mahnen, die Szenen nicht vorschnell als Familienbilder zu lesen.",
+    "en": "The group was found in 1961 and cast using Fiorelli's method. The casts were left where they were found, which is rare in Pompeii. Recent DNA analysis of other casts has shown that some traditional readings are wrong: in one case the supposed mother and child turned out to include an unrelated man. Findings like these are a reminder not to read the scenes too quickly as family portraits."
+   }
+  },
+  {
+   "id": "herc-overlook",
+   "site": "herculaneum",
+   "address": "Rampa d'accesso",
+   "coords": [
+    40.806,
+    14.3489
+   ],
+   "coordsVerified": false,
+   "radius": 30,
+   "images": [],
+   "title": {
+    "de": "Blick über die Ausgrabung",
+    "en": "View over the excavation"
+   },
+   "orientation": {
+    "de": "Auf dem Zugangsweg vom Eingang hinunter. Unter Ihnen die antike Stadt, über ihr die Häuser des heutigen Ercolano.",
+    "en": "On the access path down from the entrance. Below you lies the ancient town, above it the houses of modern Ercolano."
+   },
+   "text": {
+    "de": "Schauen Sie zuerst nach oben, dann nach unten. Oben steht das heutige Ercolano, auf einer Schicht aus erstarrtem vulkanischem Material, an manchen Stellen über zwanzig Meter dick. Unten liegt Herculaneum, so wie es im Jahr 79 verschüttet wurde.\n\nAnders als Pompeji wurde Herculaneum nicht von Asche und Bimsstein begraben, sondern von glühenden Lawinen aus Gas und Gestein, die nach und nach alles einschlossen. Das war tödlicher, aber für die Archäologie ein Glücksfall: Holz, Stoffe, Speisen und sogar Schriftrollen verkohlten, statt zu verbrennen. Herculaneum ist kleiner als Pompeji, aber vieles ist hier besser erhalten, oft bis ins Obergeschoss.",
+    "en": "Look up first, then down. Above stands modern Ercolano, on a layer of solidified volcanic material more than twenty metres thick in places. Below lies Herculaneum, as it was buried in AD 79.\n\nUnlike Pompeii, Herculaneum was not buried by ash and pumice but by glowing avalanches of gas and rock that engulfed it layer by layer. That was deadlier, but a stroke of luck for archaeology: wood, cloth, food and even scrolls carbonised instead of burning. Herculaneum is smaller than Pompeii, but much is better preserved here, often up to the upper floor."
+   },
+   "more": {
+    "de": "Die Wiederentdeckung begann 1709, als beim Brunnenbau Marmor zutage kam. Ab 1738 ließ Karl von Bourbon Tunnel durch das Gestein treiben, um Statuen und Kunstwerke zu bergen; die Ruinen selbst blieben unter der Erde. Erst ab 1927 legte Amedeo Maiuri die Stadt unter freiem Himmel frei. Ein großer Teil liegt bis heute unter dem modernen Ort, darunter das Forum. Seit 2001 unterstützt das Herculaneum Conservation Project, eine öffentlich-private Partnerschaft, den Erhalt der Stätte.",
+    "en": "Rediscovery began in 1709, when marble turned up during the digging of a well. From 1738 Charles of Bourbon had tunnels driven through the rock to retrieve statues and works of art; the ruins themselves stayed underground. Only from 1927 did Amedeo Maiuri expose the town to the open air. A large part, including the forum, still lies beneath the modern town. Since 2001 the Herculaneum Conservation Project, a public-private partnership, has supported the site's conservation."
+   }
+  },
+  {
+   "id": "herc-fornici",
+   "site": "herculaneum",
+   "address": "Antica spiaggia",
+   "coords": [
+    40.8049,
+    14.3471
+   ],
+   "coordsVerified": false,
+   "radius": 30,
+   "images": [],
+   "title": {
+    "de": "Die Bootshäuser am antiken Strand",
+    "en": "The boat sheds on the ancient beach"
+   },
+   "orientation": {
+    "de": "Am Südrand der Ausgrabung, unterhalb der Terrassen: eine Reihe gewölbter Kammern, die zum einstigen Strand hin offen sind.",
+    "en": "At the southern edge of the excavation, below the terraces: a row of vaulted chambers open towards the former beach."
+   },
+   "text": {
+    "de": "Lange glaubte man, die Menschen von Herculaneum hätten fliehen können, denn in der Stadt fand man kaum Opfer. Dann, ab 1980, gruben Archäologen hier am alten Strand. In diesen Gewölben, in denen sonst Boote und Netze lagerten, lagen dicht an dicht rund dreihundert Skelette: Männer, Frauen, Kinder, manche mit ihrem Schmuck und ihren Ersparnissen.\n\nSie hatten auf Rettung vom Meer gewartet. Plinius der Ältere war mit Schiffen der Flotte unterwegs, doch er kam nicht durch. In der Nacht erreichte die erste Glutlawine den Strand. Der Tod kam in Sekunden.",
+    "en": "For a long time people believed the inhabitants of Herculaneum had escaped, because hardly any victims were found in the town. Then, from 1980, archaeologists dug here on the old beach. In these vaults, normally used for boats and nets, lay some three hundred skeletons packed close together: men, women, children, some with their jewellery and savings.\n\nThey had been waiting for rescue from the sea. Pliny the Elder was on his way with ships of the fleet, but he could not get through. During the night the first pyroclastic surge reached the beach. Death came in seconds."
+   },
+   "more": {
+    "de": "Die Skelette sind eine einzigartige Quelle: In Pompeji wurden die meisten Opfer im 18. und 19. Jahrhundert ohne Dokumentation geborgen, hier konnten Forscher Alter, Gesundheit, Ernährung und Verletzungen einer ganzen Gruppe untersuchen. Eine Frau, die sogenannte Ring Lady, trug zwei Goldringe mit Edelsteinen. Die Temperatur der Glutwolke wird auf mehrere hundert Grad geschätzt. Ob der antike Strand begehbar ist oder nur von oben sichtbar, hängt von den aktuellen Öffnungen ab.",
+    "en": "The skeletons are a unique source: in Pompeii most victims were removed in the 18th and 19th centuries without documentation, whereas here researchers could study the age, health, diet and injuries of an entire group. One woman, known as the Ring Lady, wore two gold rings set with gems. The surge's temperature is estimated at several hundred degrees. Whether the ancient beach can be walked or only seen from above depends on current access arrangements."
+   }
+  },
+  {
+   "id": "herc-suburban-baths",
+   "site": "herculaneum",
+   "address": "Terme Suburbane",
+   "coords": [
+    40.8051,
+    14.348
+   ],
+   "coordsVerified": false,
+   "radius": 20,
+   "images": [],
+   "title": {
+    "de": "Vorstadtthermen",
+    "en": "Suburban Baths"
+   },
+   "orientation": {
+    "de": "Unterhalb der Stadt, am einstigen Meeresufer im Südosten. Ein Abstieg führt in die überwölbten Baderäume.",
+    "en": "Below the town, on the former seashore in the south-east. Steps lead down into the vaulted bathing rooms."
+   },
+   "text": {
+    "de": "Gehen Sie hinunter, und Sie stehen in einem der besterhaltenen Bäder der römischen Welt. Die Gewölbe sind intakt, das Licht fällt wie damals durch Öffnungen in der Decke, an den Wänden sitzen Stuckreliefs. Man kann sich gut vorstellen, wie Badegäste vom Strand heraufkamen, sich auszogen und durch die Räume wanderten, von kalt nach heiß.\n\nDie Glutlawinen drangen auch hier ein. Die vulkanische Masse füllte die Räume bis unter die Decke, und weil sie so dicht schloss, blieb die Architektur vollständig stehen.",
+    "en": "Go down, and you are standing in one of the best-preserved baths of the Roman world. The vaults are intact, light falls as it did then through openings in the ceiling, and stucco reliefs adorn the walls. It is easy to picture bathers coming up from the beach, undressing and moving through the rooms from cold to hot.\n\nThe surges reached in here too. The volcanic mass filled the rooms to the ceiling, and because it sealed them so tightly, the architecture survived in full."
+   },
+   "more": {
+    "de": "Die Vorstadtthermen entstanden wohl in der zweiten Hälfte des 1. Jahrhunderts n. Chr. und lagen außerhalb der Stadtmauer, direkt am Wasser. Die Abfolge der Räume ist klassisch: Umkleide, Kaltbad, lauwarmer Raum, Heißbad, ergänzt durch ein Schwitzbad. Geheizt wurde über einen Ofen, dessen heiße Luft unter den Böden und durch die Wände zog. Wegen Feuchtigkeit und Erhaltungsarbeiten sind die Thermen nicht immer zugänglich.",
+    "en": "The Suburban Baths were probably built in the second half of the 1st century AD and lay outside the town wall, right by the water. The sequence of rooms is classic: changing room, cold bath, warm room, hot bath, plus a sweating room. Heating came from a furnace whose hot air passed beneath the floors and through the walls. Because of damp and conservation work, the baths are not always open."
+   }
+  },
+  {
+   "id": "herc-nonius-balbus",
+   "site": "herculaneum",
+   "address": "Terrazza di M. Nonio Balbo",
+   "coords": [
+    40.8052,
+    14.3474
+   ],
+   "coordsVerified": false,
+   "radius": 20,
+   "images": [],
+   "title": {
+    "de": "Terrasse des Marcus Nonius Balbus",
+    "en": "Terrace of Marcus Nonius Balbus"
+   },
+   "orientation": {
+    "de": "Auf der Terrasse über dem antiken Strand, im Südwesten. Ein Marmoraltar mit Inschrift und daneben der Sockel einer Statue.",
+    "en": "On the terrace above the ancient beach, in the south-west. A marble altar with an inscription and, next to it, a statue base."
+   },
+   "text": {
+    "de": "Jede Stadt braucht einen Wohltäter, und Herculaneums Wohltäter hieß Marcus Nonius Balbus. Er war Prokonsul der Provinz Kreta und Kyrene gewesen und hatte seiner Heimatstadt Bauten gestiftet und repariert. Die Bürger dankten es ihm über seinen Tod hinaus: Auf dieser Terrasse, mit Blick aufs Meer, errichteten sie ihm einen Altar und eine Statue.\n\nDie Inschrift legt fest, wie man ihn ehren sollte, sogar mit einem Umzug und Spielen. So viel Aufmerksamkeit bekam in einer römischen Kleinstadt nur, wer sie sich mit Geld und Einfluss verdient hatte.",
+    "en": "Every town needs a benefactor, and Herculaneum's was called Marcus Nonius Balbus. He had been proconsul of the province of Crete and Cyrene and had paid for buildings and repairs in his home town. The citizens thanked him beyond his death: on this terrace, overlooking the sea, they set up an altar and a statue to him.\n\nThe inscription lays down how he was to be honoured, even with a procession and games. In a small Roman town, only someone who had earned it with money and influence received this much attention."
+   },
+   "more": {
+    "de": "Balbus lebte in augusteischer Zeit. Von ihm und seiner Familie fand man zahlreiche Statuen, darunter zwei Reiterstandbilder, die heute im Archäologischen Nationalmuseum Neapel stehen. Die Terrasse gehörte zu einem heiligen Bezirk mit zwei kleinen Tempeln, von denen einer der Venus geweiht war.",
+    "en": "Balbus lived in the Augustan period. Many statues of him and his family were found, including two equestrian statues now in the National Archaeological Museum in Naples. The terrace belonged to a sacred area with two small temples, one of them dedicated to Venus."
+   }
+  },
+  {
+   "id": "herc-house-deer",
+   "site": "herculaneum",
+   "address": "IV 21",
+   "coords": [
+    40.8054,
+    14.3482
+   ],
+   "coordsVerified": false,
+   "radius": 20,
+   "images": [],
+   "title": {
+    "de": "Casa dei Cervi",
+    "en": "House of the Deer"
+   },
+   "orientation": {
+    "de": "Am Südende des Cardo V, am Rand zum Meer. Im Garten zwei Marmorgruppen: Hirsche, die von Hunden angefallen werden.",
+    "en": "At the south end of Cardo V, on the seaward edge. In the garden are two marble groups of deer attacked by dogs."
+   },
+   "text": {
+    "de": "Dieses Haus war gebaut, um gesehen zu werden, und um selbst zu sehen. Der Besitzer ließ den Garten bis an die Stadtmauer führen und darauf eine Terrasse mit Blick über den Golf setzen. Man aß im Freien, das Meer vor sich, den Vesuv im Rücken.\n\nIm Garten stehen die Kopien zweier Marmorgruppen, nach denen das Haus benannt ist: Hirsche, in die sich Hunde verbeißen. Dazu gehörten zwei weniger ernste Statuen: ein betrunkener Herkules, der sich erleichtert, und ein Satyr mit Weinschlauch. Ein Garten für Gäste, mit Witz.",
+    "en": "This house was built to be seen, and to see. The owner extended the garden to the town wall and placed a terrace on top with a view across the bay. Meals were taken outdoors, the sea in front, Vesuvius behind.\n\nThe garden holds copies of the two marble groups that gave the house its name: deer with dogs sinking their teeth into them. With them went two less solemn statues: a drunken Hercules relieving himself, and a satyr with a wineskin. A garden for guests, with a sense of humour."
+   },
+   "more": {
+    "de": "Die Casa dei Cervi gehört zu einer Reihe großer Häuser am Südrand Herculaneums, die in der frühen Kaiserzeit über die Stadtmauer hinaus zum Meer gebaut wurden. Die Ausmalung im Vierten Stil zeigt Stillleben und Architekturen, Teile davon sind in Neapel. Auffällig ist der lange Kryptoportikus, ein überdachter, mit Fenstern versehener Wandelgang um den Garten.",
+    "en": "The House of the Deer is one of a row of large houses on Herculaneum's southern edge that were built out over the town wall towards the sea in the early imperial period. Its Fourth Style paintings show still lifes and architectural views; parts are in Naples. Note the long cryptoporticus, a covered walkway with windows running round the garden."
+   }
+  },
+  {
+   "id": "herc-mosaic-atrium",
+   "site": "herculaneum",
+   "address": "IV 1–2",
+   "coords": [
+    40.8054,
+    14.3477
+   ],
+   "coordsVerified": false,
+   "radius": 20,
+   "images": [],
+   "title": {
+    "de": "Casa dell'Atrio a Mosaico",
+    "en": "House of the Mosaic Atrium"
+   },
+   "orientation": {
+    "de": "Am Südende des Cardo IV. Gleich im Eingang ein schwarz-weißer Schachbrettboden, der sich in Wellen hebt und senkt.",
+    "en": "At the south end of Cardo IV. Right at the entrance is a black-and-white chequerboard floor that rises and falls in waves."
+   },
+   "text": {
+    "de": "Sehen Sie auf den Boden. Das Schachbrettmosaik im Atrium war einmal vollkommen eben. Die Wucht der Glutlawine und das Gewicht der Massen darüber haben es verformt, als wäre es aus Stoff. Selten sieht man so deutlich, welche Kräfte hier gewirkt haben.\n\nDahinter öffnet sich das Haus zu einem Garten mit Wandelgang und zu Räumen mit Blick auf das Meer. Wie die Casa dei Cervi gehörte es zu den Häusern, deren Besitzer die Stadtmauer überbauten, um den besten Ausblick der Stadt zu haben.",
+    "en": "Look at the floor. The chequerboard mosaic in the atrium was once perfectly flat. The force of the surge and the weight of the mass above it buckled it as if it were cloth. You rarely see so clearly the forces at work here.\n\nBeyond, the house opens onto a garden with a walkway and rooms looking out to sea. Like the House of the Deer, it belonged to the owners who built over the town wall to get the best view in town."
+   },
+   "more": {
+    "de": "Das Haus verbindet zwei Bauphasen: einen traditionellen Kern mit Atrium und einen später angefügten, nach Süden orientierten Wohnbereich. Ungewöhnlich ist der große Speisesaal mit Säulen, der an eine Basilika erinnert. Die Malereien im Vierten Stil sind teilweise gut erhalten. Ein Teil der Räume ist wegen Erhaltungsarbeiten zeitweise geschlossen.",
+    "en": "The house combines two building phases: a traditional core with an atrium, and a later south-facing living wing. Unusual is the large columned dining hall, which recalls a basilica. Parts of the Fourth Style paintings are well preserved. Some rooms are closed from time to time for conservation work."
+   }
+  },
+  {
+   "id": "herc-wooden-partition",
+   "site": "herculaneum",
+   "address": "III 11",
+   "coords": [
+    40.8058,
+    14.3472
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Casa del Tramezzo di Legno",
+    "en": "House of the Wooden Partition"
+   },
+   "orientation": {
+    "de": "Am Cardo IV. Im Atrium eine verkohlte Holzwand mit Falttüren zwischen Atrium und dem dahinterliegenden Raum.",
+    "en": "On Cardo IV. In the atrium is a carbonised wooden screen with folding doors between the atrium and the room behind."
+   },
+   "text": {
+    "de": "Holz überlebt in der Archäologie fast nie. Hier steht eine ganze Holzwand, verkohlt, aber in ihrer Form erhalten: eine Trennwand mit Falttüren, an denen noch die bronzenen Halter für Lampen sitzen. Mit ihr schloss die Familie den Empfangsraum vom Atrium ab, wenn sie unter sich sein wollte.\n\nGehen Sie danach zur Seite auf die Straße. In einem kleinen Laden, der zum Haus gehörte, steht eine hölzerne Presse für Stoffe, ebenfalls verkohlt. Möbel und Werkzeuge des Alltags, die man in Pompeji nur als Hohlräume in der Asche kennt.",
+    "en": "Wood almost never survives in archaeology. Here stands an entire wooden screen, carbonised but intact in shape: a partition with folding doors that still carry the bronze holders for lamps. The family used it to close off the reception room from the atrium when they wanted privacy.\n\nThen step back out to the street. In a small shop belonging to the house stands a wooden cloth press, also carbonised. Everyday furniture and tools that in Pompeii are known only as hollows in the ash."
+   },
+   "more": {
+    "de": "Die Fassade ist eine der besterhaltenen der Stadt, mit Obergeschoss und Dachgesims. Das Haus war ursprünglich ein vornehmer Familiensitz und wurde später in mehrere Einheiten geteilt, wie viele Häuser in Herculaneum in den letzten Jahrzehnten vor dem Ausbruch. Die Holzfunde der Stadt werden seit Jahren mit eigenen Methoden konserviert, da verkohltes Holz extrem empfindlich auf Feuchtigkeitsschwankungen reagiert.",
+    "en": "The façade is one of the best preserved in town, with an upper storey and roof cornice. The house began as a grand family residence and was later split into several units, like many houses in Herculaneum in the decades before the eruption. The town's wooden finds have for years been conserved with specialised methods, since carbonised wood reacts badly to changes in humidity."
+   }
+  },
+  {
+   "id": "herc-samnite-house",
+   "site": "herculaneum",
+   "address": "V 1",
+   "coords": [
+    40.8057,
+    14.3476
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Casa Sannitica",
+    "en": "Samnite House"
+   },
+   "orientation": {
+    "de": "An der Ecke von Cardo IV und Decumanus Inferior. Das Atrium ist von einer Galerie mit schlanken Säulen im Obergeschoss umgeben.",
+    "en": "On the corner of Cardo IV and the Decumanus Inferior. The atrium is surrounded by an upper gallery with slender columns."
+   },
+   "text": {
+    "de": "Dieses Haus ist älter als die römische Herrschaft über Herculaneum. Es entstand im 2. Jahrhundert v. Chr., als hier noch Samniten lebten, ein italisches Volk. Treten Sie ins Atrium und schauen Sie hoch: Auf drei Seiten läuft eine Galerie mit zierlichen Säulen. Das ist eine Schauarchitektur, die Gästen sofort zeigen sollte, wie viel Geld und Geschmack die Familie hatte.\n\nDie Wände im Eingang imitieren mit bemaltem Stuck farbige Marmorblöcke. Diese älteste pompejanische Wandmalerei nennt man Ersten Stil.",
+    "en": "This house is older than Roman rule over Herculaneum. It was built in the 2nd century BC, when Samnites, an Italic people, still lived here. Step into the atrium and look up: a gallery of delicate columns runs along three sides. It was showpiece architecture, meant to tell guests at once how much money and taste the family had.\n\nIn the entrance, painted stucco imitates coloured blocks of marble. This earliest type of Roman wall painting is called the First Style."
+   },
+   "more": {
+    "de": "Wie andere große Häuser wurde auch die Casa Sannitica später unterteilt: Ein Teil des Obergeschosses wurde zu einer eigenen Wohnung mit eigenem Zugang von der Straße. Das spiegelt einen Wandel in der Stadt, in der wohlhabende Familien Raum abgaben oder vermieteten. Die Galerie im Atrium ist zum Teil scheinarchitektonisch: Ein Teil der Bögen ist nur angedeutet.",
+    "en": "Like other large houses, the Samnite House was later subdivided: part of the upper floor became a separate flat with its own entrance from the street. This reflects a change in the town, where wealthy families gave up or let out space. The atrium gallery is partly illusionistic: some of its openings are only suggested."
+   }
+  },
+  {
+   "id": "herc-central-baths",
+   "site": "herculaneum",
+   "address": "VI 1–10",
+   "coords": [
+    40.806,
+    14.3473
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [],
+   "title": {
+    "de": "Zentralthermen",
+    "en": "Central Baths"
+   },
+   "orientation": {
+    "de": "Zwischen Cardo III und Cardo IV, mitten in der Stadt. Getrennte Eingänge für Männer und Frauen.",
+    "en": "Between Cardo III and Cardo IV, in the middle of the town. Separate entrances for men and women."
+   },
+   "text": {
+    "de": "Das öffentliche Bad war das Wohnzimmer der Stadt. Man kam nicht nur, um sauber zu werden, sondern um Leute zu treffen, Geschäfte zu besprechen und Neuigkeiten zu hören. Männer und Frauen badeten getrennt, in eigenen Flügeln.\n\nIm Frauenbereich liegt ein schwarz-weißes Bodenmosaik: ein Triton, umgeben von Delfinen, einem Tintenfisch und anderen Meerestieren. Schauen Sie auch auf die Wandregale im Umkleideraum. Hier legten die Badegäste ihre Kleider ab, und oft passte ein Sklave darauf auf, dass nichts gestohlen wurde.",
+    "en": "The public baths were the town's living room. People came not only to get clean but to meet friends, discuss business and catch up on news. Men and women bathed separately, in their own wings.\n\nIn the women's section is a black-and-white floor mosaic: a Triton surrounded by dolphins, an octopus and other sea creatures. Look also at the wall shelves in the changing room. Bathers left their clothes here, often with a slave watching to make sure nothing was stolen."
+   },
+   "more": {
+    "de": "Die Zentralthermen wurden in augusteischer Zeit gebaut und nehmen fast einen ganzen Block ein. Die Männerabteilung hatte zusätzlich eine Palästra für Sport. Im Heißbad der Männer ist die Decke eingestürzt; man sieht, wie die Glutlawine eindrang. Gespeist wurden die Bäder über eine Wasserleitung und einen tiefen Brunnen. Bodenheizung und Wandkanäle funktionierten nach dem gleichen Prinzip wie in Pompeji.",
+    "en": "The Central Baths were built in the Augustan period and fill almost an entire block. The men's section also had a palaestra for exercise. In the men's hot room the ceiling has collapsed, showing where the surge broke in. Water came from an aqueduct and a deep well. Floor heating and wall flues worked on the same principle as in Pompeii."
+   }
+  },
+  {
+   "id": "herc-neptune-amphitrite",
+   "site": "herculaneum",
+   "address": "V 6–7",
+   "coords": [
+    40.8061,
+    14.3477
+   ],
+   "coordsVerified": false,
+   "radius": 15,
+   "images": [],
+   "title": {
+    "de": "Casa di Nettuno e Anfitrite",
+    "en": "House of Neptune and Amphitrite"
+   },
+   "orientation": {
+    "de": "Am Cardo IV. Zur Straße ein Laden mit Holzregal und Amphoren, im Inneren ein Hof mit leuchtend blauem Wandmosaik.",
+    "en": "On Cardo IV. A shop with a wooden rack and amphorae faces the street; inside is a courtyard with a bright blue wall mosaic."
+   },
+   "text": {
+    "de": "Fangen Sie im Laden an. Das Holzregal steht noch, die Amphoren lehnen noch daran, als würde gleich jemand Wein ausschenken. Im Obergeschoss wohnte vermutlich die Familie, die das Geschäft betrieb.\n\nDann gehen Sie hinein, in den kleinen Hof. An der Wand leuchtet ein Mosaik aus Glaspaste: Neptun, der Meeresgott, und seine Frau Amphitrite. Daneben ein Brunnen, ganz mit Mosaik verkleidet. Hier lag ein Speiseraum im Freien. Wer hier aß, saß in Farben, die wie am ersten Tag wirken.",
+    "en": "Start in the shop. The wooden rack still stands, the amphorae still lean against it, as if someone were about to pour wine. The family who ran the business probably lived upstairs.\n\nThen go inside to the small courtyard. On the wall glows a mosaic of glass paste: Neptune, god of the sea, and his wife Amphitrite. Next to it is a fountain entirely covered in mosaic. This was an outdoor dining area. Whoever ate here sat among colours that still look new."
+   },
+   "more": {
+    "de": "Glaspaste war teurer als Steinchen und erlaubte leuchtende Blau- und Grüntöne, die mit Naturstein nicht möglich waren. Der Brunnen, ein sogenanntes Nymphäum, zeigt Jagdszenen mit Hirschen und Hunden. Im Laden fand man neben Amphoren auch Reste von Bohnen und Getreide. Haus und Laden zeigen, wie eng in Herculaneum Wohnen und Gewerbe verbunden waren.",
+    "en": "Glass paste was more expensive than stone tesserae and allowed brilliant blues and greens impossible with natural stone. The fountain, a so-called nymphaeum, shows hunting scenes with deer and dogs. Besides amphorae, the shop yielded remains of beans and grain. House and shop show how closely living and trading were intertwined in Herculaneum."
+   }
+  },
+  {
+   "id": "herc-bicentenary",
+   "site": "herculaneum",
+   "address": "V 15–16",
+   "coords": [
+    40.8064,
+    14.3476
+   ],
+   "coordsVerified": false,
+   "radius": 18,
+   "images": [],
+   "title": {
+    "de": "Casa del Bicentenario",
+    "en": "House of the Bicentenary"
+   },
+   "orientation": {
+    "de": "Am Decumanus Maximus, der breiten Straße im Norden. Großes Atrium mit Wandmalereien, im Obergeschoss ein kleiner Raum mit kreuzförmigem Abdruck an der Wand.",
+    "en": "On the Decumanus Maximus, the wide street to the north. A large atrium with wall paintings; upstairs, a small room with a cross-shaped mark on the wall."
+   },
+   "text": {
+    "de": "Ausgegraben wurde dieses Haus 1938, zweihundert Jahre nach Beginn der Grabungen in Herculaneum, daher sein Name. Im Obergeschoss fand man in einem kleinen Raum einen kreuzförmigen Abdruck in der Wand und darunter einen hölzernen Schrank. War das ein frühchristliches Kreuz? Oder nur die Spur einer Wandhalterung? Darüber wird bis heute gestritten.\n\nNoch spannender sind Wachstafeln aus dem Haus. Sie erzählen von einem Rechtsstreit: Eine junge Frau, Petronia Iusta, kämpfte vor Gericht darum, als frei geboren anerkannt zu werden, und nicht als Sklavin.",
+    "en": "This house was excavated in 1938, two hundred years after digging began at Herculaneum, hence its name. In a small room upstairs, a cross-shaped mark was found in the wall with a wooden cabinet beneath it. Was it an early Christian cross? Or just the trace of a wall bracket? The debate continues to this day.\n\nEven more gripping are wax tablets from the house. They tell of a lawsuit: a young woman, Petronia Iusta, fought in court to be recognised as freeborn rather than a slave."
+   },
+   "more": {
+    "de": "Petronias Mutter war eine Freigelassene. Ob die Tochter vor oder nach der Freilassung der Mutter geboren wurde, entschied über ihren Status, und genau darüber stritt sie mit der ehemaligen Herrin ihrer Mutter, Calatoria Themis. Zeugen gaben schriftliche Aussagen ab; der Fall ging bis nach Rom. Wie er ausging, wissen wir nicht. Die Tafeln sind eines der seltenen Zeugnisse, in denen gewöhnliche Menschen der Antike mit eigener Geschichte sichtbar werden.",
+    "en": "Petronia's mother was a freedwoman. Whether the daughter was born before or after her mother's manumission decided her status, and that is what she disputed with her mother's former mistress, Calatoria Themis. Witnesses gave written statements; the case went as far as Rome. We do not know how it ended. The tablets are among the rare sources in which ordinary people of antiquity become visible with their own stories."
+   }
+  },
+  {
+   "id": "herc-augustales",
+   "site": "herculaneum",
+   "address": "VI 21–24",
+   "coords": [
+    40.8064,
+    14.347
+   ],
+   "coordsVerified": false,
+   "radius": 18,
+   "images": [],
+   "title": {
+    "de": "Sitz der Augustalen",
+    "en": "College of the Augustales"
+   },
+   "orientation": {
+    "de": "An der Ecke von Cardo III und Decumanus Maximus. Ein quadratischer Saal mit vier Säulen, an der Rückwand große Herkules-Fresken.",
+    "en": "On the corner of Cardo III and the Decumanus Maximus. A square hall with four columns and large frescoes of Hercules on the back wall."
+   },
+   "text": {
+    "de": "Die Augustalen waren Freigelassene, ehemalige Sklaven, die als Priester den Kult des Kaisers pflegten. Für Männer, denen die städtischen Ämter verwehrt blieben, war das der Weg zu Ansehen. Hier trafen sie sich, speisten und repräsentierten.\n\nAn der Rückwand sehen Sie Herkules, den mythischen Gründer der Stadt, wie er in den Olymp aufgenommen wird. Ein Aufsteiger, der zum Gott wird, passendes Bild für Männer, die selbst aufgestiegen waren. In einem kleinen Raum fand man das Skelett eines Mannes auf einem Bett, vielleicht der Hausmeister, der in der Nacht nicht geflohen war.",
+    "en": "The Augustales were freedmen, former slaves, who served as priests of the emperor's cult. For men barred from civic office, this was the route to prestige. Here they met, dined and showed themselves off.\n\nOn the back wall you see Hercules, the town's mythical founder, being received into Olympus. A climber who becomes a god: a fitting image for men who had risen themselves. In a small room the skeleton of a man was found lying on a bed, perhaps the caretaker, who had not fled that night."
+   },
+   "more": {
+    "de": "Der Bau entstand in augusteischer Zeit und wurde laut Inschrift von zwei Brüdern, Aulus Lucius Proculus und Aulus Lucius Iulianus, mit einem Festmahl für die Gemeinde eingeweiht. Die zweite große Malerei zeigt Herkules im Kampf mit dem Flussgott Achelous. Lange galt der Bau auch als Curia, also Ratsgebäude; heute überwiegt die Deutung als Sitz der Augustalen.",
+    "en": "The building dates from the Augustan period and, according to an inscription, was dedicated by two brothers, Aulus Lucius Proculus and Aulus Lucius Iulianus, with a banquet for the community. The second large painting shows Hercules fighting the river god Achelous. The building was long thought to be the curia, the council house; today the Augustales interpretation prevails."
+   }
+  }
+ ]
 }
