@@ -82,7 +82,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .seg-wide { box-shadow: none; border: 1px solid var(--line); margin: 4px 0 8px; }
 .setting-label { margin: 12px 0 0; font-weight: 700; font-size: 15px; }
 .images figure { margin: 0; flex: none; max-width: 100%; scroll-snap-align: start; }
-.images figcaption { font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+.images figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 4px; max-width: 285px; }
 .icon-btn.small { width: auto; padding: 0 10px; height: 40px; box-shadow: none; border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
 
 .banner {

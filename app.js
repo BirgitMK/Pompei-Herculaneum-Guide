@@ -284,10 +284,12 @@
     const imgs = $("cardImages"); imgs.innerHTML = "";
     if (s.images && s.images.length) {
       s.images.forEach(im => {
-        const src = typeof im === "string" ? im : im.src, credit = typeof im === "string" ? "" : (im.credit || "");
+        const obj = typeof im === "string" ? { src: im } : im;
+        const caption = obj.caption ? (obj.caption[S.lang] || obj.caption.en || "") : "";
+        const text = [caption, obj.credit].filter(Boolean).join(" · ");
         const fig = document.createElement("figure");
-        const i = document.createElement("img"); i.src = src; i.alt = s.title[S.lang]; i.loading = "lazy"; fig.appendChild(i);
-        if (credit) { const c = document.createElement("figcaption"); c.textContent = credit; fig.appendChild(c); }
+        const i = document.createElement("img"); i.src = obj.src; i.alt = caption || s.title[S.lang]; i.loading = "lazy"; fig.appendChild(i);
+        if (text) { const c = document.createElement("figcaption"); c.textContent = text; fig.appendChild(c); }
         imgs.appendChild(fig);
       });
     } else {
