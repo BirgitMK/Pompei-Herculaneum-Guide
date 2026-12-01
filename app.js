@@ -20,7 +20,7 @@
       gpsOk: acc => `GPS aktiv, Genauigkeit ca. ${acc} m`, gpsWait: "GPS: warte auf Signal", gpsDenied: "GPS nicht erlaubt. Bitte Ortung für diese Seite freigeben.",
       gpsSim: "Simulation aktiv", voiceRec: "Aufnahme", voiceTts: "Vorschau mit Gerätestimme",
       noPhoto: "Noch kein Foto", far: "Sie sind nicht in der Nähe einer Ausgrabungsstätte. Simulation in den Einstellungen.",
-      north: "Karte genordet", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause"
+      north: "Karte genordet", more: "Mehr erfahren", listenMore: "▶︎ Diesen Teil anhören", moreShort: "Vertiefung", route: "Weg in Google Maps anzeigen", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause"
     },
     en: {
       nearest: "Nearest stop", here: "You are here", noPos: "Waiting for your position …",
@@ -37,7 +37,7 @@
       gpsOk: acc => `GPS on, accuracy about ${acc} m`, gpsWait: "GPS: waiting for signal", gpsDenied: "Location not allowed. Please allow location for this site.",
       gpsSim: "Simulation on", voiceRec: "Recording", voiceTts: "Preview with device voice",
       noPhoto: "No photo yet", far: "You are not near either site. Use simulation in settings.",
-      north: "Map north-up", unverified: "coordinates not yet checked", play: "Play", pause: "Pause"
+      north: "Map north-up", more: "Read more", listenMore: "▶︎ Listen to this part", moreShort: "In depth", route: "Show directions in Google Maps", unverified: "coordinates not yet checked", play: "Play", pause: "Pause"
     }
   };
 
@@ -59,6 +59,7 @@
     gpsState: "wait",
     heading: null,              // degrees from north, or null
     shown: null,                // stop id shown in card
+    part: "main",               // which audio part is loaded: "main" | "more"
     candidate: null, candidateSince: 0,
     listOpen: false,
     lock: null
@@ -259,6 +260,8 @@
     $("cardTitle").textContent = s.title[S.lang];
     $("cardAddress").textContent = s.address + (s.coordsVerified ? "" : ` · ${t("unverified")}`);
     $("cardOrientation").textContent = s.orientation[S.lang];
+    $("routeLink").href = `https://www.google.com/maps/dir/?api=1&destination=${s.coords[0]},${s.coords[1]}&travelmode=walking`;
+    $("routeLink").textContent = t("route");
     const imgs = $("cardImages"); imgs.innerHTML = "";
     if (s.images && s.images.length) {
       s.images.forEach(src => { const i = document.createElement("img"); i.src = src; i.alt = s.title[S.lang]; i.loading = "lazy"; imgs.appendChild(i); });
@@ -267,6 +270,13 @@
     }
     $("cardText").innerHTML = "";
     s.text[S.lang].split(/\n\n+/).forEach(par => { const p = document.createElement("p"); p.textContent = par; $("cardText").appendChild(p); });
+    const more = s.more && s.more[S.lang];
+    $("more").hidden = !more; $("more").open = false;
+    $("moreSummary").textContent = t("more");
+    $("playMore").textContent = t("listenMore");
+    $("moreText").innerHTML = "";
+    if (more) more.split(/\n\n+/).forEach(par => { const p = document.createElement("p"); p.textContent = par; $("moreText").appendChild(p); });
+    S.part = "main";
     $("openToggle").checked = !S.closed.has(s.id);
     $("openLabel").textContent = t("openToday");
     $("sheet").scrollTop = 0;
@@ -278,7 +288,7 @@
   audio.preload = "auto";
   let audioMode = null; // "file" | "tts"
   let ttsUtterance = null, ttsStart = 0, ttsEstimate = 0, ttsTimer = null;
-  const audioUrl = s => `audio/${S.lang}/${s.id}.mp3`;
+  const audioUrl = s => `audio/${S.lang}/${s.id}${S.part === "more" ? "-more" : ""}.mp3`;
 
   async function prepareAudio(s) {
     audioMode = null;
@@ -293,7 +303,7 @@
     if (S.shown !== s.id) return;
     audioMode = ok ? "file" : "tts";
     if (ok) audio.src = url; else audio.removeAttribute("src");
-    $("audioSource").textContent = ok ? t("voiceRec") : t("voiceTts");
+    $("audioSource").textContent = (ok ? t("voiceRec") : t("voiceTts")) + (S.part === "more" ? ` · ${t("moreShort")}` : "");
     $("back15").hidden = !ok;
     setPlayIcon(false);
   }
@@ -308,7 +318,7 @@
       else if ("speechSynthesis" in window) {
         if (speechSynthesis.paused && ttsUtterance) { speechSynthesis.resume(); setPlayIcon(true); return; }
         speechSynthesis.cancel();
-        ttsUtterance = new SpeechSynthesisUtterance(`${s.title[S.lang]}. ${s.text[S.lang]}`);
+        ttsUtterance = new SpeechSynthesisUtterance(S.part === "more" ? s.more[S.lang] : `${s.title[S.lang]}. ${s.text[S.lang]}`);
         ttsUtterance.lang = S.lang === "de" ? "de-DE" : "en-GB";
         const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(S.lang));
         if (v) ttsUtterance.voice = v;
@@ -377,6 +387,7 @@
     let missing = 0;
     for (const s of S.data.stops) for (const l of S.data.languages) {
       if (!(await c.match(`audio/${l}/${s.id}.mp3`))) missing++;
+      if (s.more && !(await c.match(`audio/${l}/${s.id}-more.mp3`))) missing++;
     }
     const shell = await caches.match("content/stops.json");
     return { ready: !!shell, missing };
@@ -455,6 +466,13 @@
     $("navStrip").onclick = () => { const id = $("navStrip").dataset.target; if (id) showStop(id, false); };
     $("closeCard").onclick = () => { stopAudio(); S.shown = null; renderCard(); renderNav(); layoutSheet(); };
     $("playBtn").onclick = () => isPlaying() ? pauseAudio() : playAudio();
+    $("playMore").onclick = async () => {
+      const s = stopById(S.shown); if (!s) return;
+      stopAudio(); S.part = "more"; await prepareAudio(s); playAudio();
+    };
+    $("more").addEventListener("toggle", async () => {
+      if (!$("more").open && S.part === "more") { const s = stopById(S.shown); stopAudio(); S.part = "main"; if (s) await prepareAudio(s); }
+    });
     $("back15").onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
     $("openToggle").onchange = e => {
       const id = S.shown; if (!id) return;

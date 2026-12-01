@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v1";
+const SHELL_VERSION = "shell-v3";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;
@@ -22,7 +22,10 @@ async function cacheMedia(fresh) {
   const urls = [];
   for (const s of data.stops) {
     (s.images || []).forEach(u => urls.push(u));
-    data.languages.forEach(l => urls.push(`audio/${l}/${s.id}.mp3`));
+    data.languages.forEach(l => {
+      urls.push(`audio/${l}/${s.id}.mp3`);
+      if (s.more) urls.push(`audio/${l}/${s.id}-more.mp3`);
+    });
   }
   await Promise.all(urls.map(async u => {
     try {
