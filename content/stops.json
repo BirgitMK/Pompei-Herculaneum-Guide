@@ -42,7 +42,35 @@
    ],
    "coordsVerified": false,
    "radius": 25,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-porta-marina-1.jpg",
+     "caption": {
+      "de": "Das Tor mit seinen zwei Durchgängen",
+      "en": "Double-arched passage",
+      "la": "Porta duplici fornice"
+     },
+     "credit": "© Rene Boulay"
+    },
+    {
+     "src": "images/pompeii-porta-marina-2.jpg",
+     "caption": {
+      "de": "Überwölbter Fußgängerdurchgang",
+      "en": "Vaulted pedestrian passage",
+      "la": "Transitus peditum fornicatus"
+     },
+     "credit": "© Rene Boulay"
+    },
+    {
+     "src": "images/pompeii-porta-marina-3.jpg",
+     "caption": {
+      "de": "Villa Imperiale",
+      "en": "Villa Imperiale",
+      "la": "Villa Imperialis"
+     },
+     "credit": "© Mentnafunangann"
+    }
+   ],
    "title": {
     "de": "Porta Marina",
     "en": "Porta Marina",
@@ -74,7 +102,35 @@
    ],
    "coordsVerified": false,
    "radius": 25,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-basilica-1.jpg",
+     "caption": {
+      "de": "Eingang von der Via Marina",
+      "en": "Entrance from Via Marina",
+      "la": "Aditus a via Marina"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/pompeii-basilica-2.jpg",
+     "caption": {
+      "de": "Das erhöhte Tribunal",
+      "en": "The raised tribunal",
+      "la": "Tribunal elatum"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/pompeii-basilica-3.jpg",
+     "caption": {
+      "de": "Kannelierte Ziegelsäulen",
+      "en": "Fluted brick columns",
+      "la": "Columnae latericiae striatae"
+     },
+     "credit": "© Cavaliere Nero"
+    }
+   ],
    "title": {
     "de": "Basilika",
     "en": "Basilica",
@@ -106,7 +162,35 @@
    ],
    "coordsVerified": false,
    "radius": 22,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-temple-apollo-1.jpg",
+     "caption": {
+      "de": "Säulenhof",
+      "en": "Colonnaded court",
+      "la": "Area porticibus cincta"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/pompeii-temple-apollo-2.jpg",
+     "caption": {
+      "de": "Das hohe Podium",
+      "en": "The high podium",
+      "la": "Podium altum"
+     },
+     "credit": "© Moheen Reyad"
+    },
+    {
+     "src": "images/pompeii-temple-apollo-3.jpg",
+     "caption": {
+      "de": "Bronzestatue des Apollo",
+      "en": "Bronze statue of Apollo",
+      "la": "Signum aeneum Apollinis"
+     },
+     "credit": "© Stephen Chappell"
+    }
+   ],
    "title": {
     "de": "Apollontempel",
     "en": "Temple of Apollo",
