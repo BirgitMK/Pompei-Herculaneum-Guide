@@ -20,7 +20,7 @@
       gpsOk: acc => `GPS aktiv, Genauigkeit ca. ${acc} m`, gpsWait: "GPS: warte auf Signal", gpsDenied: "GPS nicht erlaubt. Bitte Ortung für diese Seite freigeben.",
       gpsSim: "Simulation aktiv", voiceRec: "Aufnahme", voiceTts: "Vorschau mit Gerätestimme",
       noPhoto: "Noch kein Foto", far: "Sie sind nicht in der Nähe einer Ausgrabungsstätte. Simulation in den Einstellungen.",
-      north: "Karte genordet", more: "Mehr erfahren", listenMore: "▶︎ Diesen Teil anhören", moreShort: "Vertiefung", route: "Weg in Google Maps anzeigen", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause"
+      north: "Karte genordet", more: "Mehr erfahren", listenMore: "▶︎ Diesen Teil anhören", moreShort: "Vertiefung", route: "Weg in Google Maps anzeigen", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause", language: "Sprache"
     },
     en: {
       nearest: "Nearest stop", here: "You are here", noPos: "Waiting for your position …",
@@ -37,7 +37,26 @@
       gpsOk: acc => `GPS on, accuracy about ${acc} m`, gpsWait: "GPS: waiting for signal", gpsDenied: "Location not allowed. Please allow location for this site.",
       gpsSim: "Simulation on", voiceRec: "Recording", voiceTts: "Preview with device voice",
       noPhoto: "No photo yet", far: "You are not near either site. Use simulation in settings.",
-      north: "Map north-up", more: "Read more", listenMore: "▶︎ Listen to this part", moreShort: "In depth", route: "Show directions in Google Maps", unverified: "coordinates not yet checked", play: "Play", pause: "Pause"
+      north: "Map north-up", more: "Read more", listenMore: "▶︎ Listen to this part", moreShort: "In depth", route: "Show directions in Google Maps", unverified: "coordinates not yet checked", play: "Play", pause: "Pause", language: "Language"
+    },
+    la: {
+      nearest: "Statio proxima", here: "Hic es", noPos: "Situm tuum exspecto …",
+      noStops: "Nullae adhuc stationes huius loci", allStops: "Omnes stationes", hideList: "Indicem claude",
+      listTitle: "Stationes ordine distantiae", openToday: "Hodie patet",
+      settings: "Optiones", autoPlay: "Recitationem sponte incipe cum advenio",
+      wakeLock: "Lumen tabellae serva", sim: "Simulatio: situm tabulam tangendo pone",
+      simHint: "Ad probandum domi. GPS neglegitur dum simulatio agitur.",
+      compass: "Acum magneticam excita", compassOn: "Acus magnetica agit", compassNone: "Acus magnetica deest",
+      refresh: "Res denuo onera", refreshed: "Res denuo onerantur …",
+      resetOpen: "Omnes stationes rursus patentes nota", close: "Factum",
+      offlineOk: "Sine rete paratum: omnia servata sunt", offlineNo: "Nondum sine rete paratum. Semel cum WLAN aperi.",
+      offlinePartial: n => `Sine rete paratum, ${n} fasciculi soni adhuc desunt`,
+      gpsOk: acc => `GPS agit, accuratio circiter ${acc} m`, gpsWait: "GPS: signum exspecto", gpsDenied: "Situs non permissus. Quaeso situm huic paginae permitte.",
+      gpsSim: "Simulatio agit", voiceRec: "Recitatio", voiceTts: "Praegustatio voce instrumenti",
+      noPhoto: "Nulla adhuc imago", far: "Neutri loco propinquus es. Simulationem in optionibus adhibe.",
+      north: "Tabula ad septentriones versa", unverified: "situs nondum probatus", route: "Iter in Google Maps ostende",
+      more: "Plura cognosce", listenMore: "▶︎ Hanc partem audi", moreShort: "Altius", language: "Lingua",
+      play: "Incipe", pause: "Siste"
     }
   };
 
@@ -264,7 +283,13 @@
     $("routeLink").textContent = t("route");
     const imgs = $("cardImages"); imgs.innerHTML = "";
     if (s.images && s.images.length) {
-      s.images.forEach(src => { const i = document.createElement("img"); i.src = src; i.alt = s.title[S.lang]; i.loading = "lazy"; imgs.appendChild(i); });
+      s.images.forEach(im => {
+        const src = typeof im === "string" ? im : im.src, credit = typeof im === "string" ? "" : (im.credit || "");
+        const fig = document.createElement("figure");
+        const i = document.createElement("img"); i.src = src; i.alt = s.title[S.lang]; i.loading = "lazy"; fig.appendChild(i);
+        if (credit) { const c = document.createElement("figcaption"); c.textContent = credit; fig.appendChild(c); }
+        imgs.appendChild(fig);
+      });
     } else {
       const p = document.createElement("div"); p.className = "placeholder"; p.textContent = t("noPhoto"); imgs.appendChild(p);
     }
@@ -319,8 +344,9 @@
         if (speechSynthesis.paused && ttsUtterance) { speechSynthesis.resume(); setPlayIcon(true); return; }
         speechSynthesis.cancel();
         ttsUtterance = new SpeechSynthesisUtterance(S.part === "more" ? s.more[S.lang] : `${s.title[S.lang]}. ${s.text[S.lang]}`);
-        ttsUtterance.lang = S.lang === "de" ? "de-DE" : "en-GB";
-        const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(S.lang));
+        const ttsLang = { de: "de-DE", en: "en-GB", la: "it-IT" }[S.lang] || "en-GB";
+        ttsUtterance.lang = ttsLang;
+        const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(ttsLang.slice(0, 2)));
         if (v) ttsUtterance.voice = v;
         ttsUtterance.rate = 0.95;
         ttsEstimate = ttsUtterance.text.split(/\s+/).length / 2.4; // seconds, rough
@@ -452,6 +478,8 @@
     document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
     document.querySelectorAll("[data-site]").forEach(b => b.textContent = S.data.sites[b.dataset.site].name[l]);
     document.title = l === "de" ? "Pompeji & Herculaneum" : "Pompeii & Herculaneum";
+    $("langBtn").textContent = l.toUpperCase();
+    $("langLabel").textContent = t("language");
     renderCard(); renderList(); renderNav(); renderSettings(); renderStatus(); drawStops();
   }
 
@@ -463,6 +491,10 @@
   function bind() {
     document.querySelectorAll("[data-site]").forEach(b => b.onclick = () => setSite(b.dataset.site));
     document.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => setLang(b.dataset.lang));
+    $("langBtn").onclick = () => {
+      const langs = S.data.languages, i = langs.indexOf(S.lang);
+      setLang(langs[(i + 1) % langs.length]);
+    };
     $("navStrip").onclick = () => { const id = $("navStrip").dataset.target; if (id) showStop(id, false); };
     $("closeCard").onclick = () => { stopAudio(); S.shown = null; renderCard(); renderNav(); layoutSheet(); };
     $("playBtn").onclick = () => isPlaying() ? pauseAudio() : playAudio();
@@ -524,6 +556,7 @@
     const r = await fetch("content/stops.json", { cache: "no-cache" }).catch(() => null)
       || await caches.match("content/stops.json");
     S.data = await r.json();
+    if (!S.data.languages.includes(S.lang)) S.lang = "de";
     initMap();
     bind();
     setSite(S.site);

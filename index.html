@@ -21,10 +21,7 @@
       <button data-site="pompeii" class="seg-btn">Pompeji</button>
       <button data-site="herculaneum" class="seg-btn">Herculaneum</button>
     </div>
-    <div class="seg" role="group" aria-label="Language">
-      <button data-lang="de" class="seg-btn">DE</button>
-      <button data-lang="en" class="seg-btn">EN</button>
-    </div>
+    <button id="langBtn" class="icon-btn lang-btn" aria-label="Language">DE</button>
     <button id="menuBtn" class="icon-btn" aria-label="Settings" aria-expanded="false">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
@@ -118,6 +115,13 @@
       <div class="status-row">
         <span id="gpsDot" class="dot"></span>
         <span id="gpsText"></span>
+      </div>
+
+      <p id="langLabel" class="setting-label"></p>
+      <div class="seg seg-wide" role="group" aria-label="Language">
+        <button data-lang="de" class="seg-btn">Deutsch</button>
+        <button data-lang="en" class="seg-btn">English</button>
+        <button data-lang="la" class="seg-btn">Latina</button>
       </div>
 
       <label class="toggle-row"><input type="checkbox" id="autoPlay"><span id="autoPlayLabel"></span></label>

@@ -78,6 +78,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   width: 46px; height: 46px; display: grid; place-items: center; flex: none;
   box-shadow: 0 2px 10px rgba(0,0,0,.15);
 }
+.lang-btn { font-weight: 700; font-size: 15px; color: var(--cinnabar); }
+.seg-wide { box-shadow: none; border: 1px solid var(--line); margin: 4px 0 8px; }
+.setting-label { margin: 12px 0 0; font-weight: 700; font-size: 15px; }
+.images figure { margin: 0; flex: none; max-width: 100%; scroll-snap-align: start; }
+.images figcaption { font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
 .icon-btn.small { width: auto; padding: 0 10px; height: 40px; box-shadow: none; border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
 
 .banner {
@@ -140,6 +145,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-left: 4px solid var(--ochre); border-radius: 0 8px 8px 0; font-size: 16px;
 }
 
+.route-link {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; margin-top: 10px;
+  border: 1px solid var(--line); border-radius: var(--radius-ctl); color: var(--ink); font-weight: 700; text-decoration: none;
+}
 .player { display: flex; align-items: center; gap: 12px; margin: 16px 0 4px; }
 .play {
   width: 56px; height: 56px; flex: none; border-radius: 50%; border: 0;
@@ -153,6 +162,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .text { font-size: 18px; line-height: 1.6; max-width: 65ch; }
 .text p { margin: 12px 0; }
 
+.more { border-top: 1px solid var(--line); margin-top: 4px; }
+.more summary {
+  list-style: none; cursor: pointer; padding: 14px 0; font-weight: 700; color: var(--cinnabar);
+  display: flex; align-items: center; gap: 10px; min-height: 48px;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "+"; font-size: 22px; line-height: 1; width: 20px; text-align: center; }
+.more[open] summary::before { content: "−"; }
+.play-more {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border: 1px solid var(--cinnabar); color: var(--cinnabar); background: transparent; border-radius: 22px; font-weight: 700;
+}
 .toggle-row { display: flex; align-items: center; gap: 12px; padding: 12px 0; font-size: 16px; }
 .toggle-row input { width: 24px; height: 24px; accent-color: var(--cinnabar); flex: none; }
 
