@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v3";
+const SHELL_VERSION = "shell-v5";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;
@@ -42,7 +42,8 @@ async function notify(msg) {
 
 self.addEventListener("install", e => {
   e.waitUntil((async () => {
-    await (await caches.open(SHELL_VERSION)).addAll(SHELL);
+    // cache: "reload" bypasses the browser's HTTP cache, so a new version never stores old files
+    await (await caches.open(SHELL_VERSION)).addAll(SHELL.map(u => new Request(u, { cache: "reload" })));
     self.skipWaiting();
   })());
 });
