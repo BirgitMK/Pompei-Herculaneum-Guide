@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v9";
+const SHELL_VERSION = "shell-v12";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;
@@ -53,7 +53,7 @@ self.addEventListener("activate", e => {
     const keep = [SHELL_VERSION, MEDIA, TILES];
     await Promise.all((await caches.keys()).filter(k => !keep.includes(k)).map(k => caches.delete(k)));
     await self.clients.claim();
-    cacheMedia(false).then(() => notify("media-cached")).catch(() => {});
+    cacheMedia(true).then(() => notify("media-cached")).catch(() => {});
   })());
 });
 

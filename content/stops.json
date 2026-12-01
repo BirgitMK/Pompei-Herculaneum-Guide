@@ -40,7 +40,7 @@
     40.7484,
     14.4826
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -100,7 +100,7 @@
     40.7487,
     14.4843
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -160,7 +160,7 @@
     40.7493,
     14.4845
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 22,
    "images": [
     {
@@ -220,9 +220,37 @@
     40.749,
     14.4849
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 40,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-forum-1.jpg",
+     "caption": {
+      "de": "Das Forum, rechts die Basilika",
+      "en": "The Forum, with the Basilica on the right",
+      "la": "Forum, a dextra basilica"
+     },
+     "credit": "© Marco Ober"
+    },
+    {
+     "src": "images/pompeii-forum-2.jpg",
+     "caption": {
+      "de": "Säulenhalle",
+      "en": "Colonnade",
+      "la": "Porticus"
+     },
+     "credit": "© Harlock"
+    },
+    {
+     "src": "images/pompeii-forum-3.jpg",
+     "caption": {
+      "de": "Kentaur von Igor Mitoraj (modern)",
+      "en": "Centaur by Igor Mitoraj (modern)",
+      "la": "Centaurus Igoris Mitoraj (opus recens)"
+     },
+     "credit": "© Marco Ober"
+    }
+   ],
    "title": {
     "de": "Forum",
     "en": "Forum",
@@ -252,9 +280,37 @@
     40.7495,
     14.4843
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 18,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-forum-granary-1.jpg",
+     "caption": {
+      "de": "Offene Arkaden",
+      "en": "Open arcade",
+      "la": "Arcus aperti"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/pompeii-forum-granary-2.jpg",
+     "caption": {
+      "de": "Regale mit Amphoren",
+      "en": "Shelves with amphorae",
+      "la": "Plutei cum amphoris"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/pompeii-forum-granary-3.jpg",
+     "caption": {
+      "de": "Gipsabguss eines Opfers",
+      "en": "Plaster cast of a victim",
+      "la": "Ectypum gypseum victimae"
+     },
+     "credit": "© Mentnafunangann"
+    }
+   ],
    "title": {
     "de": "Granai del Foro",
     "en": "Forum Granary",
@@ -284,9 +340,37 @@
     40.7496,
     14.487
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-lupanar-1.jpg",
+     "caption": {
+      "de": "Das Gebäude mit Balkon",
+      "en": "The building with its balcony",
+      "la": "Aedificium cum maeniano"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-lupanar-2.jpg",
+     "caption": {
+      "de": "Gemauertes Bett",
+      "en": "Masonry bed",
+      "la": "Lectus e caementis"
+     },
+     "credit": "© Deror Avi"
+    },
+    {
+     "src": "images/pompeii-lupanar-3.jpg",
+     "caption": {
+      "de": "Erotisches Fresko",
+      "en": "Erotic fresco",
+      "la": "Pictura amatoria"
+     },
+     "credit": "© Mary Harrsch"
+    }
+   ],
    "title": {
     "de": "Lupanar",
     "en": "Lupanar",
@@ -316,7 +400,7 @@
     40.7492,
     14.4877
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 30,
    "images": [],
    "title": {
@@ -348,7 +432,7 @@
     40.7508,
     14.4839
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -380,9 +464,37 @@
     40.7512,
     14.4848
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 35,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-house-faun-1.jpg",
+     "caption": {
+      "de": "Willkommensmosaik HAVE",
+      "en": "Welcome mosaic",
+      "la": "Emblema salutationis"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-house-faun-2.jpg",
+     "caption": {
+      "de": "Impluvium mit dem tanzenden Faun",
+      "en": "Impluvium with the dancing faun",
+      "la": "Impluvium cum fauno saltante"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-house-faun-3.jpg",
+     "caption": {
+      "de": "Alexandermosaik (Kopie) und Peristyl",
+      "en": "Alexander Mosaic (copy) and peristyle",
+      "la": "Emblema Alexandri (imitatio) et peristylium"
+     },
+     "credit": "© Maarten Heerlin"
+    }
+   ],
    "title": {
     "de": "Casa del Fauno",
     "en": "House of the Faun",
@@ -412,7 +524,7 @@
     40.7521,
     14.4848
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [],
    "title": {
@@ -444,7 +556,7 @@
     40.7478,
     14.4889
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 35,
    "images": [],
    "title": {
@@ -476,7 +588,7 @@
     40.7505,
     14.4937
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 50,
    "images": [],
    "title": {
@@ -508,7 +620,7 @@
     40.7509,
     14.4955
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 50,
    "images": [],
    "title": {
@@ -540,7 +652,7 @@
     40.7536,
     14.4774
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 40,
    "images": [],
    "title": {
@@ -572,7 +684,7 @@
     40.7528,
     14.48
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 40,
    "images": [],
    "title": {
@@ -604,7 +716,7 @@
     40.7484,
     14.4886
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 30,
    "images": [],
    "title": {
@@ -636,7 +748,7 @@
     40.7499,
     14.4874
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -668,7 +780,7 @@
     40.7493,
     14.4893
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -700,7 +812,7 @@
     40.7494,
     14.4905
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 12,
    "images": [],
    "title": {
@@ -732,7 +844,7 @@
     40.7503,
     14.492
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 30,
    "images": [],
    "title": {
@@ -764,7 +876,7 @@
     40.7482,
     14.4958
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [],
    "title": {
@@ -796,7 +908,7 @@
     40.806,
     14.3489
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 30,
    "images": [],
    "title": {
@@ -828,7 +940,7 @@
     40.8049,
     14.3471
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 30,
    "images": [],
    "title": {
@@ -860,7 +972,7 @@
     40.8051,
     14.348
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 20,
    "images": [],
    "title": {
@@ -892,7 +1004,7 @@
     40.8052,
     14.3474
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 20,
    "images": [],
    "title": {
@@ -924,7 +1036,7 @@
     40.8054,
     14.3482
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 20,
    "images": [],
    "title": {
@@ -956,7 +1068,7 @@
     40.8054,
     14.3477
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 20,
    "images": [],
    "title": {
@@ -988,7 +1100,7 @@
     40.8058,
     14.3472
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -1020,7 +1132,7 @@
     40.8057,
     14.3476
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -1052,7 +1164,7 @@
     40.806,
     14.3473
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [],
    "title": {
@@ -1084,7 +1196,7 @@
     40.8061,
     14.3477
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 15,
    "images": [],
    "title": {
@@ -1116,7 +1228,7 @@
     40.8064,
     14.3476
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 18,
    "images": [],
    "title": {
@@ -1148,7 +1260,7 @@
     40.8064,
     14.347
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 18,
    "images": [],
    "title": {
