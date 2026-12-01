@@ -402,7 +402,35 @@
    ],
    "coordsVerified": true,
    "radius": 30,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-stabian-baths-1.jpg",
+     "caption": {
+      "de": "Hof der Palästra",
+      "en": "Palaestra courtyard",
+      "la": "Area palaestrae"
+     },
+     "credit": "© Francoamantea"
+    },
+    {
+     "src": "images/pompeii-stabian-baths-2.jpg",
+     "caption": {
+      "de": "Frigidarium (Kaltbad)",
+      "en": "Frigidarium (cold bath)",
+      "la": "Frigidarium"
+     },
+     "credit": "© Camillo Ferrari"
+    },
+    {
+     "src": "images/pompeii-stabian-baths-3.jpg",
+     "caption": {
+      "de": "Gipsabguss eines Opfers",
+      "en": "Plaster cast of a victim",
+      "la": "Ectypum gypseum victimae"
+     },
+     "credit": "© Mary Harrsch"
+    }
+   ],
    "title": {
     "de": "Stabianer Thermen",
     "en": "Stabian Baths",
@@ -434,7 +462,35 @@
    ],
    "coordsVerified": true,
    "radius": 15,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-house-tragic-poet-1.jpg",
+     "caption": {
+      "de": "Peristyl",
+      "en": "Peristyle",
+      "la": "Peristylium"
+     },
+     "credit": "© Carlo Pelagalli"
+    },
+    {
+     "src": "images/pompeii-house-tragic-poet-2.jpg",
+     "caption": {
+      "de": "Cave canem: Vorsicht vor dem Hund",
+      "en": "Cave canem: beware of the dog",
+      "la": "Cave canem"
+     },
+     "credit": "© Gary Todd"
+    },
+    {
+     "src": "images/pompeii-house-tragic-poet-3.jpg",
+     "caption": {
+      "de": "Opferung der Iphigenie (heute in Neapel)",
+      "en": "Sacrifice of Iphigenia (now in Naples)",
+      "la": "Iphigenia immolanda (nunc Neapoli)"
+     },
+     "credit": "© Carlo Raddato"
+    }
+   ],
    "title": {
     "de": "Haus des Tragischen Dichters",
     "en": "House of the Tragic Poet",
@@ -446,9 +502,9 @@
     "la": "Domus parva in angulo viae ad septentriones Fori. In limine post vitrum emblema canis catenati."
    },
    "text": {
-    "de": "Bleiben Sie an der Schwelle stehen und schauen Sie nach unten. Ein schwarzer Hund mit rotem Halsband, angekettet, die Zähne gefletscht. Darunter die Worte CAVE CANEM: Vorsicht vor dem Hund. Ob hier wirklich ein Hund wachte oder ob das Mosaik nur abschrecken sollte, wissen wir nicht. Aber Sie stehen vor einem der berühmtesten Warnschilder der Welt.\n\nDas Haus selbst ist nicht groß, aber es war kostbar ausgestattet. Seinen Namen erhielt es von einem Mosaik, das Schauspieler bei der Probe zeigt, mit Masken und einem Musiker. Die Wände waren mit großen Bildern aus der griechischen Sage bemalt: Szenen aus der Ilias, die Opferung der Iphigenie, Liebespaare der Mythologie. Die besten Bilder sind heute in Neapel.\n\nDieses Haus hat auch eine moderne Geschichte. Der englische Schriftsteller Edward Bulwer-Lytton besuchte Pompeji und machte es 1834 in seinem Roman ‚Die letzten Tage von Pompeji‘ zum Wohnhaus seines Helden Glaukos. Das Buch wurde ein Welterfolg und prägte für ein Jahrhundert, wie Europa sich Pompeji vorstellte.",
-    "en": "Stop at the threshold and look down. A black dog with a red collar, chained, teeth bared. Beneath it the words CAVE CANEM: beware of the dog. Whether a real dog guarded the house or the mosaic was simply meant to deter, we cannot say. But you are standing before one of the most famous warning signs in the world.\n\nThe house itself is not large, but it was richly fitted out. It takes its name from a mosaic showing actors rehearsing, with masks and a musician. The walls were painted with large scenes from Greek legend: episodes from the Iliad, the sacrifice of Iphigenia, mythological lovers. The finest paintings are now in Naples.\n\nThis house also has a modern story. The English writer Edward Bulwer-Lytton visited Pompeii and in 1834 made it the home of his hero Glaucus in his novel The Last Days of Pompeii. The book became an international bestseller and shaped how Europe imagined Pompeii for a century.",
-    "la": "In limine consiste et despice. Canis niger cum collari rubro, catenatus, dentibus nudatis. Infra verba CAVE CANEM. Utrum canis verus domum custodierit an emblema tantum deterrere voluerit, nescimus. Sed ante unum ex celeberrimis monitis orbis terrarum stas.\n\nDomus ipsa non magna est, sed pretiose ornata erat. Nomen accepit ex emblemate quod histriones meditantes ostendit, cum personis et tibicine. Parietes magnis picturis ex fabulis Graecis picti erant: scaenis ex Iliade, Iphigenia immolanda, amantibus mythologicis. Optimae picturae hodie Neapoli sunt.\n\nHaec domus etiam historiam recentiorem habet. Eduardus Bulwer-Lytton, scriptor Anglicus, Pompeios visitavit et anno MDCCCXXXIV in fabula sua, quae inscribitur ‚Ultimi dies Pompeiorum‘, hanc domum heroi suo Glauco habitationem dedit. Liber per orbem terrarum divulgatus per saeculum fere formavit quomodo Europa Pompeios sibi fingeret."
+    "de": "Bleiben Sie an der Schwelle stehen und schauen Sie nach unten. Ein schwarzer Hund mit rotem Halsband, angekettet, die Zähne gefletscht. Darunter die Worte CAVE CANEM: Vorsicht vor dem Hund. Ob hier wirklich ein Hund wachte oder ob das Mosaik nur abschrecken sollte, wissen wir nicht. Aber Sie stehen vor einem der berühmtesten Warnschilder der Welt.\n\nDas Haus selbst ist nicht groß, aber es war kostbar ausgestattet. Seinen Namen erhielt es von einem Mosaik, das Schauspieler bei der Probe zeigt, mit Masken und einem Musiker. Die Wände waren mit großen Bildern aus der griechischen Sage bemalt: Szenen aus der Ilias, die Opferung der Iphigenie, Liebespaare der Mythologie. Die besten Bilder, darunter die Opferung der Iphigenie aus dem Peristyl, ließen die Ausgräber kurz nach der Freilegung 1824–25 aus den Wänden schneiden und ins Museum nach Neapel bringen, wie es damals üblich war. Die grob ausgeschnittenen Lücken, die Sie in vielen Wänden Pompejis sehen, erzählen dieselbe Geschichte.\n\nDieses Haus hat auch eine moderne Geschichte. Der englische Schriftsteller Edward Bulwer-Lytton besuchte Pompeji und machte es 1834 in seinem Roman ‚Die letzten Tage von Pompeji‘ zum Wohnhaus seines Helden Glaukos. Das Buch wurde ein Welterfolg und prägte für ein Jahrhundert, wie Europa sich Pompeji vorstellte.",
+    "en": "Stop at the threshold and look down. A black dog with a red collar, chained, teeth bared. Beneath it the words CAVE CANEM: beware of the dog. Whether a real dog guarded the house or the mosaic was simply meant to deter, we cannot say. But you are standing before one of the most famous warning signs in the world.\n\nThe house itself is not large, but it was richly fitted out. It takes its name from a mosaic showing actors rehearsing, with masks and a musician. The walls were painted with large scenes from Greek legend: episodes from the Iliad, the sacrifice of Iphigenia, mythological lovers. Soon after the excavation in 1824–25, the finest paintings, including the Sacrifice of Iphigenia from the peristyle, were cut from the walls and taken to the museum in Naples, as was common practice then. The roughly cut gaps you see in many Pompeian walls tell the same story.\n\nThis house also has a modern story. The English writer Edward Bulwer-Lytton visited Pompeii and in 1834 made it the home of his hero Glaucus in his novel The Last Days of Pompeii. The book became an international bestseller and shaped how Europe imagined Pompeii for a century.",
+    "la": "In limine consiste et despice. Canis niger cum collari rubro, catenatus, dentibus nudatis. Infra verba CAVE CANEM. Utrum canis verus domum custodierit an emblema tantum deterrere voluerit, nescimus. Sed ante unum ex celeberrimis monitis orbis terrarum stas.\n\nDomus ipsa non magna est, sed pretiose ornata erat. Nomen accepit ex emblemate quod histriones meditantes ostendit, cum personis et tibicine. Parietes magnis picturis ex fabulis Graecis picti erant: scaenis ex Iliade, Iphigenia immolanda, amantibus mythologicis. Paulo post effossionem annorum MDCCCXXIV–MDCCCXXV optimae picturae, inter quas Iphigenia immolanda ex peristylio, e parietibus excisae et Neapolim in museum translatae sunt, ut tum mos erat. Lacunae rudes quas in multis parietibus Pompeianis vides eandem historiam narrant.\n\nHaec domus etiam historiam recentiorem habet. Eduardus Bulwer-Lytton, scriptor Anglicus, Pompeios visitavit et anno MDCCCXXXIV in fabula sua, quae inscribitur ‚Ultimi dies Pompeiorum‘, hanc domum heroi suo Glauco habitationem dedit. Liber per orbem terrarum divulgatus per saeculum fere formavit quomodo Europa Pompeios sibi fingeret."
    },
    "more": {
     "de": "Das Haus wurde 1824–1825 ausgegraben und gilt als Musterbeispiel eines kompakten Atriumhauses mit Peristyl. Die Ausmalung gehört zum Vierten Stil, also in die letzten Jahrzehnte vor dem Ausbruch. Das Bildprogramm mit Szenen aus dem trojanischen Sagenkreis, darunter die Übergabe der Briseis an die Gesandten Agamemnons, gilt als eines der anspruchsvollsten Pompejis; die Opferung der Iphigenie wird häufig auf ein verlorenes Gemälde des Timanthes zurückgeführt.\n\nDie Benennung nach dem ‚tragischen Dichter‘ beruht auf einer Fehldeutung des Theatermosaiks, das eine Satyrspiel-Probe zeigt. Andrew Wallace-Hadrill nutzt das Haus als Beispiel dafür, wie auch mittelgroße Häuser mit Bildungszitaten soziale Ansprüche markierten.\n\nIn der Rezeptionsgeschichte steht das Haus für die romantische Wiederentdeckung Pompejis: Bulwer-Lyttons Roman löste eine Welle von Bühnenstücken, Gemälden und später Filmen aus.\n\nLiteratur: Andrew Wallace-Hadrill, Houses and Society in Pompeii and Herculaneum (1994); Bettina Bergmann, The Roman House as Memory Theater, Art Bulletin 76 (1994).",
@@ -526,7 +582,35 @@
    ],
    "coordsVerified": true,
    "radius": 25,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-house-vettii-1.jpg",
+     "caption": {
+      "de": "Empfangsraum",
+      "en": "Reception room",
+      "la": "Oecus"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-house-vettii-2.jpg",
+     "caption": {
+      "de": "Atrium",
+      "en": "Atrium",
+      "la": "Atrium"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-house-vettii-3.jpg",
+     "caption": {
+      "de": "Priapus-Fresko am Eingang",
+      "en": "Priapus fresco at the entrance",
+      "la": "Pictura Priapi in aditu"
+     },
+     "credit": "© Stephen Chappell"
+    }
+   ],
    "title": {
     "de": "Casa dei Vettii",
     "en": "House of the Vettii",
@@ -558,7 +642,35 @@
    ],
    "coordsVerified": true,
    "radius": 35,
-   "images": [],
+   "images": [
+    {
+     "src": "images/pompeii-large-theatre-1.jpg",
+     "caption": {
+      "de": "Blick vom Dreieckigen Forum",
+      "en": "Seen from the Triangular Forum",
+      "la": "A Foro Triangulari conspectum"
+     },
+     "credit": "© Rigorius"
+    },
+    {
+     "src": "images/pompeii-large-theatre-2.jpg",
+     "caption": {
+      "de": "Blick auf die Bühne",
+      "en": "View onto the stage",
+      "la": "Prospectus in scaenam"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-large-theatre-3.jpg",
+     "caption": {
+      "de": "Modell Pompejis mit beiden Theatern",
+      "en": "Model of Pompeii with both theatres",
+      "la": "Exemplar Pompeiorum cum ambobus theatris"
+     },
+     "credit": "© William Goodyear"
+    }
+   ],
    "title": {
     "de": "Großes Theater",
     "en": "Large Theatre",
