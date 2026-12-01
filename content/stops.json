@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "languages": ["de", "en"],
+  "sites": {
+    "pompeii": {
+      "name": { "de": "Pompeji", "en": "Pompeii" },
+      "center": [40.7495, 14.4880],
+      "zoom": 16
+    },
+    "herculaneum": {
+      "name": { "de": "Herculaneum", "en": "Herculaneum" },
+      "center": [40.8059, 14.3479],
+      "zoom": 18
+    }
+  },
+  "stops": [
+    {
+      "id": "pompeii-porta-marina",
+      "site": "pompeii",
+      "address": "Porta Marina",
+      "coords": [40.7484, 14.4826],
+      "coordsVerified": false,
+      "radius": 25,
+      "images": [],
+      "title": { "de": "Porta Marina", "en": "Porta Marina" },
+      "orientation": {
+        "de": "Das Stadttor am Haupteingang. Die steile, gepflasterte Rampe führt hinauf in die Stadt.",
+        "en": "The city gate at the main entrance. The steep paved ramp leads up into the town."
+      },
+      "text": {
+        "de": "Die Porta Marina öffnete sich nach Westen, zum Meer hin, das in der Antike deutlich näher lag als heute. Das Tor hat zwei Durchgänge: einen schmalen für Fußgänger und einen breiteren für Lasttiere. Wagen kamen die steile Rampe kaum hinauf, der Warenverkehr lief über andere Tore. Wer hier eintritt, geht denselben Weg wie die Händler, die vom Hafen an der Sarno-Mündung in die Stadt kamen.",
+        "en": "Porta Marina opened to the west, towards the sea, which lay much closer in antiquity than it does today. The gate has two passages: a narrow one for pedestrians and a wider one for pack animals. Carts could barely climb the steep ramp, so wheeled traffic used other gates. Walking in here, you follow the route of traders coming up from the harbour at the mouth of the Sarno."
+      }
+    },
+    {
+      "id": "pompeii-basilica",
+      "site": "pompeii",
+      "address": "VIII 1",
+      "coords": [40.7487, 14.4843],
+      "coordsVerified": false,
+      "radius": 25,
+      "images": [],
+      "title": { "de": "Basilika", "en": "Basilica" },
+      "orientation": {
+        "de": "Rechts der Straße zum Forum, kurz vor dem Platz: ein großer Saal mit Stümpfen mächtiger Ziegelsäulen.",
+        "en": "On the right of the street leading to the Forum, just before the square: a large hall with the stumps of massive brick columns."
+      },
+      "text": {
+        "de": "Die Basilika entstand im späten 2. Jahrhundert v. Chr. und gehört zu den ältesten bekannten Bauten dieses Typs. Hier wurde Recht gesprochen und Handel getrieben. Am hinteren Ende sieht man das erhöhte Tribunal, auf dem die Magistrate saßen. Die Säulen bestehen aus keilförmig gemauerten Ziegeln, die ursprünglich verputzt waren und wie Marmor wirken sollten.",
+        "en": "The Basilica was built in the late 2nd century BC and is among the oldest known buildings of its type. It served as a law court and a place of business. At the far end is the raised tribunal where the magistrates sat. The columns are built from wedge-shaped bricks, originally plastered to look like marble."
+      }
+    },
+    {
+      "id": "pompeii-temple-apollo",
+      "site": "pompeii",
+      "address": "VII 7, 32",
+      "coords": [40.7493, 14.4845],
+      "coordsVerified": false,
+      "radius": 22,
+      "images": [],
+      "title": { "de": "Apollontempel", "en": "Temple of Apollo" },
+      "orientation": {
+        "de": "Westlich des Forums, hinter einer Mauer: ein Tempel auf hohem Podium im Säulenhof, davor die Bronzestatue Apolls als Bogenschütze.",
+        "en": "West of the Forum, behind a wall: a temple on a high podium inside a colonnaded court, with a bronze statue of Apollo as an archer."
+      },
+      "text": {
+        "de": "Der Apollonkult gehört zu den ältesten in Pompeji, das Heiligtum reicht bis ins 6. Jahrhundert v. Chr. zurück. Die heutige Anlage stammt aus samnitischer Zeit und wurde später römisch umgestaltet. Die Bronzestatuen von Apollo und Diana sind Kopien, die Originale stehen im Archäologischen Nationalmuseum Neapel. Vor der Tempeltreppe steht der Altar, an dem geopfert wurde.",
+        "en": "The cult of Apollo is one of the oldest in Pompeii, with the sanctuary dating back to the 6th century BC. The present complex is Samnite and was later remodelled under Rome. The bronze statues of Apollo and Diana are copies; the originals are in the National Archaeological Museum in Naples. The altar for sacrifices stands in front of the temple steps."
+      }
+    },
+    {
+      "id": "pompeii-forum",
+      "site": "pompeii",
+      "address": "Forum",
+      "coords": [40.7490, 14.4849],
+      "coordsVerified": false,
+      "radius": 40,
+      "images": [],
+      "title": { "de": "Forum", "en": "Forum" },
+      "orientation": {
+        "de": "Der große, lang gestreckte Platz. Am Nordende der Jupitertempel, dahinter der Vesuv.",
+        "en": "The large, elongated square. The Temple of Jupiter stands at the north end, with Vesuvius behind it."
+      },
+      "text": {
+        "de": "Das Forum war das politische, religiöse und wirtschaftliche Zentrum der Stadt. Wagen waren hier ausgeschlossen, die Zugänge sind durch Stufen und Steine gesperrt. Die Blickachse ist bewusst inszeniert: Der Jupitertempel steht so, dass der Vesuv genau dahinter aufragt. Viele Gebäude ringsum waren beim Ausbruch 79 n. Chr. noch Baustellen, denn das Erdbeben von 62 oder 63 n. Chr. hatte schwere Schäden hinterlassen.",
+        "en": "The Forum was the political, religious and commercial centre of the city. Carts were kept out; the entrances are blocked by steps and stones. The sightline is deliberate: the Temple of Jupiter is placed so that Vesuvius rises directly behind it. Many surrounding buildings were still under repair in AD 79, after the earthquake of AD 62 or 63 had caused heavy damage."
+      }
+    },
+    {
+      "id": "pompeii-forum-granary",
+      "site": "pompeii",
+      "address": "VII 7, 29",
+      "coords": [40.7495, 14.4843],
+      "coordsVerified": false,
+      "radius": 18,
+      "images": [],
+      "title": { "de": "Granai del Foro", "en": "Forum Granary" },
+      "orientation": {
+        "de": "An der Westseite des Forums, ein offener Bau mit Gittern. Drinnen Regale mit Amphoren und Gipsabgüssen.",
+        "en": "On the west side of the Forum, an open building behind railings. Inside are shelves of amphorae and plaster casts."
+      },
+      "text": {
+        "de": "Ursprünglich wohl als Markthalle gedacht, dient der Bau heute als Depot für Funde. Am eindrücklichsten sind die Gipsabgüsse von Opfern des Ausbruchs. 1863 entwickelte Giuseppe Fiorelli das Verfahren: Die Körper hatten in der erhärteten Asche Hohlräume hinterlassen, die mit Gips ausgegossen wurden. So sind Haltung, Kleidung und manchmal Gesichtszüge erhalten.",
+        "en": "Probably intended as a market hall, the building now serves as a store for finds. Most striking are the plaster casts of victims of the eruption. Giuseppe Fiorelli developed the method in 1863: the bodies had left hollows in the hardened ash, which were filled with plaster. Posture, clothing and sometimes even facial features survive this way."
+      }
+    },
+    {
+      "id": "pompeii-lupanar",
+      "site": "pompeii",
+      "address": "VII 12, 18",
+      "coords": [40.7496, 14.4870],
+      "coordsVerified": false,
+      "radius": 15,
+      "images": [],
+      "title": { "de": "Lupanar", "en": "Lupanar" },
+      "orientation": {
+        "de": "An einer Straßenecke in einer schmalen Gasse, zweigeschossiges Haus. Oft eine Warteschlange vor der Tür.",
+        "en": "On a street corner in a narrow lane, a two-storey building. There is often a queue at the door."
+      },
+      "text": {
+        "de": "Das Lupanar ist das einzige eindeutig als Bordell gebaute Gebäude Pompejis. Im Erdgeschoss liegen fünf kleine Kammern mit gemauerten Betten. Über den Türen zeigen Fresken erotische Szenen, an den Wänden finden sich über hundert Graffiti von Besuchern. Die Frauen, die hier arbeiteten, waren meist Sklavinnen.",
+        "en": "The Lupanar is the only building in Pompeii clearly built as a brothel. The ground floor has five small rooms with masonry beds. Frescoes above the doors show erotic scenes, and the walls carry more than a hundred graffiti left by visitors. The women who worked here were mostly enslaved."
+      }
+    },
+    {
+      "id": "pompeii-stabian-baths",
+      "site": "pompeii",
+      "address": "VII 1, 8",
+      "coords": [40.7492, 14.4877],
+      "coordsVerified": false,
+      "radius": 30,
+      "images": [],
+      "title": { "de": "Stabianer Thermen", "en": "Stabian Baths" },
+      "orientation": {
+        "de": "An der Kreuzung der Via dell'Abbondanza mit der Via Stabiana. Eingang zu einem großen Hof mit Säulengang.",
+        "en": "At the crossroads of Via dell'Abbondanza and Via Stabiana. The entrance opens onto a large colonnaded courtyard."
+      },
+      "text": {
+        "de": "Die Stabianer Thermen sind die ältesten Bäder Pompejis, ihr Kern stammt aus dem 2. Jahrhundert v. Chr. Um die Palästra, den Sporthof, liegen getrennte Bereiche für Männer und Frauen mit Umkleide, Kaltbad, lauwarmem und heißem Raum. Beheizt wurde über Hohlböden und Wandkanäle, durch die heiße Luft aus dem Ofen strömte. Die Stuckdecken im Männerbad gehören zu den schönsten der Stadt.",
+        "en": "The Stabian Baths are the oldest baths in Pompeii, with a core dating from the 2nd century BC. Around the palaestra, the exercise yard, lie separate sections for men and women, each with changing room, cold, warm and hot rooms. Heating came from raised floors and wall channels carrying hot air from the furnace. The stucco vaults in the men's section are among the finest in the city."
+      }
+    },
+    {
+      "id": "pompeii-house-tragic-poet",
+      "site": "pompeii",
+      "address": "VI 8, 3",
+      "coords": [40.7508, 14.4839],
+      "coordsVerified": false,
+      "radius": 15,
+      "images": [],
+      "title": { "de": "Haus des Tragischen Dichters", "en": "House of the Tragic Poet" },
+      "orientation": {
+        "de": "Kleines Haus an einer Straßenecke nördlich des Forums. Am Eingang hinter Glas das Mosaik eines angeketteten Hundes.",
+        "en": "A small house on a corner north of the Forum. Behind glass at the entrance is the mosaic of a chained dog."
+      },
+      "text": {
+        "de": "Berühmt ist das Haus für das Mosaik am Eingang: ein schwarzer Hund mit der Inschrift CAVE CANEM, Vorsicht vor dem Hund. Seinen Namen verdankt es einem Mosaik, das eine Theaterprobe zeigt. Das Haus ist nicht groß, aber reich ausgemalt, mit Szenen aus der griechischen Mythologie. Edward Bulwer-Lytton machte es in seinem Roman ‚Die letzten Tage von Pompeji‘ zum Wohnhaus seines Helden Glaukos.",
+        "en": "The house is famous for the mosaic at its entrance: a black dog with the inscription CAVE CANEM, beware of the dog. Its name comes from a mosaic showing a theatre rehearsal. The house is not large but richly painted, with scenes from Greek mythology. Edward Bulwer-Lytton made it the home of his hero Glaucus in his novel The Last Days of Pompeii."
+      }
+    },
+    {
+      "id": "pompeii-house-faun",
+      "site": "pompeii",
+      "address": "VI 12, 2",
+      "coords": [40.7512, 14.4848],
+      "coordsVerified": false,
+      "radius": 35,
+      "images": [],
+      "title": { "de": "Casa del Fauno", "en": "House of the Faun" },
+      "orientation": {
+        "de": "An der Via della Fortuna. Im Atrium gleich hinter dem Eingang steht die kleine Bronzefigur eines tanzenden Fauns.",
+        "en": "On Via della Fortuna. A small bronze of a dancing faun stands in the atrium just inside the entrance."
+      },
+      "text": {
+        "de": "Mit rund 3.000 Quadratmetern ist die Casa del Fauno das größte Wohnhaus Pompejis und nimmt einen ganzen Häuserblock ein. Sie entstand im 2. Jahrhundert v. Chr. für eine sehr wohlhabende Familie. In einer Exedra lag das Alexandermosaik mit der Schlacht zwischen Alexander dem Großen und Dareios, aus über einer Million Steinchen. Das Original und der Faun sind in Neapel, vor Ort sieht man Kopien.",
+        "en": "At around 3,000 square metres, the House of the Faun is the largest house in Pompeii and fills an entire block. It was built in the 2nd century BC for a very wealthy family. An exedra held the Alexander Mosaic, showing the battle between Alexander the Great and Darius, made of over a million tesserae. The original and the faun are in Naples; copies are on site."
+      }
+    },
+    {
+      "id": "pompeii-house-vettii",
+      "site": "pompeii",
+      "address": "VI 15, 1",
+      "coords": [40.7521, 14.4848],
+      "coordsVerified": false,
+      "radius": 25,
+      "images": [],
+      "title": { "de": "Casa dei Vettii", "en": "House of the Vettii" },
+      "orientation": {
+        "de": "Im Norden der Stadt, am Vicolo dei Vettii. Im Eingang das Fresko eines Gottes, der seinen Phallus auf eine Waage legt.",
+        "en": "In the north of the town, on Vicolo dei Vettii. In the entrance is a fresco of a god weighing his phallus on a scale."
+      },
+      "text": {
+        "de": "Das Haus gehörte zwei Brüdern, Aulus Vettius Restitutus und Aulus Vettius Conviva, ehemaligen Sklaven, die als Händler reich geworden waren. Ihre Ausmalung im Vierten Stil gehört zum Besten, was Pompeji bietet, darunter ein Fries mit Eroten bei der Arbeit als Winzer, Goldschmiede und Parfümhersteller. Das Fresko des Priapus am Eingang sollte Wohlstand sichern und Unglück abwehren. Nach langer Restaurierung ist das Haus seit 2023 wieder zugänglich.",
+        "en": "The house belonged to two brothers, Aulus Vettius Restitutus and Aulus Vettius Conviva, former slaves who had grown rich in trade. Its Fourth Style paintings are among the best in Pompeii, including a frieze of cupids working as vintners, goldsmiths and perfume makers. The fresco of Priapus at the entrance was meant to secure wealth and ward off misfortune. After a long restoration, the house reopened in 2023."
+      }
+    },
+    {
+      "id": "pompeii-large-theatre",
+      "site": "pompeii",
+      "address": "VIII 7, 20",
+      "coords": [40.7478, 14.4889],
+      "coordsVerified": false,
+      "radius": 35,
+      "images": [],
+      "title": { "de": "Großes Theater", "en": "Large Theatre" },
+      "orientation": {
+        "de": "Im Süden der Stadt, in den Hang gebaut. Von oben blickt man in das halbrunde Zuschauerrund, daneben liegt das kleinere, überdachte Odeion.",
+        "en": "In the south of the town, built into the slope. From the top you look into the semicircular auditorium; the smaller, once-roofed Odeion is next to it."
+      },
+      "text": {
+        "de": "Das Theater entstand im 2. Jahrhundert v. Chr. nach griechischem Vorbild und nutzt den natürlichen Hang. Es fasste rund 5.000 Zuschauer. In augusteischer Zeit ließ die Familie der Holconii es ausbauen und stiftete die Logen und Sitzreihen. Gespielt wurden Tragödien, Komödien und vor allem die beliebten Pantomimen.",
+        "en": "The theatre was built in the 2nd century BC on a Greek model, using the natural slope. It held around 5,000 spectators. Under Augustus the Holconius family paid for its enlargement, including boxes and rows of seats. It staged tragedies, comedies and above all the popular pantomimes."
+      }
+    },
+    {
+      "id": "pompeii-palaestra",
+      "site": "pompeii",
+      "address": "II 7",
+      "coords": [40.7505, 14.4937],
+      "coordsVerified": false,
+      "radius": 50,
+      "images": [],
+      "title": { "de": "Große Palästra", "en": "Great Palaestra" },
+      "orientation": {
+        "de": "Neben dem Amphitheater: ein riesiger, von Säulen umgebener Hof mit Platanenreihen und einem großen Becken in der Mitte.",
+        "en": "Next to the amphitheatre: a huge colonnaded courtyard with rows of plane trees and a large pool in the middle."
+      },
+      "text": {
+        "de": "Die Große Palästra entstand unter Augustus als Trainingsgelände, vor allem für die Jugend der Stadt. In der Mitte lag ein großes Schwimmbecken. Die Platanen sind neu gepflanzt, und zwar dort, wo Archäologen die Wurzelhohlräume der antiken Bäume gefunden haben. Im Hof starben beim Ausbruch zahlreiche Menschen auf der Flucht.",
+        "en": "The Great Palaestra was built under Augustus as a training ground, mainly for the city's young men. A large swimming pool lay at its centre. The plane trees are replanted exactly where archaeologists found the root cavities of the ancient trees. Many people died here while fleeing the eruption."
+      }
+    },
+    {
+      "id": "pompeii-amphitheatre",
+      "site": "pompeii",
+      "address": "II 6",
+      "coords": [40.7509, 14.4955],
+      "coordsVerified": false,
+      "radius": 50,
+      "images": [],
+      "title": { "de": "Amphitheater", "en": "Amphitheatre" },
+      "orientation": {
+        "de": "Am Ostrand der Stadt, an die Stadtmauer gebaut. Außen die Doppeltreppen, die zu den oberen Rängen führen.",
+        "en": "At the eastern edge of the town, built against the city wall. On the outside are the double staircases to the upper seats."
+      },
+      "text": {
+        "de": "Das Amphitheater wurde um 70 v. Chr. gebaut und ist das älteste erhaltene Steinamphitheater der Welt. Es fasste etwa 20.000 Zuschauer, mehr als Pompeji Einwohner hatte. Im Jahr 59 n. Chr. kam es hier zu einer Massenschlägerei zwischen Pompejanern und Besuchern aus Nuceria, mit Toten. Tacitus berichtet, dass der Senat daraufhin Spiele in Pompeji für zehn Jahre verbot.",
+        "en": "The amphitheatre was built around 70 BC and is the oldest surviving stone amphitheatre in the world. It held about 20,000 spectators, more than Pompeii had inhabitants. In AD 59 a riot broke out here between Pompeians and visitors from Nuceria, with deaths. Tacitus reports that the Senate then banned games in Pompeii for ten years."
+      }
+    }
+  ]
+}
