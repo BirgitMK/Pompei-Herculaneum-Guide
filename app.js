@@ -413,7 +413,8 @@
     if (!("caches" in window) || !navigator.serviceWorker || !navigator.serviceWorker.controller) return { ready: false };
     const c = await caches.open("guide-media");
     let missing = 0;
-    for (const s of S.data.stops) for (const l of S.data.languages) {
+    const l = S.lang;   // only the selected language is stored on the phone
+    for (const s of S.data.stops) {
       if (!(await c.match(`audio/${l}/${s.id}.mp3`))) missing++;
       if (s.more && !(await c.match(`audio/${l}/${s.id}-more.mp3`))) missing++;
     }
@@ -483,6 +484,11 @@
     $("langBtn").textContent = l.toUpperCase();
     $("langLabel").textContent = t("language");
     renderCard(); renderList(); renderNav(); renderSettings(); renderStatus(); drawStops();
+    postToWorker({ type: "cache-lang", lang: l });   // store this language's audio for offline use
+  }
+  function postToWorker(msg) {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.ready.then(reg => reg.active && reg.active.postMessage(msg)).catch(() => {});
   }
 
   function layoutSheet() {
@@ -529,7 +535,7 @@
     };
     $("compassBtn").onclick = enableCompass;
     $("refreshBtn").onclick = () => {
-      if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage("refresh");
+      postToWorker({ type: "refresh", lang: S.lang });
       showBanner(t("refreshed"));
     };
     $("resetOpenBtn").onclick = () => { S.closed.clear(); store.set("closed", []); drawStops(); renderList(); renderCard(); renderNav(); };

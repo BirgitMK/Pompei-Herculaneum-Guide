@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v22";
+const SHELL_VERSION = "shell-v23";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;
@@ -13,8 +13,8 @@ const SHELL = [
   "icons/icon-192.png", "icons/icon-512.png"
 ];
 
-// Download every image and audio file listed in stops.json (missing audio is skipped silently)
-async function cacheMedia(fresh) {
+// Download every image listed in stops.json, plus the audio of one language (missing audio is skipped silently)
+async function cacheMedia(fresh, lang) {
   const cache = await caches.open(MEDIA);
   const res = await fetch("content/stops.json", { cache: "no-cache" });
   const data = await res.clone().json();
@@ -22,10 +22,10 @@ async function cacheMedia(fresh) {
   const urls = [];
   for (const s of data.stops) {
     (s.images || []).forEach(u => urls.push(typeof u === "string" ? u : u.src));
-    data.languages.forEach(l => {
-      urls.push(`audio/${l}/${s.id}.mp3`);
-      if (s.more) urls.push(`audio/${l}/${s.id}-more.mp3`);
-    });
+    if (lang) {
+      urls.push(`audio/${lang}/${s.id}.mp3`);
+      if (s.more) urls.push(`audio/${lang}/${s.id}-more.mp3`);
+    }
   }
   await Promise.all(urls.map(async u => {
     try {
@@ -53,13 +53,17 @@ self.addEventListener("activate", e => {
     const keep = [SHELL_VERSION, MEDIA, TILES];
     await Promise.all((await caches.keys()).filter(k => !keep.includes(k)).map(k => caches.delete(k)));
     await self.clients.claim();
-    cacheMedia(true).then(() => notify("media-cached")).catch(() => {});
+    cacheMedia(true, null).then(() => notify("media-cached")).catch(() => {});
   })());
 });
 
 self.addEventListener("message", e => {
-  if (e.data === "refresh") {
-    e.waitUntil(cacheMedia(true).then(() => notify("content-updated")).catch(() => {}));
+  const m = typeof e.data === "string" ? { type: e.data } : (e.data || {});
+  if (m.type === "refresh") {
+    e.waitUntil(cacheMedia(true, m.lang).then(() => notify("content-updated")).catch(() => {}));
+  }
+  if (m.type === "cache-lang" && m.lang) {
+    e.waitUntil(cacheMedia(false, m.lang).then(() => notify("media-cached")).catch(() => {}));
   }
 });
 
