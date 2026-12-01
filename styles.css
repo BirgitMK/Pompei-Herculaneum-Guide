@@ -81,8 +81,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .lang-btn { font-weight: 700; font-size: 15px; color: var(--cinnabar); }
 .seg-wide { box-shadow: none; border: 1px solid var(--line); margin: 4px 0 8px; }
 .setting-label { margin: 12px 0 0; font-weight: 700; font-size: 15px; }
-.images figure { margin: 0; flex: none; max-width: 100%; scroll-snap-align: start; }
-.images figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 4px; max-width: 285px; }
+.images figure { margin: 0; flex: none; max-width: 100%; scroll-snap-align: start; display: flex; flex-direction: column; }
+.images figcaption { font-size: 13px; line-height: 1.35; color: var(--ink-soft); margin-top: 4px; width: 0; min-width: 100%; }
 .icon-btn.small { width: auto; padding: 0 10px; height: 40px; box-shadow: none; border: 1px solid var(--line); font-weight: 700; font-size: 14px; }
 
 .banner {
