@@ -325,7 +325,11 @@
     let ok = false;
     try {
       if ("caches" in window && await caches.match(url)) ok = true;
-      else { const r = await fetch(url, { method: "HEAD" }); ok = r.ok && (r.headers.get("content-type") || "").includes("audio"); }
+      else {
+        // no-store: never reuse an earlier "not found" answer from the browser's cache
+        const r = await fetch(url, { method: "HEAD", cache: "no-store" });
+        ok = r.ok && !(r.headers.get("content-type") || "").includes("text/html");
+      }
     } catch {}
     if (S.shown !== s.id) return;
     audioMode = ok ? "file" : "tts";
