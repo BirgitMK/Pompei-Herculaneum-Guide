@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v28";
+const SHELL_VERSION = "shell-v30";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;
@@ -14,7 +14,7 @@ const SHELL = [
 ];
 
 // Download every image listed in stops.json, plus the audio of one language (missing audio is skipped silently)
-async function cacheMedia(fresh, lang) {
+async function cacheMedia(fresh, lang, onProgress) {
   const cache = await caches.open(MEDIA);
   const res = await fetch("content/stops.json", { cache: "no-cache" });
   const data = await res.clone().json();
@@ -27,12 +27,16 @@ async function cacheMedia(fresh, lang) {
       if (s.more) urls.push(`audio/${lang}/${s.id}-more.mp3`);
     }
   }
+  let done = 0;
+  const tick = () => { done++; if (onProgress && (done % 5 === 0 || done === urls.length)) onProgress(done, urls.length); };
+  if (onProgress) onProgress(0, urls.length);
   await Promise.all(urls.map(async u => {
     try {
       if (!fresh && await cache.match(u)) return;
       const r = await fetch(u, { cache: "no-cache" });
       if (r.ok) await cache.put(u, r); else if (fresh) await cache.delete(u);
     } catch { /* offline or missing: keep whatever is cached */ }
+    tick();
   }));
 }
 
@@ -60,7 +64,8 @@ self.addEventListener("activate", e => {
 self.addEventListener("message", e => {
   const m = typeof e.data === "string" ? { type: e.data } : (e.data || {});
   if (m.type === "refresh") {
-    e.waitUntil(cacheMedia(true, m.lang).then(() => notify("content-updated")).catch(() => {}));
+    e.waitUntil(cacheMedia(true, m.lang, (done, total) => notify({ type: "progress", done, total }))
+      .then(() => notify("content-updated")).catch(() => notify("refresh-failed")));
   }
   if (m.type === "cache-lang" && m.lang) {
     e.waitUntil(cacheMedia(false, m.lang).then(() => notify("media-cached")).catch(() => {}));

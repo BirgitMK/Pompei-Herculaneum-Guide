@@ -6,6 +6,7 @@
   // ---------- UI strings ----------
   const T = {
     de: {
+      refreshing: (d, n) => `Lädt neu … ${d} von ${n}`, refreshFail: "Neu laden nicht möglich. Bitte mit dem Internet verbinden und erneut versuchen.",
       introSub: "Ein Bild- und Audioführer, der Sie von Station zu Station begleitet.", choose: "Wohin geht es?",
       stopsN: n => `${n} Stationen`, youAreHere: "Sie sind hier", howTo: "So funktioniert der Führer", credits: "Bildnachweise und Quellen", home: "Startseite",
       howHtml: `<ol class="steps">
@@ -36,6 +37,7 @@
       north: "Karte genordet", more: "Mehr erfahren", listenMore: "▶︎ Diesen Teil anhören", moreShort: "Vertiefung", route: "Weg in Google Maps anzeigen", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause", language: "Sprache"
     },
     en: {
+      refreshing: (d, n) => `Reloading … ${d} of ${n}`, refreshFail: "Could not reload. Please connect to the internet and try again.",
       introSub: "A picture and audio guide that takes you from stop to stop.", choose: "Where are you going?",
       stopsN: n => `${n} stops`, youAreHere: "You are here", howTo: "How the guide works", credits: "Photo credits and sources", home: "Start page",
       howHtml: `<ol class="steps">
@@ -66,6 +68,7 @@
       north: "Map north-up", more: "Read more", listenMore: "▶︎ Listen to this part", moreShort: "In depth", route: "Show directions in Google Maps", unverified: "coordinates not yet checked", play: "Play", pause: "Pause", language: "Language"
     },
     la: {
+      refreshing: (d, n) => `Denuo onerantur … ${d} ex ${n}`, refreshFail: "Denuo onerari non potest. Quaeso cum interrete coniunge et iterum tempta.",
       introSub: "Dux imaginibus et voce, qui te a statione ad stationem comitatur.", choose: "Quo tendis?",
       stopsN: n => `${n} stationes`, youAreHere: "Hic es", howTo: "Quomodo dux utendus sit", credits: "Auctores imaginum et fontes", home: "Pagina prima",
       howHtml: `<ol class="steps">
@@ -486,7 +489,7 @@
     $("simHint").textContent = t("simHint");
     $("compassBtn").textContent = compassActive ? t("compassOn") : t("compass");
     $("compassBtn").disabled = compassActive;
-    $("refreshBtn").textContent = t("refresh");
+    if (!S.refreshing) $("refreshBtn").textContent = t("refresh");
     $("resetOpenBtn").textContent = t("resetOpen");
     $("closeSettings").textContent = t("close");
     $("autoPlay").checked = S.autoPlay; $("wakeLock").checked = S.wakeLock; $("simMode").checked = S.sim;
@@ -643,14 +646,23 @@
     };
     $("compassBtn").onclick = enableCompass;
     $("refreshBtn").onclick = () => {
+      if (!navigator.onLine) { showBanner(t("refreshFail")); return; }
+      S.refreshing = true;
+      $("refreshBtn").disabled = true; $("refreshBtn").textContent = t("refreshed");
       postToWorker({ type: "refresh", lang: S.lang });
-      showBanner(t("refreshed"));
+      clearTimeout(S.refreshTimer);   // safety net if the worker never answers
+      S.refreshTimer = setTimeout(() => { if (S.refreshing) refreshFailed(); }, 180000);
     };
     $("resetOpenBtn").onclick = () => { S.closed.clear(); store.set("closed", []); drawStops(); renderList(); renderCard(); renderNav(); };
     map.on("zoomend", drawStops);
     // Wake lock needs a user gesture on some browsers
     document.addEventListener("pointerdown", applyWakeLock, { once: true });
     window.addEventListener("resize", layoutSheet);
+  }
+  function refreshFailed() {
+    S.refreshing = false; clearTimeout(S.refreshTimer);
+    $("refreshBtn").disabled = false; $("refreshBtn").textContent = t("refresh");
+    showBanner(t("refreshFail"));
   }
   let bannerTimer;
   function showBanner(msg) {
@@ -663,7 +675,13 @@
     navigator.serviceWorker.register("sw.js").catch(() => {});
     navigator.serviceWorker.addEventListener("message", e => {
       if (e.data === "content-updated") location.reload();
-      if (e.data === "media-cached") renderStatus();
+      if (e.data === "refresh-failed") refreshFailed();
+      if (e.data && e.data.type === "progress" && S.refreshing) {
+        $("refreshBtn").textContent = t("refreshing")(e.data.done, e.data.total);
+        clearTimeout(S.refreshTimer);
+        S.refreshTimer = setTimeout(() => { if (S.refreshing) refreshFailed(); }, 180000);
+      }
+      if (e.data === "media-cached") { renderStatus(); renderIntro(); }
     });
   }
 
