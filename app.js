@@ -6,6 +6,19 @@
   // ---------- UI strings ----------
   const T = {
     de: {
+      introSub: "Ein Bild- und Audioführer, der Sie von Station zu Station begleitet.", choose: "Wohin geht es?",
+      stopsN: n => `${n} Stationen`, youAreHere: "Sie sind hier", howTo: "So funktioniert der Führer", credits: "Bildnachweise und Quellen", home: "Startseite",
+      howHtml: `<ol class="steps">
+<li><b>Vor dem Besuch:</b> Öffnen Sie den Führer einmal im WLAN und wählen Sie Ihre Sprache. Texte, Fotos und Audio werden dann auf dem Telefon gespeichert, und der Führer funktioniert auch ohne Netz. Unten auf der Startseite sehen Sie, ob alles bereit ist.</li>
+<li><b>Auf den Startbildschirm legen:</b> Wählen Sie im Browsermenü „Zum Home-Bildschirm“. Dann öffnet sich der Führer wie eine App.</li>
+<li><b>Vor Ort:</b> Wählen Sie Pompeji oder Herculaneum und erlauben Sie den Zugriff auf Ihren Standort. Der rote Pfeil unten zeigt zur nächsten Station und nennt die Entfernung.</li>
+<li><b>An einer Station:</b> Sobald Sie ankommen, öffnet sich die Station von selbst. Sie hören eine kurze Geschichte von etwa einer Minute; unter „Mehr erfahren“ folgt eine Vertiefung mit Literatur.</li>
+<li><b>Frei wählen:</b> „Alle Stationen“ zeigt die Liste nach Entfernung. Ist eine Station gesperrt, schalten Sie dort „Heute geöffnet“ aus; der Pfeil überspringt sie dann.</li>
+<li><b>Zu Hause ausprobieren:</b> Schalten Sie in den Einstellungen die Simulation ein und tippen Sie auf die Karte, um Ihren Standort zu setzen.</li>
+</ol>
+<p>Öffnungszeiten und Sperrungen ändern sich oft. Bitte prüfen Sie vor dem Besuch die Seiten der Archäologischen Parks: <a href="https://pompeiisites.org" target="_blank" rel="noopener">Pompeji</a> · <a href="https://ercolano.cultura.gov.it" target="_blank" rel="noopener">Herculaneum</a>.</p>`,
+      creditsIntro: "Die Fotos stammen von den genannten Fotografinnen und Fotografen, überwiegend über Wikimedia Commons.",
+      creditsOther: "Karte: © OpenStreetMap-Mitwirkende. Stimmen: KI-Sprachausgabe (OpenAI). Schrift: Atkinson Hyperlegible (Braille Institute).",
       nearest: "Nächste Station", here: "Sie sind hier", noPos: "Warte auf Ihre Position …",
       noStops: "Noch keine Stationen für diesen Ort", allStops: "Alle Stationen", hideList: "Liste schließen",
       listTitle: "Stationen nach Entfernung", openToday: "Heute geöffnet",
@@ -23,6 +36,19 @@
       north: "Karte genordet", more: "Mehr erfahren", listenMore: "▶︎ Diesen Teil anhören", moreShort: "Vertiefung", route: "Weg in Google Maps anzeigen", unverified: "Koordinaten noch ungeprüft", play: "Abspielen", pause: "Pause", language: "Sprache"
     },
     en: {
+      introSub: "A picture and audio guide that takes you from stop to stop.", choose: "Where are you going?",
+      stopsN: n => `${n} stops`, youAreHere: "You are here", howTo: "How the guide works", credits: "Photo credits and sources", home: "Start page",
+      howHtml: `<ol class="steps">
+<li><b>Before your visit:</b> Open the guide once on wifi and choose your language. Texts, photos and audio are then stored on your phone, and the guide works without a connection. The bottom of the start page shows whether everything is ready.</li>
+<li><b>Add it to your home screen:</b> Choose “Add to Home Screen” in your browser menu. The guide then opens like an app.</li>
+<li><b>On site:</b> Choose Pompeii or Herculaneum and allow access to your location. The red arrow at the bottom points to the nearest stop and shows the distance.</li>
+<li><b>At a stop:</b> As soon as you arrive, the stop opens by itself. You hear a short story of about a minute; “Read more” adds an in-depth section with literature.</li>
+<li><b>Choose freely:</b> “All stops” shows the list by distance. If a stop is closed, switch off “Open today” there, and the arrow will skip it.</li>
+<li><b>Try it at home:</b> Turn on simulation in the settings and tap the map to set your position.</li>
+</ol>
+<p>Opening hours and closures change often. Please check the archaeological parks’ websites before your visit: <a href="https://pompeiisites.org" target="_blank" rel="noopener">Pompeii</a> · <a href="https://ercolano.cultura.gov.it" target="_blank" rel="noopener">Herculaneum</a>.</p>`,
+      creditsIntro: "The photos are by the photographers named, mostly via Wikimedia Commons.",
+      creditsOther: "Map: © OpenStreetMap contributors. Voices: AI speech (OpenAI). Font: Atkinson Hyperlegible (Braille Institute).",
       nearest: "Nearest stop", here: "You are here", noPos: "Waiting for your position …",
       noStops: "No stops for this site yet", allStops: "All stops", hideList: "Close list",
       listTitle: "Stops by distance", openToday: "Open today",
@@ -40,6 +66,19 @@
       north: "Map north-up", more: "Read more", listenMore: "▶︎ Listen to this part", moreShort: "In depth", route: "Show directions in Google Maps", unverified: "coordinates not yet checked", play: "Play", pause: "Pause", language: "Language"
     },
     la: {
+      introSub: "Dux imaginibus et voce, qui te a statione ad stationem comitatur.", choose: "Quo tendis?",
+      stopsN: n => `${n} stationes`, youAreHere: "Hic es", howTo: "Quomodo dux utendus sit", credits: "Auctores imaginum et fontes", home: "Pagina prima",
+      howHtml: `<ol class="steps">
+<li><b>Ante visitationem:</b> Ducem semel cum WLAN aperi et linguam elige. Tum verba, imagines, voces in telephono servantur, et dux etiam sine rete operatur. In ima pagina prima vides an omnia parata sint.</li>
+<li><b>In tabulam primam pone:</b> In indice navigatri elige „Ad tabulam primam adde“. Tum dux ut applicatio aperitur.</li>
+<li><b>In loco:</b> Pompeios aut Herculaneum elige et situm tuum cognosci permitte. Sagitta rubra infra ad stationem proximam monstrat et distantiam indicat.</li>
+<li><b>Ad stationem:</b> Cum advenis, statio sponte aperitur. Fabulam brevem circiter unius minutae audis; sub „Plura cognosce“ sequitur pars altior cum libris.</li>
+<li><b>Libere elige:</b> „Omnes stationes“ indicem ordine distantiae ostendit. Si statio clausa est, ibi „Hodie patet“ exstingue; sagitta eam tum praeterit.</li>
+<li><b>Domi experire:</b> In optionibus simulationem excita et tabulam tange ut situm tuum ponas.</li>
+</ol>
+<p>Horae aditus et clausurae saepe mutantur. Ante visitationem paginas parcorum archaeologicorum inspice: <a href="https://pompeiisites.org" target="_blank" rel="noopener">Pompeii</a> · <a href="https://ercolano.cultura.gov.it" target="_blank" rel="noopener">Herculaneum</a>.</p>`,
+      creditsIntro: "Imagines a photographis nominatis factae sunt, plerumque per Wikimedia Commons.",
+      creditsOther: "Tabula: © OpenStreetMap. Voces: loquela artificiosa (OpenAI). Litterae: Atkinson Hyperlegible (Braille Institute).",
       nearest: "Statio proxima", here: "Hic es", noPos: "Situm tuum exspecto …",
       noStops: "Nullae adhuc stationes huius loci", allStops: "Omnes stationes", hideList: "Indicem claude",
       listTitle: "Stationes ordine distantiae", openToday: "Hodie patet",
@@ -487,7 +526,7 @@
     document.title = l === "de" ? "Pompeji & Herculaneum" : "Pompeii & Herculaneum";
     $("langBtn").textContent = l.toUpperCase();
     $("langLabel").textContent = t("language");
-    renderCard(); renderList(); renderNav(); renderSettings(); renderStatus(); drawStops();
+    renderCard(); renderList(); renderNav(); renderSettings(); renderStatus(); drawStops(); renderIntro(); renderPage();
     postToWorker({ type: "cache-lang", lang: l });   // store this language's audio for offline use
   }
   function postToWorker(msg) {
@@ -497,6 +536,64 @@
 
   function layoutSheet() {
     requestAnimationFrame(() => document.documentElement.style.setProperty("--sheet-h", `${$("sheet").offsetHeight}px`));
+  }
+
+  // ---------- Start page and information pages ----------
+  function showIntro() {
+    $("intro").hidden = false; renderIntro();
+    $("intro").scrollTop = 0;
+  }
+  function enterSite(key) {
+    $("intro").hidden = true;
+    setSite(key);
+    startGps();   // asks for location only once a site has been chosen; stays on in simulation mode, fixes are ignored
+    applyWakeLock(); layoutSheet();
+  }
+  async function renderIntro() {
+    if (!S.data) return;
+    const l = S.lang;
+    $("introTitle").textContent = l === "de" ? "Pompeji & Herculaneum" : "Pompeii & Herculaneum";
+    $("introSub").textContent = t("introSub");
+    $("introChoose").textContent = t("choose");
+    document.querySelectorAll("[data-go]").forEach(b => {
+      const key = b.dataset.go, n = S.data.stops.filter(s => s.site === key).length;
+      const near = S.pos && !S.sim && dist([S.pos.lat, S.pos.lon], S.data.sites[key].center) <= SITE_RADIUS_M;
+      b.querySelector(".site-name").textContent = S.data.sites[key].name[l];
+      b.querySelector(".site-meta").textContent = t("stopsN")(n) + (near ? ` · ${t("youAreHere")}` : "");
+      b.classList.toggle("here", !!near);
+    });
+    $("howBtn").textContent = t("howTo");
+    $("introSettingsBtn").textContent = t("settings");
+    $("creditsBtn").textContent = t("credits");
+    $("homeBtn").setAttribute("aria-label", t("home"));
+    if ($("intro").hidden) return;
+    const o = await offlineStatus(), d = $("introOfflineDot");
+    d.className = "dot";
+    if (!o.ready) $("introOfflineText").textContent = t("offlineNo");
+    else if (o.missing) { d.classList.add("warn"); $("introOfflineText").textContent = t("offlinePartial")(o.missing); }
+    else { d.classList.add("ok"); $("introOfflineText").textContent = t("offlineOk"); }
+  }
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  let pageKind = null;
+  function openPage(kind) { pageKind = kind; $("page").hidden = false; renderPage(); $("page").querySelector(".page-panel").scrollTop = 0; }
+  function closePage() { pageKind = null; $("page").hidden = true; }
+  function renderPage() {
+    if (!pageKind || !S.data) return;
+    const l = S.lang;
+    if (pageKind === "how") { $("pageTitle").textContent = t("howTo"); $("pageBody").innerHTML = t("howHtml"); return; }
+    $("pageTitle").textContent = t("credits");
+    let h = `<p>${esc(t("creditsIntro"))}</p>`;
+    for (const key of Object.keys(S.data.sites)) {
+      h += `<h3>${esc(S.data.sites[key].name[l])}</h3><ul class="credits">`;
+      for (const s of S.data.stops.filter(s => s.site === key)) for (const im of (s.images || [])) {
+        if (typeof im === "string") continue;
+        const cap = (im.caption && (im.caption[l] || im.caption.en)) || "";
+        h += `<li><b>${esc(s.title[l])}</b>: ${esc(cap)}<br><span class="who">${esc(im.credit || "")}</span></li>`;
+      }
+      h += "</ul>";
+    }
+    h += `<p>${esc(t("creditsOther"))}</p>`;
+    $("pageBody").innerHTML = h;
   }
 
   // ---------- Wire up ----------
@@ -525,6 +622,13 @@
     };
     $("listBtn").onclick = () => { S.listOpen = !S.listOpen; renderList(); layoutSheet(); if (S.listOpen) $("list").scrollIntoView({ block: "start", behavior: "smooth" }); };
     $("locateBtn").onclick = () => { if (S.pos) map.setView([S.pos.lat, S.pos.lon], Math.max(map.getZoom(), 18)); else showBanner(t(S.sim ? "simHint" : "noPos")); };
+    document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => enterSite(b.dataset.go));
+    $("homeBtn").onclick = showIntro;
+    $("howBtn").onclick = () => openPage("how");
+    $("creditsBtn").onclick = () => openPage("credits");
+    $("introSettingsBtn").onclick = () => $("menuBtn").onclick();
+    $("closePage").onclick = closePage;
+    $("page").onclick = e => { if (e.target.id === "page") closePage(); };
     $("menuBtn").onclick = () => { $("settings").hidden = false; $("menuBtn").setAttribute("aria-expanded", "true"); renderSettings(); renderStatus(); };
     const closeSettings = () => { $("settings").hidden = true; $("menuBtn").setAttribute("aria-expanded", "false"); };
     $("closeSettings").onclick = closeSettings;
@@ -573,7 +677,7 @@
     bind();
     setSite(S.site);
     setLang(S.lang);
-    startGps(); // stays on in simulation mode too, but its fixes are ignored
+    showIntro();
     renderStatus();
     layoutSheet();
   }

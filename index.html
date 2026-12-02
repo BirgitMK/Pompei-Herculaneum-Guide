@@ -17,6 +17,9 @@
   <div id="map" aria-label="Map"></div>
 
   <header class="topbar">
+    <button id="homeBtn" class="icon-btn" aria-label="Start page">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h4v-5h3v5h4v-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </button>
     <div class="seg" role="group" aria-label="Site">
       <button data-site="pompeii" class="seg-btn">Pompeji</button>
       <button data-site="herculaneum" class="seg-btn">Herculaneum</button>
@@ -133,6 +136,52 @@
       <button id="refreshBtn" class="wide-btn secondary"></button>
       <button id="resetOpenBtn" class="wide-btn secondary"></button>
       <button id="closeSettings" class="wide-btn"></button>
+    </div>
+  </div>
+
+  <!-- Start page -->
+  <div id="intro" class="intro">
+    <div class="intro-inner">
+      <div class="seg seg-wide intro-lang" role="group" aria-label="Language">
+        <button data-lang="de" class="seg-btn">Deutsch</button>
+        <button data-lang="en" class="seg-btn">English</button>
+        <button data-lang="la" class="seg-btn">Latina</button>
+      </div>
+      <h1 id="introTitle" class="intro-title">Pompeji &amp; Herculaneum</h1>
+      <p id="introSub" class="intro-sub"></p>
+      <p id="introChoose" class="intro-choose"></p>
+      <div class="site-cards">
+        <button class="site-card" data-go="pompeii">
+          <img src="images/pompeii-forum-1.jpg" alt="">
+          <span class="site-card-text"><span class="site-name"></span><span class="site-meta"></span></span>
+        </button>
+        <button class="site-card" data-go="herculaneum">
+          <img src="images/herc-overlook-1.jpg" alt="">
+          <span class="site-card-text"><span class="site-name"></span><span class="site-meta"></span></span>
+        </button>
+      </div>
+      <nav class="intro-menu">
+        <button id="howBtn" class="intro-link"></button>
+        <button id="introSettingsBtn" class="intro-link"></button>
+        <button id="creditsBtn" class="intro-link"></button>
+      </nav>
+      <div class="status-row intro-status">
+        <span id="introOfflineDot" class="dot"></span>
+        <span id="introOfflineText"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Information pages (how it works, credits) -->
+  <div id="page" class="page" hidden>
+    <div class="page-panel" role="dialog" aria-modal="true" aria-labelledby="pageTitle">
+      <div class="card-head">
+        <h2 id="pageTitle"></h2>
+        <button id="closePage" class="icon-btn" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div id="pageBody" class="text"></div>
     </div>
   </div>
 
