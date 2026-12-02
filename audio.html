@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Audio generator · Pompeii & Herculaneum guide</title>
+<style>
+  :root {
+    --bg: #F1F0EC; --surface: #fff; --ink: #1F1A17; --soft: #5E5650; --red: #8B2B1E; --red-ink: #fff;
+    --ochre: #B8841F; --line: #DAD5CE; --ok: #3D8B4A; --err: #B3261E;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1C1917; --surface: #262120; --ink: #F0EBE5; --soft: #B3AAA2; --red: #D0614B; --red-ink: #1C1917;
+      --ochre: #DDB04F; --line: #3D3633; --ok: #6CC27A; --err: #F2827A; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 80px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .lead { color: var(--soft); margin: 0 0 20px; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin: 14px 0; }
+  h2 { font-size: 18px; margin: 0 0 10px; display: flex; gap: 10px; align-items: center; }
+  h2 .n { background: var(--red); color: var(--red-ink); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; flex: none; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; font-size: 15px; }
+  .hint { color: var(--soft); font-size: 14px; margin: 4px 0 0; }
+  input[type=password], input[type=text], select, textarea {
+    width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  }
+  textarea { min-height: 84px; resize: vertical; font-size: 14px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .row > * { flex: 1 1 180px; }
+  .checks { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 6px; }
+  .checks label { display: flex; gap: 6px; align-items: center; font-weight: 400; margin: 0; }
+  button { font: inherit; font-weight: 700; border: 0; border-radius: 10px; padding: 11px 18px; min-height: 46px; cursor: pointer;
+    background: var(--red); color: var(--red-ink); margin-top: 14px; }
+  button.secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  button:disabled { opacity: .45; cursor: default; }
+  .status { margin-top: 10px; font-size: 15px; }
+  .status.ok { color: var(--ok); } .status.err { color: var(--err); }
+  .samples audio { width: 100%; margin-top: 4px; }
+  .sample { margin-top: 12px; }
+  .sample b { font-size: 14px; }
+  .bar { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; margin-top: 14px; }
+  .bar div { height: 100%; width: 0; background: var(--red); transition: width .3s; }
+  .log { max-height: 220px; overflow: auto; font-size: 13px; color: var(--soft); margin-top: 10px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .log .e { color: var(--err); }
+  .estimate { background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-top: 12px; font-size: 15px; }
+  a { color: var(--red); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Audio generator</h1>
+  <p class="lead">Creates the audio files for the guide with OpenAI’s text-to-speech, one language at a time, and packs them into a zip for upload to GitHub. Your key is only used in this browser tab and is never stored.</p>
+
+  <section>
+    <h2><span class="n">1</span> Your OpenAI key</h2>
+    <label for="key">API key (starts with “sk-”)</label>
+    <input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…">
+    <button id="testKey" class="secondary">Check key</button>
+    <div id="keyStatus" class="status"></div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span> Voice and style</h2>
+    <div class="row">
+      <div>
+        <label for="voice">Voice</label>
+        <select id="voice"></select>
+        <p class="hint">OpenAI recommends marin or cedar for the best quality.</p>
+      </div>
+      <div>
+        <label for="model">Model</label>
+        <select id="model">
+          <option value="gpt-4o-mini-tts">gpt-4o-mini-tts (follows style instructions)</option>
+          <option value="tts-1-hd">tts-1-hd (no style instructions)</option>
+        </select>
+      </div>
+    </div>
+    <label for="ins-de">Style instructions for German</label>
+    <textarea id="ins-de"></textarea>
+    <label for="ins-en">Style instructions for English</label>
+    <textarea id="ins-en"></textarea>
+    <label for="ins-la">Style instructions for Latin</label>
+    <textarea id="ins-la"></textarea>
+    <button id="resetIns" class="secondary">Restore default instructions</button>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span> Try a sample</h2>
+    <div class="row">
+      <div><label for="sampleStop">Stop</label><select id="sampleStop"></select></div>
+      <div><label for="samplePart">Part</label>
+        <select id="samplePart"><option value="main">Main text</option><option value="more">“Read more” section</option></select></div>
+    </div>
+    <label>Languages</label>
+    <div class="checks" id="sampleLangs"></div>
+    <button id="sampleBtn">Generate sample</button>
+    <div id="sampleStatus" class="status"></div>
+    <div id="samples" class="samples"></div>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span> Generate a whole language</h2>
+    <label>Language</label>
+    <div class="checks" id="genLang"></div>
+    <label>Options</label>
+    <div class="checks">
+      <label><input type="checkbox" id="onlyMissing"> Only stops that have no audio yet</label>
+      <label><input type="checkbox" id="compress" checked> Compress files (recommended)</label>
+    </div>
+    <p class="hint">Compression makes the files about a third of the size, which saves storage on the phone. The sound stays clear for speech.</p>
+    <div id="estimate" class="estimate"></div>
+    <div class="row">
+      <button id="genBtn">Generate</button>
+      <button id="stopBtn" class="secondary" disabled>Stop</button>
+    </div>
+    <div class="bar"><div id="bar"></div></div>
+    <div id="genStatus" class="status"></div>
+    <button id="zipBtn" disabled>Download zip</button>
+    <p class="hint">Unzip the download. Inside you find a folder named after the language (<b>de</b>, <b>en</b> or <b>la</b>). On GitHub, first open the folder <b>audio</b>, then choose <b>Add file → Upload files</b> and drag in that language folder. Before you commit, check that the list shows names like <b>de/herc-overlook.mp3</b>. Never upload the outer folder (“audio-de” or “audio”) at the top level of the repository.</p>
+    <div id="log" class="log"></div>
+  </section>
+</main>
+
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/lame.min.js"></script>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const API = "https://api.openai.com/v1/audio/speech";
+  const VOICES = ["marin", "cedar", "coral", "sage", "ash", "ballad", "verse", "alloy", "echo", "fable", "nova", "onyx", "shimmer"];
+  const TTS1_VOICES = ["alloy", "ash", "coral", "echo", "fable", "nova", "onyx", "sage", "shimmer"];
+  const LANG_NAMES = { de: "German", en: "English", la: "Latin" };
+  const DEFAULT_INS = {
+    de: "The text is in German. Speak standard German (Hochdeutsch) like a warm, calm and knowledgeable museum guide: engaging storytelling, never theatrical. Unhurried pace with a short pause between paragraphs. Pronounce Latin, Italian and Greek names correctly.",
+    en: "Speak like a warm, calm and knowledgeable museum guide: engaging storytelling, never theatrical. Unhurried pace with a short pause between paragraphs. Pronounce Latin, Italian and Greek names correctly.",
+    la: "The text is in Classical Latin. Read it with the restored classical pronunciation: c and g are always hard (Cicero sounds like Kikero), v is spoken like English w, ae like the English word eye, au like ow, oe like oy; double consonants are lengthened. Stress the second-to-last syllable if it is long, otherwise the third-to-last. Calm, dignified museum-guide tone, unhurried, with a short pause between paragraphs."
+  };
+  const MIN_PER_WORD = 1 / 140, USD_PER_MIN = 0.015;   // rough planning figures
+
+  let data = null, cancelled = false, zipFiles = [], zipLang = null;
+
+  // ---------- setup ----------
+  VOICES.forEach(v => $("voice").add(new Option(v, v)));
+  function loadIns() { for (const l of ["de", "en", "la"]) $("ins-" + l).value = DEFAULT_INS[l]; }
+  loadIns();
+  $("resetIns").onclick = loadIns;
+
+  fetch("../content/stops.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+    data = d;
+    d.stops.forEach(s => $("sampleStop").add(new Option(`${s.title.en} (${d.sites[s.site].name.en})`, s.id)));
+    const forum = d.stops.find(s => s.id === "pompeii-forum"); if (forum) $("sampleStop").value = forum.id;
+    d.languages.forEach((l, i) => {
+      $("sampleLangs").insertAdjacentHTML("beforeend", `<label><input type="checkbox" value="${l}" checked> ${LANG_NAMES[l] || l}</label>`);
+      $("genLang").insertAdjacentHTML("beforeend", `<label><input type="radio" name="genLang" value="${l}" ${i === 0 ? "checked" : ""}> ${LANG_NAMES[l] || l}</label>`);
+    });
+    document.querySelectorAll("input[name=genLang]").forEach(r => r.onchange = updateEstimate);
+    updateEstimate();
+  }).catch(() => setStatus("genStatus", "Could not load the content file. Open this page from your GitHub site, not from your computer.", "err"));
+
+  function textFor(stop, lang, part) {
+    return part === "more" ? stop.more[lang] : `${stop.title[lang]}.\n\n${stop.text[lang]}`;
+  }
+  const fileName = (stop, part) => `${stop.id}${part === "more" ? "-more" : ""}.mp3`;
+  function jobsFor(lang) {
+    const jobs = [];
+    for (const s of data.stops) for (const part of ["main", "more"]) {
+      if (part === "more" && !(s.more && s.more[lang])) continue;
+      jobs.push({ stop: s, lang, part, text: textFor(s, lang, part), name: fileName(s, part) });
+    }
+    return jobs;
+  }
+  function updateEstimate() {
+    if (!data) return;
+    const lang = document.querySelector("input[name=genLang]:checked").value;
+    const jobs = jobsFor(lang);
+    const words = jobs.reduce((n, j) => n + j.text.split(/\s+/).length, 0);
+    const min = words * MIN_PER_WORD;
+    $("estimate").textContent = `${LANG_NAMES[lang]}: ${jobs.length} files, about ${Math.round(min)} minutes of audio, roughly $${(min * USD_PER_MIN).toFixed(2)} (rough estimate).`;
+  }
+  function setStatus(id, msg, cls = "") { const e = $(id); e.textContent = msg; e.className = "status " + cls; }
+  function log(msg, err) { const d = document.createElement("div"); d.textContent = msg; if (err) d.className = "e"; $("log").prepend(d); }
+
+  // ---------- OpenAI ----------
+  class FatalError extends Error {}
+  async function speak(text, lang) {
+    const key = $("key").value.trim();
+    if (!key) throw new FatalError("Please enter your API key in step 1.");
+    const model = $("model").value, voice = $("voice").value;
+    if (model === "tts-1-hd" && !TTS1_VOICES.includes(voice)) throw new FatalError(`The voice “${voice}” only works with gpt-4o-mini-tts.`);
+    const body = { model, voice, input: text, response_format: "mp3" };
+    if (model === "gpt-4o-mini-tts") body.instructions = $("ins-" + lang).value.trim();
+    for (let attempt = 0; attempt < 5; attempt++) {
+      let r;
+      try {
+        r = await fetch(API, { method: "POST", headers: { "Authorization": "Bearer " + key, "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      } catch (e) { await wait(2000 * 2 ** attempt); continue; }   // network hiccup
+      if (r.ok) return await r.arrayBuffer();
+      let msg = ""; try { msg = (await r.json()).error.message; } catch {}
+      if (r.status === 401) throw new FatalError("The key was not accepted. Please check it in step 1.");
+      if (r.status === 429 && /quota|billing|credit/i.test(msg)) throw new FatalError("No credit left on your OpenAI account. Please add credit under Billing.");
+      if (r.status === 429 || r.status >= 500) { await wait(2000 * 2 ** attempt); continue; }
+      throw new FatalError(`OpenAI error ${r.status}: ${msg || "unknown"}`);
+    }
+    throw new Error("OpenAI did not respond after several attempts.");
+  }
+  const wait = ms => new Promise(res => setTimeout(res, ms));
+
+  // ---------- compression: decode, mono 24 kHz, MP3 48 kbps ----------
+  async function compress(buf) {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      const ac = new AC();
+      const decoded = await ac.decodeAudioData(buf.slice(0));
+      ac.close && ac.close();
+      const rate = 24000, len = Math.ceil(decoded.duration * rate);
+      const off = new OfflineAudioContext(1, len, rate);
+      const src = off.createBufferSource(); src.buffer = decoded; src.connect(off.destination); src.start();
+      const pcm = (await off.startRendering()).getChannelData(0);
+      const i16 = new Int16Array(pcm.length);
+      for (let i = 0; i < pcm.length; i++) { const v = Math.max(-1, Math.min(1, pcm[i])); i16[i] = v < 0 ? v * 0x8000 : v * 0x7fff; }
+      const enc = new lamejs.Mp3Encoder(1, rate, 48), parts = [];
+      for (let i = 0; i < i16.length; i += 1152) { const b = enc.encodeBuffer(i16.subarray(i, i + 1152)); if (b.length) parts.push(new Uint8Array(b)); }
+      const end = enc.flush(); if (end.length) parts.push(new Uint8Array(end));
+      const out = await new Blob(parts, { type: "audio/mpeg" }).arrayBuffer();
+      return out.byteLength > 1000 && out.byteLength < buf.byteLength ? out : buf;
+    } catch (e) { return buf; }   // keep the original if anything goes wrong
+  }
+
+  // ---------- key check ----------
+  $("testKey").onclick = async () => {
+    setStatus("keyStatus", "Checking …");
+    try {
+      const buf = await speak("Salve.", "la");
+      setStatus("keyStatus", buf.byteLength > 0 ? "The key works." : "Unexpected answer.", buf.byteLength > 0 ? "ok" : "err");
+    } catch (e) { setStatus("keyStatus", e.message, "err"); }
+  };
+
+  // ---------- samples ----------
+  $("sampleBtn").onclick = async () => {
+    if (!data) return;
+    const stop = data.stops.find(s => s.id === $("sampleStop").value), part = $("samplePart").value;
+    const langs = [...$("sampleLangs").querySelectorAll("input:checked")].map(i => i.value);
+    if (!langs.length) return setStatus("sampleStatus", "Please choose at least one language.", "err");
+    $("sampleBtn").disabled = true; $("samples").innerHTML = "";
+    try {
+      for (const lang of langs) {
+        setStatus("sampleStatus", `Generating ${LANG_NAMES[lang]} …`);
+        let buf = await speak(textFor(stop, lang, part), lang);
+        if ($("compress").checked) buf = await compress(buf);
+        const url = URL.createObjectURL(new Blob([buf], { type: "audio/mpeg" }));
+        $("samples").insertAdjacentHTML("beforeend",
+          `<div class="sample"><b>${LANG_NAMES[lang]} · voice ${$("voice").value} · ${(buf.byteLength / 1024).toFixed(0)} KB</b><audio controls src="${url}"></audio></div>`);
+      }
+      setStatus("sampleStatus", "Done. Listen, then adjust voice or instructions and try again if you like.", "ok");
+    } catch (e) { setStatus("sampleStatus", e.message, "err"); }
+    $("sampleBtn").disabled = false;
+  };
+
+  // ---------- whole language ----------
+  async function exists(lang, name) {
+    try {
+      const r = await fetch(`../audio/${lang}/${name}`, { method: "HEAD", cache: "no-store" });
+      return r.ok && (r.headers.get("content-type") || "").includes("audio");
+    } catch { return false; }
+  }
+  $("stopBtn").onclick = () => { cancelled = true; setStatus("genStatus", "Stopping after the current files …"); };
+  $("genBtn").onclick = async () => {
+    if (!data) return;
+    const lang = document.querySelector("input[name=genLang]:checked").value;
+    let jobs = jobsFor(lang);
+    cancelled = false; zipFiles = []; zipLang = lang; $("log").innerHTML = ""; $("zipBtn").disabled = true;
+    $("genBtn").disabled = true; $("stopBtn").disabled = false; $("bar").style.width = "0";
+    if ($("onlyMissing").checked) {
+      setStatus("genStatus", "Checking which files already exist …");
+      const keep = [];
+      for (const j of jobs) if (!(await exists(lang, j.name))) keep.push(j);
+      log(`${jobs.length - keep.length} files already exist and are skipped.`);
+      jobs = keep;
+    }
+    let done = 0, failed = 0, fatal = null;
+    const total = jobs.length, queue = jobs.slice();
+    async function worker() {
+      while (queue.length && !cancelled && !fatal) {
+        const j = queue.shift();
+        try {
+          let buf = await speak(j.text, lang);
+          if ($("compress").checked) buf = await compress(buf);
+          zipFiles.push({ name: j.name, buf });
+          log(`✓ ${j.name} (${(buf.byteLength / 1024).toFixed(0)} KB)`);
+        } catch (e) {
+          if (e instanceof FatalError) fatal = e; else { failed++; log(`✗ ${j.name}: ${e.message}`, true); }
+        }
+        done++;
+        $("bar").style.width = `${(done / Math.max(total, 1)) * 100}%`;
+        setStatus("genStatus", `${zipFiles.length} of ${total} files ready …`);
+      }
+    }
+    await Promise.all([worker(), worker(), worker()]);
+    $("genBtn").disabled = false; $("stopBtn").disabled = true;
+    if (fatal) setStatus("genStatus", fatal.message + (zipFiles.length ? ` The ${zipFiles.length} files made so far can still be downloaded.` : ""), "err");
+    else if (cancelled) setStatus("genStatus", `Stopped. ${zipFiles.length} files are ready to download.`, "err");
+    else setStatus("genStatus", `Finished: ${zipFiles.length} files${failed ? `, ${failed} failed (run again with “Only stops that have no audio yet” after uploading)` : ""}. Now download the zip.`, failed ? "err" : "ok");
+    $("zipBtn").disabled = zipFiles.length === 0;
+  };
+  $("zipBtn").onclick = async () => {
+    const zip = new JSZip(), folder = zip.folder("audio").folder(zipLang);
+    for (const f of zipFiles) folder.file(f.name, f.buf);
+    const blob = await zip.generateAsync({ type: "blob", compression: "STORE" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = `audio-${zipLang}.zip`; document.body.appendChild(a); a.click(); a.remove();
+  };
+  $("key").addEventListener("input", () => setStatus("keyStatus", ""));
+})();
+</script>
+</body>
+</html>
