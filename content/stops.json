@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "languages": [
   "de",
   "en",
@@ -1302,7 +1302,35 @@
    ],
    "coordsVerified": true,
    "radius": 30,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-overlook-1.jpg",
+     "caption": {
+      "de": "Blick über die Stadt zum Vesuv; vorn der antike Strand",
+      "en": "View across the town to Vesuvius; in front, the ancient beach",
+      "la": "Prospectus trans oppidum ad Vesuvium; ante, litus antiquum"
+     },
+     "credit": "© Diego Delso"
+    },
+    {
+     "src": "images/herc-overlook-2.jpg",
+     "caption": {
+      "de": "Wohnviertel der antiken Stadt, dahinter der Golf von Neapel",
+      "en": "Residential blocks of the ancient town, with the Bay of Naples beyond",
+      "la": "Insulae oppidi antiqui, in recessu sinus Neapolitanus"
+     },
+     "credit": "© Dudva"
+    },
+    {
+     "src": "images/herc-overlook-3.jpg",
+     "caption": {
+      "de": "Die alte Uferlinie: Bootshäuser unter der Terrasse, rechts die Wand aus vulkanischem Material",
+      "en": "The ancient shoreline: boat sheds below the terrace, on the right the wall of volcanic deposits",
+      "la": "Litus antiquum: navalia sub solario, a dextra paries materiae vulcaniae"
+     },
+     "credit": "© Norbert Nagel"
+    }
+   ],
    "title": {
     "de": "Blick über die Ausgrabung",
     "en": "View over the excavation",
@@ -1314,9 +1342,9 @@
     "la": "In semita quae ab aditu descendit. Infra oppidum antiquum, supra id domus Herculanei hodierni."
    },
    "text": {
-    "de": "Schauen Sie zuerst nach oben, dann nach unten. Oben steht das heutige Ercolano, auf einer Schicht aus erstarrtem vulkanischem Material, an manchen Stellen über zwanzig Meter dick. Unten liegt Herculaneum, so wie es im Jahr 79 verschüttet wurde. Zwischen beiden liegen fast zweitausend Jahre und ein Vulkanausbruch.\n\nAnders als Pompeji wurde Herculaneum nicht von Asche und Bimsstein begraben, sondern von glühenden Lawinen aus Gas und Gestein, die nacheinander über die Stadt rollten und alles einschlossen. Das war tödlicher, aber für die Archäologie ein Glücksfall: Holz, Stoffe, Speisen und sogar Schriftrollen verkohlten, statt zu verbrennen. Herculaneum ist kleiner als Pompeji, eine wohlhabende Küstenstadt mit vielleicht 4.000 bis 5.000 Einwohnern, aber vieles ist hier besser erhalten, oft bis ins Obergeschoss.\n\nDie Wiederentdeckung begann 1709, als beim Graben eines Brunnens Marmor zutage kam. Ab 1738 ließ König Karl von Bourbon Tunnel durch das Gestein treiben, um Statuen zu bergen. Erst ab 1927 legte der Archäologe Amedeo Maiuri die Stadt unter freiem Himmel frei.\n\nEin großer Teil der antiken Stadt, darunter das Forum, liegt bis heute unter den Häusern, die Sie oben sehen.",
-    "en": "Look up first, then down. Above stands modern Ercolano, on a layer of solidified volcanic material more than twenty metres thick in places. Below lies Herculaneum, as it was buried in AD 79. Between the two lie almost two thousand years and an eruption.\n\nUnlike Pompeii, Herculaneum was not buried by ash and pumice but by glowing avalanches of gas and rock that rolled over the town one after another, sealing everything in. That was deadlier, but a stroke of luck for archaeology: wood, cloth, food and even scrolls carbonised instead of burning. Herculaneum is smaller than Pompeii, a prosperous coastal town of perhaps 4,000 to 5,000 people, but much is better preserved here, often up to the upper floor.\n\nRediscovery began in 1709, when marble turned up during the digging of a well. From 1738 King Charles of Bourbon had tunnels driven through the rock to retrieve statues. Only from 1927 did the archaeologist Amedeo Maiuri expose the town to the open air.\n\nA large part of the ancient town, including the forum, still lies beneath the houses you see above.",
-    "la": "Primum suspice, deinde despice. Supra stat Herculaneum hodiernum, quod Ercolano appellatur, in strato materiae vulcaniae concretae, aliquibus locis plus viginti metra crasso. Infra Herculaneum iacet, quale anno LXXIX obrutum est. Inter utrumque fere duo milia annorum et una eruptio intercedunt.\n\nHerculaneum non ut Pompeii cinere et pumice obrutum est, sed nubibus ardentibus e vapore et saxis, quae alia post aliam super oppidum volvebantur et omnia includebant. Id funestius erat, sed archaeologiae felix: lignum, panni, cibi, etiam volumina in carbonem versa sunt, non combusta. Herculaneum minus est quam Pompeii, oppidum maritimum opulentum fortasse quattuor vel quinque milium incolarum, sed multa hic melius servata sunt, saepe usque ad tabulatum superius.\n\nAnno MDCCIX, cum puteus foderetur, marmor apparuit, et oppidum rursus inveniri coeptum est. Inde ab anno MDCCXXXVIII Carolus Borbonius rex cuniculos per saxum agi iussit ut signa eruerentur. Demum ab anno MCMXXVII Amedeus Maiuri archaeologus oppidum sub divo detexit.\n\nMagna pars oppidi antiqui, etiam forum, adhuc sub domibus iacet quas supra vides."
+    "de": "Schauen Sie zuerst nach oben, dann nach unten. Oben steht das heutige Ercolano, auf einer Schicht aus erstarrtem vulkanischem Material, an manchen Stellen über zwanzig Meter dick. Unten liegt Herculaneum, so wie es im Jahr 79 verschüttet wurde. Zwischen beiden liegen fast zweitausend Jahre und ein Vulkanausbruch. Ganz unten, wo heute heller Kies liegt, war damals der Strand; die Küste liegt heute einige hundert Meter weiter draußen.\n\nAnders als Pompeji wurde Herculaneum nicht von Asche und Bimsstein begraben, sondern von glühenden Lawinen aus Gas und Gestein, die nacheinander über die Stadt rollten und alles einschlossen. Das war tödlicher, aber für die Archäologie ein Glücksfall: Holz, Stoffe, Speisen und sogar Schriftrollen verkohlten, statt zu verbrennen. Herculaneum ist kleiner als Pompeji, eine wohlhabende Küstenstadt mit vielleicht 4.000 bis 5.000 Einwohnern, aber vieles ist hier besser erhalten, oft bis ins Obergeschoss.\n\nDie Wiederentdeckung begann 1709, als beim Graben eines Brunnens Marmor zutage kam. Ab 1738 ließ König Karl von Bourbon Tunnel durch das Gestein treiben, um Statuen zu bergen. Erst ab 1927 legte der Archäologe Amedeo Maiuri die Stadt unter freiem Himmel frei.\n\nEin großer Teil der antiken Stadt, darunter das Forum, liegt bis heute unter den Häusern, die Sie oben sehen.",
+    "en": "Look up first, then down. Above stands modern Ercolano, on a layer of solidified volcanic material more than twenty metres thick in places. Below lies Herculaneum, as it was buried in AD 79. Between the two lie almost two thousand years and an eruption. At the very bottom, where pale gravel lies today, was the beach; the coast is now a few hundred metres further out.\n\nUnlike Pompeii, Herculaneum was not buried by ash and pumice but by glowing avalanches of gas and rock that rolled over the town one after another, sealing everything in. That was deadlier, but a stroke of luck for archaeology: wood, cloth, food and even scrolls carbonised instead of burning. Herculaneum is smaller than Pompeii, a prosperous coastal town of perhaps 4,000 to 5,000 people, but much is better preserved here, often up to the upper floor.\n\nRediscovery began in 1709, when marble turned up during the digging of a well. From 1738 King Charles of Bourbon had tunnels driven through the rock to retrieve statues. Only from 1927 did the archaeologist Amedeo Maiuri expose the town to the open air.\n\nA large part of the ancient town, including the forum, still lies beneath the houses you see above.",
+    "la": "Primum suspice, deinde despice. Supra stat Herculaneum hodiernum, quod Ercolano appellatur, in strato materiae vulcaniae concretae, aliquibus locis plus viginti metra crasso. Infra Herculaneum iacet, quale anno LXXIX obrutum est. Inter utrumque fere duo milia annorum et una eruptio intercedunt. Infimo loco, ubi hodie glarea candida iacet, tunc litus erat; ora maris nunc aliquot centenis metris longius abest.\n\nHerculaneum non ut Pompeii cinere et pumice obrutum est, sed nubibus ardentibus e vapore et saxis, quae alia post aliam super oppidum volvebantur et omnia includebant. Id funestius erat, sed archaeologiae felix: lignum, panni, cibi, etiam volumina in carbonem versa sunt, non combusta. Herculaneum minus est quam Pompeii, oppidum maritimum opulentum fortasse quattuor vel quinque milium incolarum, sed multa hic melius servata sunt, saepe usque ad tabulatum superius.\n\nAnno MDCCIX, cum puteus foderetur, marmor apparuit, et oppidum rursus inveniri coeptum est. Inde ab anno MDCCXXXVIII Carolus Borbonius rex cuniculos per saxum agi iussit ut signa eruerentur. Demum ab anno MCMXXVII Amedeus Maiuri archaeologus oppidum sub divo detexit.\n\nMagna pars oppidi antiqui, etiam forum, adhuc sub domibus iacet quas supra vides."
    },
    "more": {
     "de": "Herculaneum wurde in der Nacht vom ersten auf den zweiten Ausbruchstag von einer Abfolge pyroklastischer Dichteströme (Surges und Flows) erfasst. Die Ablagerungen erreichen eine Mächtigkeit von bis zu etwa 25 Metern; die antike Küstenlinie verschob sich dadurch um mehrere hundert Meter seewärts.\n\nDie Tunnelgrabungen der Bourbonen ab 1738, geleitet von Rocque Joaquín de Alcubierre, später unter Mitwirkung von Karl Weber, gelten als Beginn der neuzeitlichen Archäologie in Kampanien, aber auch als frühes Beispiel ihrer zerstörerischen Methoden. Aus der Villa dei Papiri außerhalb der heutigen Ausgrabung stammt die einzige erhaltene Bibliothek der Antike; die verkohlten Rollen werden heute mit Röntgen-Tomografie und maschinellem Lernen gelesen (Vesuvius Challenge, seit 2023).\n\nSeit 2001 unterstützt das Herculaneum Conservation Project, eine Partnerschaft des Parco Archeologico mit dem Packard Humanities Institute und der British School at Rome, die Erhaltung der Stätte.\n\nLiteratur: Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011).",
@@ -1394,7 +1422,35 @@
    ],
    "coordsVerified": true,
    "radius": 20,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-suburban-baths-1.jpg",
+     "caption": {
+      "de": "Die Thermen von außen, neben der Terrasse des Balbus",
+      "en": "The baths from outside, next to the Terrace of Balbus",
+      "la": "Thermae extrinsecus visae, iuxta solarium Balbi"
+     },
+     "credit": "© Bernard Gagnon"
+    },
+    {
+     "src": "images/herc-suburban-baths-2.jpg",
+     "caption": {
+      "de": "Lauwarmer Raum (Tepidarium) mit Stuckkriegern und Marmorbänken",
+      "en": "Warm room (tepidarium) with stucco warriors and marble benches",
+      "la": "Tepidarium cum bellatoribus tectoriis et subselliis marmoreis"
+     },
+     "credit": "© Johannes Eber"
+    },
+    {
+     "src": "images/herc-suburban-baths-3.jpg",
+     "caption": {
+      "de": "Marmorbecken für kaltes Wasser im kleineren Heißbad",
+      "en": "Marble basin for cold water in the smaller hot room",
+      "la": "Labrum marmoreum aquae frigidae in caldario minore"
+     },
+     "credit": "© Johannes Eber"
+    }
+   ],
    "title": {
     "de": "Vorstadtthermen",
     "en": "Suburban Baths",
@@ -1406,9 +1462,9 @@
     "la": "Sub oppido, in litore pristino ad orientem et meridiem. Gradus in balnea fornicata descendunt."
    },
    "text": {
-    "de": "Gehen Sie hinunter, und Sie stehen in einem der besterhaltenen Bäder der römischen Welt. Die Gewölbe sind intakt, das Licht fällt wie damals durch Öffnungen in der Decke, an den Wänden sitzen Stuckreliefs mit Kriegerfiguren. Man kann sich gut vorstellen, wie Badegäste vom Strand heraufkamen, sich auszogen und durch die Räume wanderten, von kalt nach heiß.\n\nDie Abfolge war fest: erst die Umkleide, dann das Kaltbad, dann der lauwarme Raum, schließlich das Heißbad. Dazu gab es ein Schwitzbad. Geheizt wurde über einen Ofen, dessen heiße Luft unter den Böden und durch Hohlräume in den Wänden zog.\n\nDie Thermen lagen außerhalb der Stadtmauer, direkt am Wasser. Wer hier saß, hörte die Brandung. Sie entstanden wohl in der zweiten Hälfte des 1. Jahrhunderts n. Chr. und gehörten damit zu den neuesten Bauten der Stadt.\n\nDie Glutlawinen drangen auch hier ein. Die vulkanische Masse füllte die Räume bis unter die Decke, und weil sie so dicht schloss, blieb die Architektur vollständig stehen. An manchen Stellen sieht man noch Holzreste, sogar eine Tür. Wegen Feuchtigkeit und Erhaltungsarbeiten sind die Thermen nicht immer zugänglich.",
-    "en": "Go down, and you are standing in one of the best-preserved baths of the Roman world. The vaults are intact, light falls as it did then through openings in the ceiling, and stucco reliefs of warriors adorn the walls. It is easy to picture bathers coming up from the beach, undressing and moving through the rooms from cold to hot.\n\nThe sequence was fixed: first the changing room, then the cold bath, then the warm room, finally the hot bath. There was also a sweating room. Heating came from a furnace whose hot air passed beneath the floors and through cavities in the walls.\n\nThe baths lay outside the town wall, right by the water. Sitting here, you heard the surf. They were probably built in the second half of the 1st century AD, among the newest buildings in town.\n\nThe surges reached in here too. The volcanic mass filled the rooms to the ceiling, and because it sealed them so tightly, the architecture survived in full. In places you can still see remains of wood, even a door. Because of damp and conservation work, the baths are not always open.",
-    "la": "Descende, et in uno ex balneis orbis Romani optime servatis stas. Fornices integri sunt, lux ut olim per foramina tecti cadit, in parietibus anaglypha tectoria bellatorum. Facile fingitur quomodo lavantes a litore ascenderent, vestes exuerent, per conclavia a frigido ad calidum procederent.\n\nOrdo certus erat: primum apodyterium, deinde frigidarium, deinde tepidarium, denique caldarium. Erat etiam laconicum ad sudandum. Calor e fornace veniebat, cuius aer calidus sub pavimentis et per cava parietum fluebat.\n\nThermae extra murum oppidi, ad ipsum mare iacebant. Qui hic sedebat, fluctus audiebat. Altera parte saeculi primi post Christum natum verisimiliter exstructae sunt et inter recentissima oppidi aedificia erant.\n\nNubes ardentes huc quoque irruperunt. Materia vulcania conclavia usque ad tectum implevit, et quia tam arte clausit, aedificium totum stetit. Aliquibus locis adhuc reliquiae ligni, etiam ianua, cernuntur. Ob umorem et opera conservationis thermae non semper patent."
+    "de": "Gehen Sie hinunter, und Sie stehen in einem der besterhaltenen Bäder der römischen Welt. Die Gewölbe sind intakt, das Licht fällt wie damals durch Öffnungen in der Decke, im lauwarmen Raum sitzen Stuckreliefs mit Kriegerfiguren an den Wänden. Man kann sich gut vorstellen, wie Badegäste vom Strand heraufkamen, sich auszogen und durch die Räume wanderten, von kalt nach heiß.\n\nDie Abfolge war fest: erst die Umkleide, dann das Kaltbad, dann der lauwarme Raum, schließlich das Heißbad. Dazu gab es ein Schwitzbad. Im Heißbad steht noch, in einer Nische vor dem Fenster, das Marmorbecken mit kaltem Wasser, mit dem man sich erfrischte. Geheizt wurde über einen Ofen, dessen heiße Luft unter den Böden und durch Hohlräume in den Wänden zog.\n\nDie Thermen lagen außerhalb der Stadtmauer, direkt am Wasser. Wer hier saß, hörte die Brandung. Sie entstanden wohl in der zweiten Hälfte des 1. Jahrhunderts n. Chr. und gehörten damit zu den neuesten Bauten der Stadt.\n\nDie Glutlawinen drangen auch hier ein. Die vulkanische Masse füllte die Räume bis unter die Decke, und weil sie so dicht schloss, blieb die Architektur vollständig stehen. An manchen Stellen sieht man noch Holzreste, sogar eine Tür. Wegen Feuchtigkeit und Erhaltungsarbeiten sind die Thermen nicht immer zugänglich.",
+    "en": "Go down, and you are standing in one of the best-preserved baths of the Roman world. The vaults are intact, light falls as it did then through openings in the ceiling, and stucco reliefs of warriors adorn the walls of the warm room. It is easy to picture bathers coming up from the beach, undressing and moving through the rooms from cold to hot.\n\nThe sequence was fixed: first the changing room, then the cold bath, then the warm room, finally the hot bath. There was also a sweating room. In the hot room, a marble basin of cold water for cooling off still stands in a niche before the window. Heating came from a furnace whose hot air passed beneath the floors and through cavities in the walls.\n\nThe baths lay outside the town wall, right by the water. Sitting here, you heard the surf. They were probably built in the second half of the 1st century AD, among the newest buildings in town.\n\nThe surges reached in here too. The volcanic mass filled the rooms to the ceiling, and because it sealed them so tightly, the architecture survived in full. In places you can still see remains of wood, even a door. Because of damp and conservation work, the baths are not always open.",
+    "la": "Descende, et in uno ex balneis orbis Romani optime servatis stas. Fornices integri sunt, lux ut olim per foramina tecti cadit, in parietibus tepidarii anaglypha tectoria bellatorum. Facile fingitur quomodo lavantes a litore ascenderent, vestes exuerent, per conclavia a frigido ad calidum procederent.\n\nOrdo certus erat: primum apodyterium, deinde frigidarium, deinde tepidarium, denique caldarium. Erat etiam laconicum ad sudandum. In caldario labrum marmoreum aquae frigidae, quo lavantes se recreabant, adhuc in recessu ante fenestram stat. Calor e fornace veniebat, cuius aer calidus sub pavimentis et per cava parietum fluebat.\n\nThermae extra murum oppidi, ad ipsum mare iacebant. Qui hic sedebat, fluctus audiebat. Altera parte saeculi primi post Christum natum verisimiliter exstructae sunt et inter recentissima oppidi aedificia erant.\n\nNubes ardentes huc quoque irruperunt. Materia vulcania conclavia usque ad tectum implevit, et quia tam arte clausit, aedificium totum stetit. Aliquibus locis adhuc reliquiae ligni, etiam ianua, cernuntur. Ob umorem et opera conservationis thermae non semper patent."
    },
    "more": {
     "de": "Die Vorstadtthermen gelten als eines der vollständigsten Beispiele eines kaiserzeitlichen Badegebäudes. Ihre Lage unmittelbar unterhalb der Terrasse des Marcus Nonius Balbus hat zu der Hypothese geführt, sie seien mit seiner Stiftungstätigkeit verbunden; inschriftlich belegt ist das nicht.\n\nBauhistorisch interessant ist die nahezu vollständig erhaltene Wasserführung. Die Lage direkt am Grundwasserspiegel stellt die Konservierung bis heute vor große Probleme; das Herculaneum Conservation Project hat umfangreiche Entwässerungsmaßnahmen umgesetzt.\n\nLiteratur: Wallace-Hadrill 2011; Inge Nielsen, Thermae et Balnea (1990).",
@@ -1426,7 +1482,35 @@
    ],
    "coordsVerified": true,
    "radius": 20,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-nonius-balbus-1.jpg",
+     "caption": {
+      "de": "Die Terrasse mit Altar und Statue; rechts die Vorstadtthermen",
+      "en": "The terrace with altar and statue; on the right, the Suburban Baths",
+      "la": "Solarium cum ara et statua; a dextra Thermae Suburbanae"
+     },
+     "credit": "© Bernard Gagnon"
+    },
+    {
+     "src": "images/herc-nonius-balbus-2.jpg",
+     "caption": {
+      "de": "Balbus im Feldherrnpanzer (Kopie; das Original wurde aus Bruchstücken zusammengesetzt)",
+      "en": "Balbus in a general’s cuirass (copy; the original was pieced together from fragments)",
+      "la": "Balbus lorica imperatoria indutus (imitatio; archetypum e fragmentis compositum est)"
+     },
+     "credit": "© Ulricus Angelus"
+    },
+    {
+     "src": "images/herc-nonius-balbus-3.jpg",
+     "caption": {
+      "de": "Die Inschrift auf dem Altar",
+      "en": "The inscription on the altar",
+      "la": "Inscriptio arae"
+     },
+     "credit": "© Norbert Nagel"
+    }
+   ],
    "title": {
     "de": "Terrasse des Marcus Nonius Balbus",
     "en": "Terrace of Marcus Nonius Balbus",
@@ -1438,9 +1522,9 @@
     "la": "In solario supra litus antiquum, ad occidentem et meridiem. Ara marmorea inscripta et iuxta basis statuae."
    },
    "text": {
-    "de": "Jede Stadt braucht einen Wohltäter, und Herculaneums Wohltäter hieß Marcus Nonius Balbus. Er stammte aus Nuceria, hatte in Rom Karriere gemacht und war Prokonsul der Provinz Kreta und Kyrene gewesen, also Statthalter in Nordafrika und auf Kreta. Mit seinem Vermögen ließ er in Herculaneum Bauten errichten und nach Schäden reparieren, darunter die Stadtmauer und eine Basilika.\n\nDie Bürger dankten es ihm über seinen Tod hinaus. Auf dieser Terrasse, mit Blick aufs Meer, errichteten sie ihm einen Altar und eine Statue. Die Inschrift auf dem Altar legt fest, wie man ihn ehren sollte: mit einem jährlichen Umzug und mit Spielen. So viel Aufmerksamkeit bekam in einer römischen Kleinstadt nur, wer sie sich mit Geld und Einfluss verdient hatte.\n\nIn der ganzen Stadt standen Statuen von Balbus und seiner Familie: seine Mutter, sein Vater, seine Frau, seine Töchter. Zwei prächtige Reiterstandbilder von ihm stehen heute im Archäologischen Nationalmuseum in Neapel.\n\nDie Terrasse gehörte zu einem heiligen Bezirk mit zwei kleinen Tempeln. Einer war der Venus geweiht, der Göttin, die auch über die Seefahrer wachte.",
-    "en": "Every town needs a benefactor, and Herculaneum’s was called Marcus Nonius Balbus. He came from Nuceria, had made a career in Rome and had been proconsul of the province of Crete and Cyrene, governor of Crete and part of North Africa. With his wealth he paid for buildings in Herculaneum and for repairs after damage, including the town wall and a basilica.\n\nThe citizens thanked him beyond his death. On this terrace, overlooking the sea, they set up an altar and a statue to him. The inscription on the altar lays down how he was to be honoured: with an annual procession and with games. In a small Roman town, only someone who had earned it with money and influence received this much attention.\n\nStatues of Balbus and his family stood all over town: his mother, his father, his wife, his daughters. Two splendid equestrian statues of him are now in the National Archaeological Museum in Naples.\n\nThe terrace belonged to a sacred area with two small temples. One was dedicated to Venus, the goddess who also watched over seafarers.",
-    "la": "Omne oppidum patronum desiderat, et Herculanensium patronus Marcus Nonius Balbus appellabatur. Nuceria oriundus Romae honores gesserat et proconsul provinciae Cretae et Cyrenarum fuerat. Opibus suis Herculanei aedificia exstrui et post damna refici curavit, inter quae murum et basilicam.\n\nCives ei etiam post mortem gratias egerunt. In hoc solario, mare prospiciente, aram et statuam ei posuerunt. Inscriptio arae statuit quomodo honorandus esset: pompa annua et ludis. Tantum honoris in oppido Romano parvo nemo nisi qui pecunia et gratia meruerat accipiebat.\n\nPer totum oppidum statuae Balbi et familiae stabant: matris, patris, uxoris, filiarum. Duae statuae equestres eius magnificae hodie in Museo Archaeologico Nationali Neapolitano sunt.\n\nSolarium ad aream sacram cum duobus templis parvis pertinebat. Unum Veneri dicatum erat, deae quae etiam navigantes tuebatur."
+    "de": "Jede Stadt braucht einen Wohltäter, und Herculaneums Wohltäter hieß Marcus Nonius Balbus. Er stammte aus Nuceria, hatte in Rom Karriere gemacht und war Prokonsul der Provinz Kreta und Kyrene gewesen, also Statthalter in Nordafrika und auf Kreta. Mit seinem Vermögen ließ er in Herculaneum Bauten errichten und nach Schäden reparieren, darunter die Stadtmauer und eine Basilika.\n\nDie Bürger dankten es ihm über seinen Tod hinaus. Auf dieser Terrasse, mit Blick aufs Meer, errichteten sie ihm einen Altar und eine Statue. Die Statue, die hier steht, ist eine Kopie: Das Original setzte man aus Bruchstücken zusammen, vom Kopf, den schon Amedeo Maiuri fand, bis zum Rumpf, der erst 1981 am antiken Strand auftauchte. Die Inschrift auf dem Altar legt fest, wie man ihn ehren sollte: mit einem jährlichen Umzug und mit Spielen. So viel Aufmerksamkeit bekam in einer römischen Kleinstadt nur, wer sie sich mit Geld und Einfluss verdient hatte.\n\nIn der ganzen Stadt standen Statuen von Balbus und seiner Familie: seine Mutter, sein Vater, seine Frau, seine Töchter. Zwei prächtige Reiterstandbilder von ihm stehen heute im Archäologischen Nationalmuseum in Neapel.\n\nDie Terrasse gehörte zu einem heiligen Bezirk mit zwei kleinen Tempeln. Einer war der Venus geweiht, der Göttin, die auch über die Seefahrer wachte.",
+    "en": "Every town needs a benefactor, and Herculaneum’s was called Marcus Nonius Balbus. He came from Nuceria, had made a career in Rome and had been proconsul of the province of Crete and Cyrene, governor of Crete and part of North Africa. With his wealth he paid for buildings in Herculaneum and for repairs after damage, including the town wall and a basilica.\n\nThe citizens thanked him beyond his death. On this terrace, overlooking the sea, they set up an altar and a statue to him. The statue here is a copy: the original was pieced together from fragments, from the head found by Amedeo Maiuri to the torso that only turned up on the ancient beach in 1981. The inscription on the altar lays down how he was to be honoured: with an annual procession and with games. In a small Roman town, only someone who had earned it with money and influence received this much attention.\n\nStatues of Balbus and his family stood all over town: his mother, his father, his wife, his daughters. Two splendid equestrian statues of him are now in the National Archaeological Museum in Naples.\n\nThe terrace belonged to a sacred area with two small temples. One was dedicated to Venus, the goddess who also watched over seafarers.",
+    "la": "Omne oppidum patronum desiderat, et Herculanensium patronus Marcus Nonius Balbus appellabatur. Nuceria oriundus Romae honores gesserat et proconsul provinciae Cretae et Cyrenarum fuerat. Opibus suis Herculanei aedificia exstrui et post damna refici curavit, inter quae murum et basilicam.\n\nCives ei etiam post mortem gratias egerunt. In hoc solario, mare prospiciente, aram et statuam ei posuerunt. Statua quae hic stat imitatio est: archetypum e fragmentis compositum est, a capite quod iam Amedeus Maiuri invenit usque ad truncum qui demum anno MCMLXXXI in litore antiquo apparuit. Inscriptio arae statuit quomodo honorandus esset: pompa annua et ludis. Tantum honoris in oppido Romano parvo nemo nisi qui pecunia et gratia meruerat accipiebat.\n\nPer totum oppidum statuae Balbi et familiae stabant: matris, patris, uxoris, filiarum. Duae statuae equestres eius magnificae hodie in Museo Archaeologico Nationali Neapolitano sunt.\n\nSolarium ad aream sacram cum duobus templis parvis pertinebat. Unum Veneri dicatum erat, deae quae etiam navigantes tuebatur."
    },
    "more": {
     "de": "Marcus Nonius Balbus war 32 v. Chr. Volkstribun und stand damals auf Seiten Octavians. Seine Statthalterschaft in Creta et Cyrenae fällt in die augusteische Zeit. Das Ehrendekret auf dem Altar, eine der längsten Inschriften Herculaneums, wurde nach seinem Tod vom Stadtrat erlassen und regelt Kult und Feiern zu seinen Ehren. Es zeigt, wie Ehrungen für Wohltäter in einen quasi-religiösen Rahmen übergehen konnten.\n\nDie Familienstatuen, darunter die seiner Mutter Viciria, wurden im 18. Jahrhundert in der sogenannten Basilica Noniana gefunden. Die Reiterstatuen gehören zu den wenigen vollständig erhaltenen Marmorreiterstandbildern der Antike. Die Familie Nonia ist damit eine der am besten dokumentierten lokalen Eliten der frühen Kaiserzeit.\n\nLiteratur: Wallace-Hadrill 2011.",
@@ -1578,7 +1662,35 @@
    ],
    "coordsVerified": true,
    "radius": 15,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-wooden-partition-1.jpg",
+     "caption": {
+      "de": "Die Fassade mit Dachgesims und Steinbänken am Eingang",
+      "en": "The façade with roof cornice and stone benches by the door",
+      "la": "Frons cum corona tecti et subselliis lapideis ad ostium"
+     },
+     "credit": "© Mikolalein"
+    },
+    {
+     "src": "images/herc-wooden-partition-2.jpg",
+     "caption": {
+      "de": "Atrium mit der verkohlten Holzwand, Wasserbecken und Marmortisch",
+      "en": "Atrium with the carbonised wooden screen, pool and marble table",
+      "la": "Atrium cum saepto ligneo carbonato, impluvio et mensa marmorea"
+     },
+     "credit": "© Falk2"
+    },
+    {
+     "src": "images/herc-wooden-partition-3.jpg",
+     "caption": {
+      "de": "Wandmalerei mit gemaltem Vorhang",
+      "en": "Wall painting with a painted curtain",
+      "la": "Pictura parietis cum velo picto"
+     },
+     "credit": "© Amphipolis"
+    }
+   ],
    "title": {
     "de": "Casa del Tramezzo di Legno",
     "en": "House of the Wooden Partition",
@@ -1590,9 +1702,9 @@
     "la": "In cardine IV. In atrio paries ligneus carbonatus cum valvis plicatilibus inter atrium et conclave posterius."
    },
    "text": {
-    "de": "Holz überlebt in der Archäologie fast nie. Hier steht eine ganze Holzwand, verkohlt, aber in ihrer Form erhalten: eine Trennwand mit Falttüren, an denen noch die bronzenen Halter für Lampen sitzen. Mit ihr schloss die Familie den Empfangsraum vom Atrium ab, wenn sie unter sich sein wollte, und öffnete ihn, wenn Besucher kamen.\n\nSchauen Sie sich vorher die Fassade an. Sie ist eine der besterhaltenen der Stadt, mit Obergeschoss und Dachgesims. So sahen römische Straßen aus: geschlossene Wände, kleine Fenster, das Leben spielte sich nach innen ab.\n\nDas Haus war ursprünglich ein vornehmer Familiensitz. In den letzten Jahrzehnten vor dem Ausbruch wurde es, wie viele Häuser in Herculaneum, in mehrere Einheiten geteilt. Läden und Wohnungen entstanden, wo früher eine Familie gewohnt hatte.\n\nIn einem dieser Läden, gleich an der Straße, steht eine hölzerne Presse für Stoffe, ebenfalls verkohlt. Möbel und Werkzeuge des Alltags, die man in Pompeji nur als Hohlräume in der Asche kennt, stehen hier noch an ihrem Platz.",
-    "en": "Wood almost never survives in archaeology. Here stands an entire wooden screen, carbonised but intact in shape: a partition with folding doors that still carry the bronze holders for lamps. The family used it to close off the reception room from the atrium when they wanted privacy, and opened it when visitors came.\n\nBefore you go in, look at the façade. It is one of the best preserved in town, with an upper storey and roof cornice. This is what Roman streets looked like: closed walls, small windows, life turned inwards.\n\nThe house began as a grand family residence. In the decades before the eruption it was split, like many houses in Herculaneum, into several units. Shops and flats appeared where one family had lived.\n\nIn one of these shops, right on the street, stands a wooden cloth press, also carbonised. Everyday furniture and tools, known in Pompeii only as hollows in the ash, still stand in place here.",
-    "la": "Lignum in archaeologia fere numquam superest. Hic totus paries ligneus stat, in carbonem versus sed forma integra: saeptum cum valvis plicatilibus, in quibus adhuc uncini aenei lucernarum haerent. Hoc familia tablinum ab atrio claudebat cum secreto esse volebat, et aperiebat cum salutatores veniebant.\n\nAntequam intras, frontem aspice. Inter optime servatas oppidi est, cum tabulato superiore et corona tecti. Sic viae Romanae videbantur: parietes clausi, fenestrae parvae, vita introrsus acta.\n\nDomus initio sedes familiae nobilis erat. Ultimis ante eruptionem decenniis, ut multae domus Herculanei, in plures partes divisa est. Tabernae et cenacula orta sunt ubi olim una familia habitaverat.\n\nIn una ex his tabernis, ad ipsam viam, prelum ligneum vestium stat, item carbonatum. Supellex et instrumenta cotidiana, quae Pompeiis tantum ut cava in cinere novimus, hic adhuc suo loco stant."
+    "de": "Holz überlebt in der Archäologie fast nie. Hier steht eine ganze Holzwand, verkohlt, aber in ihrer Form erhalten: eine Trennwand mit Falttüren, an denen noch die bronzenen Halter für Lampen sitzen. Mit ihr schloss die Familie den Empfangsraum vom Atrium ab, wenn sie unter sich sein wollte, und öffnete ihn, wenn Besucher kamen.\n\nSchauen Sie sich vorher die Fassade an. Sie ist eine der besterhaltenen der Stadt, mit Obergeschoss und Dachgesims. So sahen römische Straßen aus: geschlossene Wände, kleine Fenster, das Leben spielte sich nach innen ab.\n\nDas Haus war ursprünglich ein vornehmer Familiensitz. In den letzten Jahrzehnten vor dem Ausbruch wurde es, wie viele Häuser in Herculaneum, in mehrere Einheiten geteilt. Läden und Wohnungen entstanden, wo früher eine Familie gewohnt hatte. In den Wohnräumen sind dennoch Wandmalereien in kräftigem Rot erhalten, mit gemalten Vorhängen und Scheinarchitekturen.\n\nIn einem dieser Läden, gleich an der Straße, steht eine hölzerne Presse für Stoffe, ebenfalls verkohlt. Möbel und Werkzeuge des Alltags, die man in Pompeji nur als Hohlräume in der Asche kennt, stehen hier noch an ihrem Platz.",
+    "en": "Wood almost never survives in archaeology. Here stands an entire wooden screen, carbonised but intact in shape: a partition with folding doors that still carry the bronze holders for lamps. The family used it to close off the reception room from the atrium when they wanted privacy, and opened it when visitors came.\n\nBefore you go in, look at the façade. It is one of the best preserved in town, with an upper storey and roof cornice. This is what Roman streets looked like: closed walls, small windows, life turned inwards.\n\nThe house began as a grand family residence. In the decades before the eruption it was split, like many houses in Herculaneum, into several units. Shops and flats appeared where one family had lived. Wall paintings in deep red still survive in the living rooms, with painted curtains and illusionistic architecture.\n\nIn one of these shops, right on the street, stands a wooden cloth press, also carbonised. Everyday furniture and tools, known in Pompeii only as hollows in the ash, still stand in place here.",
+    "la": "Lignum in archaeologia fere numquam superest. Hic totus paries ligneus stat, in carbonem versus sed forma integra: saeptum cum valvis plicatilibus, in quibus adhuc uncini aenei lucernarum haerent. Hoc familia tablinum ab atrio claudebat cum secreto esse volebat, et aperiebat cum salutatores veniebant.\n\nAntequam intras, frontem aspice. Inter optime servatas oppidi est, cum tabulato superiore et corona tecti. Sic viae Romanae videbantur: parietes clausi, fenestrae parvae, vita introrsus acta.\n\nDomus initio sedes familiae nobilis erat. Ultimis ante eruptionem decenniis, ut multae domus Herculanei, in plures partes divisa est. Tabernae et cenacula orta sunt ubi olim una familia habitaverat. In conclavibus tamen picturae parietum rubro intenso servatae sunt, cum velis pictis et architectura simulata.\n\nIn una ex his tabernis, ad ipsam viam, prelum ligneum vestium stat, item carbonatum. Supellex et instrumenta cotidiana, quae Pompeiis tantum ut cava in cinere novimus, hic adhuc suo loco stant."
    },
    "more": {
     "de": "Die Casa del Tramezzo di Legno (Insula III, 11–12) wurde 1927–1929 unter Maiuri freigelegt. Die Holztrennwand trennt Atrium und Tablinum und ist ein Schlüsselbeleg für die bewegliche Raumgliederung römischer Häuser, die in Pompeji nur indirekt erschlossen werden kann.\n\nDie Unterteilung großer Häuser in kleinere Einheiten, in Herculaneum häufig zu beobachten, deutete Maiuri als Niedergang der alten Oberschicht. Wallace-Hadrill und andere sehen darin eher eine Verdichtung und Kommerzialisierung, die auch Freigelassenen und Gewerbetreibenden städtischen Wohnraum erschloss.\n\nDie Konservierung des verkohlten Holzes ist eine besondere Herausforderung: Es reagiert empfindlich auf Feuchtigkeitsschwankungen und wurde früher mit Wachsen und Harzen behandelt, die heute teils Probleme verursachen. Das Herculaneum Conservation Project entwickelt dafür neue Verfahren.\n\nLiteratur: Maiuri 1958; Wallace-Hadrill 2011.",
@@ -1610,7 +1722,35 @@
    ],
    "coordsVerified": true,
    "radius": 15,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-samnite-house-1.jpg",
+     "caption": {
+      "de": "Eingangsportal mit korinthischen Kapitellen aus Tuff",
+      "en": "Entrance portal with Corinthian capitals of tufa",
+      "la": "Ostium cum capitulis Corinthiis e tofo"
+     },
+     "credit": "© Mentnafunangan"
+    },
+    {
+     "src": "images/herc-samnite-house-2.jpg",
+     "caption": {
+      "de": "Blick hinauf ins Atrium mit der Galerie (Dach modern rekonstruiert)",
+      "en": "Looking up into the atrium and its gallery (roof is a modern reconstruction)",
+      "la": "Suspectus in atrium cum porticu superiore (tectum recens restitutum)"
+     },
+     "credit": "© Diego Delso"
+    },
+    {
+     "src": "images/herc-samnite-house-3.jpg",
+     "caption": {
+      "de": "Korinthisches Kapitell am Portal (die Eisenträger sind moderne Sicherungen)",
+      "en": "Corinthian capital at the portal (the iron beams are modern supports)",
+      "la": "Capitulum Corinthium ostii (trabes ferreae recentes sunt)"
+     },
+     "credit": "© M. Cuesta"
+    }
+   ],
    "title": {
     "de": "Casa Sannitica",
     "en": "Samnite House",
@@ -1622,9 +1762,9 @@
     "la": "In angulo cardinis IV et decumani inferioris. Atrium porticu superiore cum columellis gracilibus cingitur."
    },
    "text": {
-    "de": "Dieses Haus ist älter als die römische Herrschaft über Herculaneum. Es entstand im 2. Jahrhundert v. Chr., als hier noch Samniten lebten, ein italisches Volk aus dem Bergland, das die Küstenstädte Kampaniens übernommen hatte.\n\nTreten Sie durch den hohen Eingang ins Atrium und schauen Sie hoch. Auf drei Seiten läuft im Obergeschoss eine Galerie mit zierlichen ionischen Säulen. Das ist Schauarchitektur: Sie sollte Gästen sofort zeigen, wie viel Geld und Geschmack die Familie hatte, und dass sie die Mode der griechischen Welt kannte.\n\nDie Wände im Eingang imitieren mit bemaltem Stuck farbige Marmorblöcke, als bestünden sie aus kostbarem Stein. Diese älteste Art römischer Wandmalerei nennt man Ersten Stil. Dass sie hier bis zum Ausbruch erhalten blieb, rund zweihundert Jahre lang, zeigt: Die Bewohner waren stolz auf das Alter ihres Hauses.\n\nWie andere große Häuser wurde auch dieses später unterteilt. Ein Teil des Obergeschosses wurde zu einer eigenen Wohnung mit Zugang von der Straße, vielleicht vermietet. Altes Prestige und neue Wohnungsnot unter einem Dach.",
-    "en": "This house is older than Roman rule over Herculaneum. It was built in the 2nd century BC, when Samnites still lived here, an Italic people from the mountains who had taken over the coastal towns of Campania.\n\nStep through the tall entrance into the atrium and look up. On three sides an upper gallery runs with delicate Ionic columns. This is showpiece architecture: it was meant to tell guests at once how much money and taste the family had, and that they knew the fashions of the Greek world.\n\nIn the entrance, painted stucco imitates coloured marble blocks, as if the walls were made of precious stone. This earliest type of Roman wall painting is called the First Style. That it survived here until the eruption, for some two hundred years, shows that the residents were proud of their house’s age.\n\nLike other large houses, this one was later subdivided. Part of the upper floor became a separate flat with access from the street, perhaps let to tenants. Old prestige and new housing pressure under one roof.",
-    "la": "Haec domus antiquior est quam imperium Romanum Herculanei. Saeculo secundo ante Christum natum aedificata est, cum hic adhuc Samnites habitarent, gens Italica e montibus, quae oppida maritima Campaniae occupaverat.\n\nPer aditum altum in atrium intra et suspice. Tribus lateribus in tabulato superiore porticus cum columellis Ionicis gracilibus currit. Haec architectura ostentationis est: hospitibus statim significare debebat quantum pecuniae et elegantiae familia haberet, et eam mores orbis Graeci nosse.\n\nParietes in aditu tectorio picto crustas marmoris coloratas imitantur, quasi e lapide pretioso constarent. Hoc antiquissimum genus picturae parietariae Romanae stilus primus appellatur. Quod hic usque ad eruptionem, circiter ducentos annos, servatum est, ostendit incolas vetustate domus suae gloriatos esse.\n\nUt aliae domus magnae, haec quoque postea divisa est. Pars tabulati superioris in cenaculum proprium cum aditu ex via mutata est, fortasse locatum. Vetus dignitas et nova habitationum penuria sub uno tecto."
+    "de": "Dieses Haus ist älter als die römische Herrschaft über Herculaneum. Es entstand im 2. Jahrhundert v. Chr., als hier noch Samniten lebten, ein italisches Volk aus dem Bergland, das die Küstenstädte Kampaniens übernommen hatte.\n\nSchon der hohe Eingang ist ein Statement: Seine Pfeiler tragen korinthische Kapitelle aus Tuff, außen wie innen. Treten Sie hindurch ins Atrium und schauen Sie hoch. Auf drei Seiten läuft im Obergeschoss eine Galerie mit zierlichen ionischen Säulen. Das ist Schauarchitektur: Sie sollte Gästen sofort zeigen, wie viel Geld und Geschmack die Familie hatte, und dass sie die Mode der griechischen Welt kannte.\n\nDie Wände im Eingang imitieren mit bemaltem Stuck farbige Marmorblöcke, als bestünden sie aus kostbarem Stein. Diese älteste Art römischer Wandmalerei nennt man Ersten Stil. Dass sie hier bis zum Ausbruch erhalten blieb, rund zweihundert Jahre lang, zeigt: Die Bewohner waren stolz auf das Alter ihres Hauses.\n\nWie andere große Häuser wurde auch dieses später unterteilt. Ein Teil des Obergeschosses wurde zu einer eigenen Wohnung mit Zugang von der Straße, vielleicht vermietet. Altes Prestige und neue Wohnungsnot unter einem Dach.",
+    "en": "This house is older than Roman rule over Herculaneum. It was built in the 2nd century BC, when Samnites still lived here, an Italic people from the mountains who had taken over the coastal towns of Campania.\n\nThe tall entrance is a statement in itself: its pillars carry Corinthian capitals of tufa, outside and in. Step through it into the atrium and look up. On three sides an upper gallery runs with delicate Ionic columns. This is showpiece architecture: it was meant to tell guests at once how much money and taste the family had, and that they knew the fashions of the Greek world.\n\nIn the entrance, painted stucco imitates coloured marble blocks, as if the walls were made of precious stone. This earliest type of Roman wall painting is called the First Style. That it survived here until the eruption, for some two hundred years, shows that the residents were proud of their house’s age.\n\nLike other large houses, this one was later subdivided. Part of the upper floor became a separate flat with access from the street, perhaps let to tenants. Old prestige and new housing pressure under one roof.",
+    "la": "Haec domus antiquior est quam imperium Romanum Herculanei. Saeculo secundo ante Christum natum aedificata est, cum hic adhuc Samnites habitarent, gens Italica e montibus, quae oppida maritima Campaniae occupaverat.\n\nIam aditus altus aliquid significat: pilae eius capitula Corinthia e tofo gerunt, foris et intus. Per eum in atrium intra et suspice. Tribus lateribus in tabulato superiore porticus cum columellis Ionicis gracilibus currit. Haec architectura ostentationis est: hospitibus statim significare debebat quantum pecuniae et elegantiae familia haberet, et eam mores orbis Graeci nosse.\n\nParietes in aditu tectorio picto crustas marmoris coloratas imitantur, quasi e lapide pretioso constarent. Hoc antiquissimum genus picturae parietariae Romanae stilus primus appellatur. Quod hic usque ad eruptionem, circiter ducentos annos, servatum est, ostendit incolas vetustate domus suae gloriatos esse.\n\nUt aliae domus magnae, haec quoque postea divisa est. Pars tabulati superioris in cenaculum proprium cum aditu ex via mutata est, fortasse locatum. Vetus dignitas et nova habitationum penuria sub uno tecto."
    },
    "more": {
     "de": "Die Casa Sannitica (Insula V, 1–2) wurde 1927–1929 unter Maiuri ausgegraben. Sie gilt als eines der besten Beispiele eines vorrömischen Atriumhauses in Kampanien. Die Fauces (Eingangsgang) mit Erstem Stil gehören zu den am besten erhaltenen Beispielen dieses Dekorationssystems, das August Mau 1882 als erstes der vier pompejanischen Stile definierte.\n\nDie Galerie im Atrium ist auf der vierten Seite nur als Scheinarchitektur gemalt, ein Hinweis auf das Zusammenspiel von gebauter und gemalter Architektur. Die spätere Abtrennung einer Wohnung im Obergeschoss ist durch einen separaten Treppenzugang belegt. Die Bewahrung der alten Dekoration neben jüngeren Malereien im Vierten Stil in anderen Räumen wird als bewusste Pflege des ‚Altehrwürdigen‘ gedeutet.\n\nLiteratur: Wallace-Hadrill 1994; August Mau, Geschichte der decorativen Wandmalerei in Pompeji (1882).",
@@ -1702,7 +1842,35 @@
    ],
    "coordsVerified": true,
    "radius": 15,
-   "images": [],
+   "images": [
+    {
+     "src": "images/herc-neptune-amphitrite-1.jpg",
+     "caption": {
+      "de": "Der Laden: Amphoren hinter dem Holzgeländer des Zwischengeschosses",
+      "en": "The shop: amphorae behind the wooden railing of the mezzanine",
+      "la": "Taberna: amphorae post cancellos ligneos tabulati medii"
+     },
+     "credit": "© Dave Hill"
+    },
+    {
+     "src": "images/herc-neptune-amphitrite-2.jpg",
+     "caption": {
+      "de": "Der Mosaikbrunnen im Hof, oben Theatermasken",
+      "en": "The mosaic fountain in the courtyard, topped by theatre masks",
+      "la": "Nymphaeum tessellatum in atriolo, personis scaenicis coronatum"
+     },
+     "credit": "© Bernard Gagnon"
+    },
+    {
+     "src": "images/herc-neptune-amphitrite-3.jpg",
+     "caption": {
+      "de": "Neptun und Amphitrite, Wandmosaik aus Glaspaste",
+      "en": "Neptune and Amphitrite, wall mosaic of glass paste",
+      "la": "Neptunus et Amphitrite, emblema parietis e vitro fuso"
+     },
+     "credit": "© Greg Willis"
+    }
+   ],
    "title": {
     "de": "Casa di Nettuno e Anfitrite",
     "en": "House of Neptune and Amphitrite",
@@ -1714,9 +1882,9 @@
     "la": "In cardine IV. Ad viam taberna cum pluteo ligneo et amphoris, intus atriolum cum emblemate parietario caeruleo splendente."
    },
    "text": {
-    "de": "Fangen Sie im Laden an. Das Holzregal steht noch, die Amphoren lehnen noch daran, als würde gleich jemand Wein ausschenken. Man fand hier auch Bohnen und Getreide, und ein Zwischengeschoss aus Holz, auf dem vielleicht Waren lagerten oder jemand schlief. Im Obergeschoss wohnte vermutlich die Familie, die das Geschäft betrieb.\n\nDann gehen Sie hinein, in den kleinen Hof. An der Wand leuchtet ein Mosaik aus Glaspaste: Neptun, der Meeresgott, und seine Frau Amphitrite, in Blau, Grün und Gold. Glaspaste war teurer als Steinchen, aber nur mit ihr ließen sich solche leuchtenden Farben erzeugen.\n\nDaneben ein Brunnen, ganz mit Mosaik verkleidet, mit Jagdszenen: Hirsche, die von Hunden verfolgt werden. Hier lag ein Speiseraum im Freien. Wer hier aß, saß in Farben, die wie am ersten Tag wirken, und hörte das Plätschern des Wassers.\n\nHaus und Laden zeigen, wie eng in Herculaneum Wohnen und Gewerbe verbunden waren. Vorne wurde verkauft, hinten mit Gästen gespeist. Ein Ladenbesitzer, der sich ein solches Mosaik leisten konnte, war kein armer Mann.",
-    "en": "Start in the shop. The wooden rack still stands, the amphorae still lean against it, as if someone were about to pour wine. Beans and grain were found here too, and a wooden mezzanine where perhaps goods were stored or someone slept. The family who ran the business probably lived upstairs.\n\nThen go inside to the small courtyard. On the wall glows a mosaic of glass paste: Neptune, god of the sea, and his wife Amphitrite, in blue, green and gold. Glass paste was more expensive than stone, but only it could produce such brilliant colours.\n\nNext to it is a fountain entirely covered in mosaic, with hunting scenes: deer pursued by dogs. This was an outdoor dining area. Whoever ate here sat among colours that still look new, to the sound of trickling water.\n\nHouse and shop show how closely living and trading were intertwined in Herculaneum. Goods were sold at the front; guests were entertained at the back. A shopkeeper who could afford such a mosaic was no poor man.",
-    "la": "In taberna incipe. Pluteus ligneus adhuc stat, amphorae adhuc ei innituntur, quasi mox aliquis vinum infusurus sit. Hic etiam fabae et frumentum reperta sunt, et tabulatum medium ligneum, in quo fortasse merces condebantur aut aliquis dormiebat. In tabulato superiore verisimiliter familia habitabat quae tabernam exercebat.\n\nDeinde intra in atriolum. In pariete emblema e vitro fuso fulget: Neptunus, deus maris, et uxor eius Amphitrite, caeruleo, viridi, aureo colore. Vitrum fusum carius erat quam lapilli, sed solo eo tales colores splendidi effici poterant.\n\nIuxta nymphaeum totum tessellis vestitum, cum venationibus: cervis a canibus agitatis. Hic triclinium sub divo erat. Qui hic cenabat, inter colores sedebat qui quasi primo die recentes videntur, et aquae murmur audiebat.\n\nDomus et taberna ostendunt quam arte Herculanei habitatio et mercatura coniunctae essent. A fronte vendebatur, a tergo cum hospitibus cenabatur. Tabernarius qui tale emblema sibi praebere poterat, pauper non erat."
+    "de": "Fangen Sie im Laden an. Das Holzregal steht noch, die Amphoren lehnen noch daran, als würde gleich jemand Wein ausschenken. Man fand hier auch Bohnen und Getreide, und ein Zwischengeschoss aus Holz, auf dem vielleicht Waren lagerten oder jemand schlief. Im Obergeschoss wohnte vermutlich die Familie, die das Geschäft betrieb.\n\nDann gehen Sie hinein, in den kleinen Hof. An der Wand leuchtet ein Mosaik aus Glaspaste: Neptun, der Meeresgott, und seine Frau Amphitrite, in Blau, Grün und Gold. Glaspaste war teurer als Steinchen, aber nur mit ihr ließen sich solche leuchtenden Farben erzeugen.\n\nDaneben ein Brunnen, ganz mit Mosaik verkleidet, mit Jagdszenen: Hirsche, die von Hunden verfolgt werden. Oben auf dem Brunnen wachen Theatermasken aus Marmor. Hier lag ein Speiseraum im Freien. Wer hier aß, saß in Farben, die wie am ersten Tag wirken, und hörte das Plätschern des Wassers.\n\nHaus und Laden zeigen, wie eng in Herculaneum Wohnen und Gewerbe verbunden waren. Vorne wurde verkauft, hinten mit Gästen gespeist. Ein Ladenbesitzer, der sich ein solches Mosaik leisten konnte, war kein armer Mann.",
+    "en": "Start in the shop. The wooden rack still stands, the amphorae still lean against it, as if someone were about to pour wine. Beans and grain were found here too, and a wooden mezzanine where perhaps goods were stored or someone slept. The family who ran the business probably lived upstairs.\n\nThen go inside to the small courtyard. On the wall glows a mosaic of glass paste: Neptune, god of the sea, and his wife Amphitrite, in blue, green and gold. Glass paste was more expensive than stone, but only it could produce such brilliant colours.\n\nNext to it is a fountain entirely covered in mosaic, with hunting scenes: deer pursued by dogs. Marble theatre masks keep watch from the top. This was an outdoor dining area. Whoever ate here sat among colours that still look new, to the sound of trickling water.\n\nHouse and shop show how closely living and trading were intertwined in Herculaneum. Goods were sold at the front; guests were entertained at the back. A shopkeeper who could afford such a mosaic was no poor man.",
+    "la": "In taberna incipe. Pluteus ligneus adhuc stat, amphorae adhuc ei innituntur, quasi mox aliquis vinum infusurus sit. Hic etiam fabae et frumentum reperta sunt, et tabulatum medium ligneum, in quo fortasse merces condebantur aut aliquis dormiebat. In tabulato superiore verisimiliter familia habitabat quae tabernam exercebat.\n\nDeinde intra in atriolum. In pariete emblema e vitro fuso fulget: Neptunus, deus maris, et uxor eius Amphitrite, caeruleo, viridi, aureo colore. Vitrum fusum carius erat quam lapilli, sed solo eo tales colores splendidi effici poterant.\n\nIuxta nymphaeum totum tessellis vestitum, cum venationibus: cervis a canibus agitatis. In summo nymphaeo personae scaenicae marmoreae excubant. Hic triclinium sub divo erat. Qui hic cenabat, inter colores sedebat qui quasi primo die recentes videntur, et aquae murmur audiebat.\n\nDomus et taberna ostendunt quam arte Herculanei habitatio et mercatura coniunctae essent. A fronte vendebatur, a tergo cum hospitibus cenabatur. Tabernarius qui tale emblema sibi praebere poterat, pauper non erat."
    },
    "more": {
     "de": "Die Casa di Nettuno e Anfitrite (Insula V, 6–7) wurde 1932–1933 unter Maiuri ausgegraben. Der Laden mit erhaltenem Holzinventar ist eines der eindrucksvollsten Zeugnisse römischen Kleinhandels. Das Wandmosaik des Sommertricliniums und das Nymphäum gehören in die letzten Jahrzehnte vor dem Ausbruch; Mosaiken aus Glastesserae an Wänden und Brunnen verbreiteten sich im 1. Jahrhundert n. Chr. in Kampanien.\n\nDie Ikonografie des Paares Neptun und Amphitrite, gerahmt von Muschel- und Rankenmotiven, verweist auf die Meereslage der Stadt. Das Haus ist ein Beispiel dafür, dass die Unterscheidung zwischen ‚Elite‘ und ‚Gewerbetreibenden‘ im städtischen Kontext Kampaniens unscharf ist: Repräsentative Ausstattung und kommerzielle Nutzung schließen sich nicht aus.\n\nLiteratur: Maiuri 1958; Wallace-Hadrill 1994.",
