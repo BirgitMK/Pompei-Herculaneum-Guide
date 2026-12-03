@@ -1,5 +1,5 @@
 /* Offline layer. Bump SHELL_VERSION when app code changes. Content and media refresh via "Reload content". */
-const SHELL_VERSION = "shell-v30";
+const SHELL_VERSION = "shell-v32";
 const MEDIA = "guide-media";
 const TILES = "guide-tiles";
 const MAX_TILES = 2500;

@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "languages": [
   "de",
   "en",
@@ -37,8 +37,8 @@
    "site": "pompeii",
    "address": "Porta Marina",
    "coords": [
-    40.7484,
-    14.4826
+    40.748607,
+    14.483162
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -97,8 +97,8 @@
    "site": "pompeii",
    "address": "VIII 1",
    "coords": [
-    40.7487,
-    14.4843
+    40.748756,
+    14.484472
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -157,8 +157,8 @@
    "site": "pompeii",
    "address": "VII 7, 32",
    "coords": [
-    40.7493,
-    14.4845
+    40.749227,
+    14.4844
    ],
    "coordsVerified": true,
    "radius": 22,
@@ -217,8 +217,8 @@
    "site": "pompeii",
    "address": "Forum",
    "coords": [
-    40.749,
-    14.4849
+    40.749348,
+    14.484745
    ],
    "coordsVerified": true,
    "radius": 40,
@@ -277,8 +277,8 @@
    "site": "pompeii",
    "address": "VII 7, 29",
    "coords": [
-    40.7495,
-    14.4843
+    40.749738,
+    14.484282
    ],
    "coordsVerified": true,
    "radius": 18,
@@ -337,8 +337,8 @@
    "site": "pompeii",
    "address": "VII 12, 18",
    "coords": [
-    40.7496,
-    14.487
+    40.750428,
+    14.486837
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -397,8 +397,8 @@
    "site": "pompeii",
    "address": "VII 1, 8",
    "coords": [
-    40.7492,
-    14.4877
+    40.74987,
+    14.487358
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -457,8 +457,8 @@
    "site": "pompeii",
    "address": "VI 8, 3",
    "coords": [
-    40.7508,
-    14.4839
+    40.75085,
+    14.48376
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -517,8 +517,8 @@
    "site": "pompeii",
    "address": "VI 12, 2",
    "coords": [
-    40.7512,
-    14.4848
+    40.751149,
+    14.484607
    ],
    "coordsVerified": true,
    "radius": 35,
@@ -577,8 +577,8 @@
    "site": "pompeii",
    "address": "VI 15, 1",
    "coords": [
-    40.7521,
-    14.4848
+    40.752266,
+    14.484661
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -637,8 +637,8 @@
    "site": "pompeii",
    "address": "VIII 7, 20",
    "coords": [
-    40.7478,
-    14.4889
+    40.748874,
+    14.488394
    ],
    "coordsVerified": true,
    "radius": 35,
@@ -697,8 +697,8 @@
    "site": "pompeii",
    "address": "II 7",
    "coords": [
-    40.7505,
-    14.4937
+    40.750808,
+    14.493858
    ],
    "coordsVerified": true,
    "radius": 50,
@@ -757,8 +757,8 @@
    "site": "pompeii",
    "address": "II 6",
    "coords": [
-    40.7509,
-    14.4955
+    40.751334,
+    14.495159
    ],
    "coordsVerified": true,
    "radius": 50,
@@ -817,8 +817,8 @@
    "site": "pompeii",
    "address": "Villa dei Misteri",
    "coords": [
-    40.7536,
-    14.4774
+    40.753611,
+    14.477613
    ],
    "coordsVerified": true,
    "radius": 40,
@@ -877,8 +877,8 @@
    "site": "pompeii",
    "address": "Via dei Sepolcri",
    "coords": [
-    40.7528,
-    14.48
+    40.75181,
+    14.481199
    ],
    "coordsVerified": true,
    "radius": 40,
@@ -937,8 +937,8 @@
    "site": "pompeii",
    "address": "I 10, 4",
    "coords": [
-    40.7484,
-    14.4886
+    40.749782,
+    14.489923
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -997,8 +997,8 @@
    "site": "pompeii",
    "address": "VII 1, 36",
    "coords": [
-    40.7499,
-    14.4874
+    40.751044,
+    14.48569
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1057,8 +1057,8 @@
    "site": "pompeii",
    "address": "I 6, 7",
    "coords": [
-    40.7493,
-    14.4893
+    40.750411,
+    14.48915
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1117,8 +1117,8 @@
    "site": "pompeii",
    "address": "I 8, 8",
    "coords": [
-    40.7494,
-    14.4905
+    40.751038,
+    14.490227
    ],
    "coordsVerified": true,
    "radius": 12,
@@ -1177,8 +1177,8 @@
    "site": "pompeii",
    "address": "II 2, 2",
    "coords": [
-    40.7503,
-    14.492
+    40.751831,
+    14.492587
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -1237,8 +1237,8 @@
    "site": "pompeii",
    "address": "I 21",
    "coords": [
-    40.7482,
-    14.4958
+    40.749531,
+    14.492877
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -1293,12 +1293,252 @@
    }
   },
   {
+   "id": "pompeii-forum-baths",
+   "site": "pompeii",
+   "address": "VII 5",
+   "coords": [
+    40.750538,
+    14.484052
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/pompeii-forum-baths-1.jpg",
+     "caption": {
+      "de": "Das Tepidarium mit Kohlebecken und Bronzebänken, Aquarell von Luigi Bazzani (um 1900)",
+      "en": "The tepidarium with brazier and bronze benches, watercolour by Luigi Bazzani (c. 1900)",
+      "la": "Tepidarium cum foculo et subselliis aeneis, pictura aquarellata Aloisii Bazzani (c. MCM)"
+     },
+     "credit": "Luigi Bazzani (public domain)"
+    },
+    {
+     "src": "images/pompeii-forum-baths-2.jpg",
+     "caption": {
+      "de": "Das Marmorbecken im Caldarium; auf dem Rand die Inschrift in Bronzebuchstaben",
+      "en": "The marble basin in the caldarium; on its rim the inscription in bronze letters",
+      "la": "Labrum marmoreum in caldario; in margine inscriptio litteris aeneis"
+     },
+     "credit": "© W. Knight"
+    },
+    {
+     "src": "images/pompeii-forum-baths-3.jpg",
+     "caption": {
+      "de": "Stuckreliefs an Wand und Gewölbe",
+      "en": "Stucco reliefs on wall and vault",
+      "la": "Anaglypha tectoria in pariete et camera"
+     },
+     "credit": "© Carole Raddato"
+    }
+   ],
+   "title": {
+    "de": "Forumsthermen",
+    "en": "Forum Baths",
+    "la": "Thermae Fori"
+   },
+   "orientation": {
+    "de": "Nördlich des Forums an der Via delle Terme, gegenüber dem Tempel der Fortuna Augusta.",
+    "en": "North of the Forum on Via delle Terme, opposite the Temple of Fortuna Augusta.",
+    "la": "Ad septentrionem fori in via Thermarum, contra aedem Fortunae Augustae."
+   },
+   "text": {
+    "de": "Das sind die Thermen der Innenstadt: klein, elegant und nur ein paar Schritte vom Forum entfernt. Gebaut wurden sie bald nach 80 v. Chr., als Pompeji römische Kolonie wurde, mit einem großen Bereich für Männer und einem kleineren für Frauen, beide von demselben Ofen beheizt.\n\nSchauen Sie in den lauwarmen Raum, das Tepidarium. Zwischen den Nischen für die Kleider stehen kräftige Männerfiguren aus Terrakotta, die Telamonen, und tragen das Gesims auf ihren Schultern. Darüber ziehen sich Stuckreliefs über Wände und Gewölbe. In der Mitte stehen ein großes bronzenes Kohlebecken und Bronzebänke, ein Geschenk von Marcus Nigidius Vaccula. Sein Name bedeutet „Kälbchen“, und so ließ er kleine Kühe an seine Stiftung setzen: ein Witz in Bronze. Ein Aquarell von Luigi Bazzani zeigt den Raum um 1900.\n\nIm Heißbad, dem Caldarium, steht in der Apsis ein großes Marmorbecken mit kaltem Wasser. Die Inschrift aus Bronzebuchstaben auf seinem Rand nennt die beiden obersten Beamten der Stadt, die es in den Jahren 3 und 4 n. Chr. auf öffentliche Kosten machen ließen, und sogar den Preis: 5250 Sesterzen. Schon damals wollten die Steuerzahler wissen, was ihr Geld kostet.",
+    "en": "These are the baths of the town centre: small, elegant and only a few steps from the Forum. They were built soon after 80 BC, when Pompeii became a Roman colony, with a large section for men and a smaller one for women, both heated by the same furnace.\n\nLook into the warm room, the tepidarium. Between the niches for clothes stand muscular male figures of terracotta, the telamones, carrying the cornice on their shoulders. Above them, stucco reliefs spread over walls and vault. In the middle stand a large bronze brazier and bronze benches, the gift of Marcus Nigidius Vaccula. His name means ‘little cow’, so he had little cows put on his gift: a joke in bronze. A watercolour by Luigi Bazzani shows the room around 1900.\n\nIn the hot room, the caldarium, a large marble basin of cold water stands in the apse. The inscription in bronze letters on its rim names the town’s two chief magistrates who had it made in AD 3–4 at public expense, and even gives the price: 5,250 sesterces. Even then, taxpayers wanted to know what their money had bought.",
+    "la": "Hae sunt thermae media in urbe: parvae, elegantes, paucis passibus a foro remotae. Aedificatae sunt paulo post annum LXXX a. Chr. n., cum Pompeii colonia Romana facti sunt, cum parte maiore virorum et minore mulierum, quas idem furnus calefaciebat.\n\nInspice tepidarium. Inter loculos vestium stant viri robusti fictiles, telamones, qui coronam umeris sustinent. Supra eos anaglypha tectoria parietes et cameram ornant. In medio stant foculus aeneus magnus et subsellia aenea, donum Marci Nigidii Vacculae. Nomen eius „vaccam parvam“ significat, itaque vaccas parvas dono suo addi iussit: iocus aeneus. Pictura aquarellata Aloisii Bazzani conclave circa annum MCM ostendit.\n\nIn caldario labrum marmoreum magnum aquae frigidae in abside stat. Inscriptio litteris aeneis in margine eius duos summos magistratus nominat, qui id annis III et IV p. Chr. n. pecunia publica faciendum curaverunt, atque etiam pretium: HS VCCL. Iam tum cives scire volebant quanti res publica constaret."
+   },
+   "more": {
+    "de": "Die Forumsthermen (VII 5) entstanden in den ersten Jahren der sullanischen Kolonie. Männer- und Frauenbereich liegen Rücken an Rücken, so dass ein einziges Praefurnium beide Heißbäder versorgte. Die Inschrift des Labrums (CIL X 817) nennt die Duumvirn Cn. Melissaeus Aper und M. Staius Rufus, die es auf Beschluss des Stadtrats aus öffentlichen Mitteln für 5250 Sesterzen herstellen ließen; sie wird in die Jahre 3/4 n. Chr. datiert. Kohlebecken und Bänke im Tepidarium stiftete M. Nigidius Vaccula auf eigene Kosten (CIL X 818); die Kuhfiguren spielen auf seinen Namen an. Das Tepidarium war vermutlich nur durch das Kohlebecken beheizt, nicht durch Hypokausten.\n\nLiteratur: August Mau, Pompeji in Leben und Kunst (2. Aufl. 1908); Ann Olga Koloski-Ostrow, The City Baths of Pompeii and Herculaneum, in: J. J. Dobbins, P. W. Foss (Hg.), The World of Pompeii (2007); Alison E. Cooley, M. G. L. Cooley, Pompeii and Herculaneum. A Sourcebook (2. Aufl. 2014).",
+    "en": "The Forum Baths (VII 5) were built in the first years of the Sullan colony. The men’s and women’s sections lie back to back, so that a single furnace (praefurnium) served both hot rooms. The inscription on the labrum (CIL X 817) names the duumvirs Cn. Melissaeus Aper and M. Staius Rufus, who had it made by decree of the town council at public expense for 5,250 sesterces; it is dated to AD 3/4. The brazier and benches in the tepidarium were given by M. Nigidius Vaccula at his own expense (CIL X 818); the cow figures allude to his name. The tepidarium was probably heated only by the brazier, without a hypocaust.\n\nFurther reading: August Mau, Pompeii: Its Life and Art (2nd ed. 1902); Ann Olga Koloski-Ostrow, ‘The City Baths of Pompeii and Herculaneum’, in J. J. Dobbins and P. W. Foss (eds), The World of Pompeii (2007); Alison E. Cooley and M. G. L. Cooley, Pompeii and Herculaneum: A Sourcebook (2nd ed. 2014).",
+    "la": "Thermae Fori (VII 5) primis coloniae Sullanae annis aedificatae sunt. Pars virorum et pars mulierum tergis inter se iunctae sunt, ut unum praefurnium utrumque caldarium calefaceret. Inscriptio labri (CIL X 817) duoviros Cn. Melissaeum Aprum et M. Staium Rufum nominat, qui id ex decreto decurionum pecunia publica HS VCCL faciendum curaverunt; annis III/IV p. Chr. n. attribuitur. Foculum et subsellia tepidarii M. Nigidius Vaccula sua pecunia dedit (CIL X 818); vaccae nomen eius significant. Tepidarium fortasse foculo solo, non hypocausto calefiebat.\n\nLibri: August Mau, Pompeji in Leben und Kunst (1908); Ann Olga Koloski-Ostrow, The City Baths of Pompeii and Herculaneum, in: The World of Pompeii (2007); Alison E. Cooley, M. G. L. Cooley, Pompeii and Herculaneum. A Sourcebook (2014)."
+   }
+  },
+  {
+   "id": "pompeii-house-dioscuri",
+   "site": "pompeii",
+   "address": "VI 9, 6–7",
+   "coords": [
+    40.751782,
+    14.483759
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/pompeii-house-dioscuri-1.jpg",
+     "caption": {
+      "de": "Ein Wohnraum des Hauses, Aquarell von Luigi Bazzani (um 1900)",
+      "en": "A room of the house, watercolour by Luigi Bazzani (c. 1900)",
+      "la": "Conclave domus, pictura aquarellata Aloisii Bazzani (c. MCM)"
+     },
+     "credit": "Luigi Bazzani (public domain)"
+    },
+    {
+     "src": "images/pompeii-house-dioscuri-2.jpg",
+     "caption": {
+      "de": "Medea vor der Tat, Wandbild aus diesem Haus (heute in Neapel)",
+      "en": "Medea before the deed, wall painting from this house (now in Naples)",
+      "la": "Medea ante facinus, pictura ex hac domo (nunc Neapoli)"
+     },
+     "credit": "© Lan Nguyen"
+    },
+    {
+     "src": "images/pompeii-house-dioscuri-3.jpg",
+     "caption": {
+      "de": "Grundriss: links das korinthische Atrium mit zwölf Säulen",
+      "en": "Plan: on the left, the Corinthian atrium with twelve columns",
+      "la": "Forma: a sinistra atrium Corinthium duodecim columnarum"
+     },
+     "credit": "© Max Viol"
+    }
+   ],
+   "title": {
+    "de": "Haus der Dioskuren",
+    "en": "House of the Dioscuri",
+    "la": "Domus Dioscurorum"
+   },
+   "orientation": {
+    "de": "An der Via di Mercurio, nördlich des Forums, nicht weit vom Haus der Vettier.",
+    "en": "On Via di Mercurio, north of the Forum, not far from the House of the Vettii.",
+    "la": "In via Mercurii, ad septentrionem fori, haud procul a domo Vettiorum."
+   },
+   "text": {
+    "de": "Castor und Pollux, die himmlischen Zwillinge, begrüßten hier einst jeden Besucher: Zwei Bilder im Eingang zeigten sie mit ihren Pferden. Daher hat das Haus seinen Namen. Die Originale sind seit den 1820er-Jahren im Museum in Neapel; Kopien hängen seit Kurzem wieder an ihrem Platz.\n\nEigentlich sind es drei Häuser, die unter Augustus zu einem der größten und am schönsten ausgemalten Wohnsitze Pompejis verbunden wurden. Das Atrium ist eine Seltenheit: ein korinthisches Atrium, in dem zwölf Säulen aus Tuff das Dach tragen. Nur vier solcher Atrien kennt man in der Stadt; im Grundriss sehen Sie es links als Quadrat aus Säulen. Die Maler kamen wohl aus derselben Werkstatt, die das nahe Haus der Vettier ausmalte. Ein Aquarell von Luigi Bazzani hält einen der Räume fest, wie er um 1900 aussah.\n\nEines der bewegendsten Bilder aus diesem Haus hängt heute in Neapel: Medea, das Schwert schon in der Hand, sieht ihren beiden Söhnen beim Spiel mit Knöchelchen zu, während der alte Erzieher wartet. Sie hat beschlossen, sie zu töten. Der Maler zeigt nicht die Tat, sondern den Augenblick davor.\n\nDie Gärten wurden vor Kurzem neu bepflanzt, nach den Gartenbildern, die Besucher im 19. Jahrhundert abzeichneten, als die Farben noch frisch waren.",
+    "en": "Castor and Pollux, the heavenly twins, once greeted every visitor here: two paintings in the entrance showed them with their horses. That is how the house got its name. The originals have been in the museum in Naples since the 1820s; copies have recently been put back in their place.\n\nIn fact these were three houses, joined under Augustus into one of the largest and best-decorated homes in Pompeii. The atrium is a rarity: a Corinthian atrium, in which twelve tufa columns carry the roof. Only four such atria are known in the town; on the plan you see it on the left as a square of columns. The painters probably came from the same workshop that decorated the nearby House of the Vettii. A watercolour by Luigi Bazzani records one of the rooms as it looked around 1900.\n\nOne of the most moving pictures from this house now hangs in Naples: Medea, sword already in hand, watches her two sons playing with knucklebones while their old tutor waits. She has decided to kill them. The painter shows not the deed but the moment before it.\n\nThe gardens were recently replanted, following the garden paintings that 19th-century visitors copied while the colours were still fresh.",
+    "la": "Castor et Pollux, gemini caelestes, hic olim omnem hospitem salutabant: duae picturae in aditu eos cum equis suis ostendebant. Inde domus nomen accepit. Archetypa inde ab annis MDCCCXX Neapoli in museo sunt; imitationes nuper suo loco repositae sunt.\n\nRevera tres domus erant, quae sub Augusto in unam ex maximis et pulcherrime pictis Pompeiorum domibus coniunctae sunt. Atrium rarum est: atrium Corinthium, in quo duodecim columnae tofaceae tectum sustinent. Quattuor tantum talia atria in oppido nota sunt; in forma a sinistra quadratum columnarum vides. Pictores fortasse ex eadem officina venerunt quae domum Vettiorum vicinam pinxit. Pictura aquarellata Aloisii Bazzani conclave ostendit quale circa annum MCM erat.\n\nUna ex picturis huius domus maxime commoventibus nunc Neapoli pendet: Medea, gladium iam manu tenens, duos filios talis ludentes spectat, dum paedagogus senex exspectat. Eos necare constituit. Pictor non facinus ostendit, sed momentum ante facinus.\n\nHorti nuper denuo conserti sunt, ad exemplum picturarum hortensium quas hospites saeculi XIX exscripserunt, dum colores adhuc recentes erant."
+   },
+   "more": {
+    "de": "Das Haus der Dioskuren (VI 9, 6–7) wurde 1826, 1828–29 und 1837 ausgegraben. Es vereint drei ursprünglich selbständige Häuser; eine ältere Benennung verbindet es mit M. Nigidius Vaccula, dem Stifter der Bronzebänke in den Forumsthermen, doch die Zuweisung ist unsicher. Das korinthische Atrium ist eines von nur vier in Pompeji. Die Malereien im Vierten Stil werden der Werkstatt zugeschrieben, die auch im Haus der Vettier arbeitete. Wie damals üblich, wurden die besten Bilder bald nach der Entdeckung ausgesägt und nach Neapel gebracht, darunter die Dioskuren aus dem Eingang (MANN 9453, 9455) und Medea. Bei der jüngsten Restaurierung wurden die Gärten nach Zeichnungen des 19. Jahrhunderts neu gestaltet.\n\nLiteratur: John R. Clarke, The Houses of Roman Italy, 100 B.C.–A.D. 250 (1991); Lawrence Richardson jr., Pompeii. An Architectural History (1988); Pompei. Pitture e mosaici, Bd. IV (1993).",
+    "en": "The House of the Dioscuri (VI 9, 6–7) was excavated in 1826, 1828–29 and 1837. It unites three originally separate houses; an older name links it to M. Nigidius Vaccula, who gave the bronze benches in the Forum Baths, but the attribution is uncertain. Its Corinthian atrium is one of only four in Pompeii. The Fourth-Style paintings are attributed to the workshop that also worked in the House of the Vettii. As was usual at the time, the best pictures were cut out soon after discovery and taken to Naples, among them the Dioscuri from the entrance (MANN 9453, 9455) and Medea. In the recent restoration the gardens were redesigned after 19th-century drawings.\n\nFurther reading: John R. Clarke, The Houses of Roman Italy, 100 B.C.–A.D. 250 (1991); Lawrence Richardson jr., Pompeii: An Architectural History (1988); Pompei. Pitture e mosaici, vol. IV (1993).",
+    "la": "Domus Dioscurorum (VI 9, 6–7) annis MDCCCXXVI, MDCCCXXVIII–IX et MDCCCXXXVII effossa est. Tres domus olim separatas coniungit; nomen vetustius eam M. Nigidio Vacculae attribuit, qui subsellia aenea in thermis Fori donavit, sed res incerta est. Atrium Corinthium unum ex quattuor tantum Pompeianis est. Picturae stili quarti officinae attribuuntur quae etiam in domo Vettiorum laboravit. Ut tum mos erat, optimae picturae mox post inventionem excisae et Neapolim portatae sunt, inter eas Dioscuri ex aditu (MANN 9453, 9455) et Medea. Nupera restitutione horti ad exemplum delineationum saeculi XIX renovati sunt.\n\nLibri: John R. Clarke, The Houses of Roman Italy (1991); Lawrence Richardson jr., Pompeii. An Architectural History (1988); Pompei. Pitture e mosaici, vol. IV (1993)."
+   }
+  },
+  {
+   "id": "pompeii-house-leda",
+   "site": "pompeii",
+   "address": "Regio V, Via del Vesuvio",
+   "coords": [
+    40.753005,
+    14.48434
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/pompeii-house-leda-1.jpg",
+     "caption": {
+      "de": "Das Schlafzimmer mit dem Leda-Bild unter dem Schutzdach",
+      "en": "The bedroom with the Leda painting under its protective roof",
+      "la": "Cubiculum cum pictura Ledae sub tecto tutelae"
+     },
+     "credit": "© Mary Harrsch"
+    },
+    {
+     "src": "images/pompeii-house-leda-2.jpg",
+     "caption": {
+      "de": "Blick in den Raum: rechts das Leda-Bild, dahinter Steinkörbe, die das Erdreich halten",
+      "en": "Looking into the room: the Leda picture on the right, behind it stone-filled cages holding back the earth",
+      "la": "Prospectus in conclave: a dextra pictura Ledae, post eam caveae lapidibus repletae terram retinent"
+     },
+     "credit": "© Argo Navis"
+    },
+    {
+     "src": "images/pompeii-house-leda-3.jpg",
+     "caption": {
+      "de": "Leda und der Schwan, entdeckt 2018",
+      "en": "Leda and the swan, discovered in 2018",
+      "la": "Leda et cygnus, anno MMXVIII reperti"
+     },
+     "credit": "© Porto Franco"
+    }
+   ],
+   "title": {
+    "de": "Haus der Leda",
+    "en": "House of Leda and the Swan",
+    "la": "Domus Ledae"
+   },
+   "orientation": {
+    "de": "An der Via del Vesuvio im Norden der Stadt (Regio V), am Rand des nicht ausgegrabenen Gebiets.",
+    "en": "On Via del Vesuvio in the north of the town (Regio V), at the edge of the unexcavated area.",
+    "la": "In via Vesuvii ad septentrionem oppidi (regio V), in margine regionis nondum effossae."
+   },
+   "text": {
+    "de": "Dieses Bild kam erst im November 2018 ans Licht, bei Arbeiten zur Sicherung der Grabungsränder. Es zeigt Leda, die Königin von Sparta und Gattin des Tyndareos, mit einem Schwan auf dem Schoß. Der Schwan ist Jupiter, der König der Götter, der diese Gestalt angenommen hat, um sich ihr zu nähern. Leda schaut nicht den Schwan an, sondern uns, als hätten wir sie gestört.\n\nDas Bild hing in einem Schlafzimmer, einem Cubiculum, in einem wohlhabenden, aber nicht prunkvollen Haus an der Via del Vesuvio. Aus dieser Verbindung stammen nach den meisten Fassungen des Mythos Helena, um die später der Trojanische Krieg geführt wurde, und Pollux, einer der Dioskuren. Die Geschichte von Troja beginnt also gewissermaßen in einem Schlafzimmer wie diesem.\n\nDas Haus wird noch ausgegraben und restauriert. Ein Schutzdach überspannt den Raum, und Körbe voller Steine halten das Erdreich des nicht ausgegrabenen Gebiets zurück. Was Sie sehen, ist eine Baustelle und zugleich ein Blick darauf, wie Archäologie heute arbeitet. Ob Sie den Raum betreten oder nur hineinschauen können, hängt vom Stand der Arbeiten ab.",
+    "en": "This picture only came to light in November 2018, during work to secure the edges of the excavation. It shows Leda, queen of Sparta and wife of Tyndareus, with a swan in her lap. The swan is Jupiter, king of the gods, who has taken this form to approach her. Leda looks not at the swan but straight at us, as if we had interrupted something.\n\nThe picture hung in a bedroom, a cubiculum, of a well-to-do but not grand house on Via del Vesuvio. In most versions of the myth, this union produced Helen, over whom the Trojan War was later fought, and Pollux, one of the Dioscuri. In a sense, the story of Troy begins in a bedroom like this one.\n\nThe house is still being excavated and conserved. A protective roof spans the room, and cages full of stones hold back the earth of the unexcavated area. What you see is a building site, and at the same time a glimpse of how archaeology works today. Whether you can enter the room or only look in depends on the state of the work.",
+    "la": "Haec pictura demum mense Novembri anni MMXVIII in lucem venit, dum margines fossionis muniuntur. Ledam ostendit, reginam Spartae et uxorem Tyndarei, cum cygno in gremio. Cygnus est Iuppiter, rex deorum, qui hanc formam induit ut ad eam accederet. Leda non cygnum aspicit, sed nos, quasi eam interpellaverimus.\n\nPictura in cubiculo pendebat domus locupletis neque tamen magnificae in via Vesuvii. Ex hoc coniugio plerisque fabulae formis nati sunt Helena, propter quam postea bellum Troianum gestum est, et Pollux, unus e Dioscuris. Historia Troiana igitur quodammodo in cubiculo tali incipit.\n\nDomus adhuc effoditur et restituitur. Tectum tutelae conclave tegit, et caveae lapidibus repletae terram regionis nondum effossae retinent. Quod vides, officina est simulque exemplum quomodo archaeologia hodie laboret. Utrum conclave intrare an solum introspicere possis, ex statu operis pendet."
+   },
+   "more": {
+    "de": "Die Casa di Leda (Regio V) wurde 2018 im Rahmen des Grande Progetto Pompei entdeckt, als entlang der Via del Vesuvio die Ränder des nicht ausgegrabenen Gebiets gesichert wurden; seit Ende 2018 ist sie von der Straße aus sichtbar. Das Leda-Bild ist ein gerahmtes Bildfeld (quadretto) im Vierten Stil. Ein Projekt des Archäologischen Parks will die Ausgrabung der Räume abschließen und das ganze Haus freilegen, eine Wohnung der Mittelschicht; das Fresko dient zugleich als Fallstudie für die Ursachen, aus denen Wandmalereien nach der Freilegung verfallen. Achtung: Häuser in laufenden Grabungen sind nicht immer zugänglich.\n\nLiteratur: Massimo Osanna, Pompei. Il tempo ritrovato. Le nuove scoperte (2019); Parco Archeologico di Pompei, E-Journal degli Scavi di Pompei 1 (2024): Casa di Leda.",
+    "en": "The Casa di Leda (Regio V) was discovered in 2018 during the Great Pompeii Project, while the edges of the unexcavated area along Via del Vesuvio were being secured; since the end of 2018 it has been visible from the street. The Leda picture is a framed panel (quadretto) in the Fourth Style. A project of the Archaeological Park aims to complete the excavation of its rooms and uncover the whole house, a middle-class dwelling; the fresco is also a case study in why wall paintings decay after exposure. Note: houses in ongoing excavations are not always accessible.\n\nFurther reading: Massimo Osanna, Pompei. Il tempo ritrovato. Le nuove scoperte (2019); Parco Archeologico di Pompei, E-Journal degli Scavi di Pompei 1 (2024): Casa di Leda.",
+    "la": "Domus Ledae (regio V) anno MMXVIII in Magno Incepto Pompeiano reperta est, dum margines regionis nondum effossae in via Vesuvii muniuntur; inde a fine anni MMXVIII e via conspici potest. Pictura Ledae tabula inclusa (quadretto) stili quarti est. Inceptum Parci Archaeologici fossionem conclavium perficere et totam domum, habitationem ordinis medii, detegere vult; pictura simul exemplum est cur picturae parietum post detectionem corrumpantur. Nota bene: domus in fossionibus pendentibus non semper patent.\n\nLibri: Massimo Osanna, Pompei. Il tempo ritrovato (2019); Parco Archeologico di Pompei, E-Journal degli Scavi di Pompei 1 (2024): Casa di Leda."
+   }
+  },
+  {
+   "id": "pompeii-house-venus-shell",
+   "site": "pompeii",
+   "address": "II 3, 3",
+   "coords": [
+    40.752177,
+    14.492718
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/pompeii-house-venus-shell-1.jpg",
+     "caption": {
+      "de": "Der Säulengang um den Gartenhof",
+      "en": "The colonnade around the garden court",
+      "la": "Porticus circa hortum"
+     },
+     "credit": "© Matthias Kabel"
+    },
+    {
+     "src": "images/pompeii-house-venus-shell-2.jpg",
+     "caption": {
+      "de": "Der Garten mit seinem Säulengang",
+      "en": "The garden with its colonnade",
+      "la": "Hortus cum porticu"
+     },
+     "credit": "© Matthias Kabel"
+    },
+    {
+     "src": "images/pompeii-house-venus-shell-3.jpg",
+     "caption": {
+      "de": "Venus in der Muschel, auf der Rückwand des Gartens",
+      "en": "Venus in the shell, on the back wall of the garden",
+      "la": "Venus in concha, in pariete postico horti"
+     },
+     "credit": "© Matthias Kabel"
+    }
+   ],
+   "title": {
+    "de": "Haus der Venus in der Muschel",
+    "en": "House of Venus in the Shell",
+    "la": "Domus Veneris in concha"
+   },
+   "orientation": {
+    "de": "An der Via dell’Abbondanza im Osten der Stadt, wenige Schritte vom Haus des Octavius Quartio.",
+    "en": "On Via dell’Abbondanza in the east of the town, a few steps from the House of Octavius Quartio.",
+    "la": "In via Abundantiae in parte orientali oppidi, paucis passibus a domo Octavii Quartionis."
+   },
+   "text": {
+    "de": "Gehen Sie durch das Haus bis ans Ende des Gartens. Dort, auf der Rückwand, schwebt Venus in einer riesigen rosa Muschel über das Meer, begleitet von zwei Amoretten, einer davon reitet auf einem Delfin. Sie trägt nichts als ihren Schmuck: eine Halskette, Armreifen und Fußreifen. Das Bild ist so breit wie ein Zimmer und verwandelt den kleinen Garten in einen Blick aufs offene Meer.\n\nLinks neben Venus malte der Maler eine Statue des Mars, ihres Geliebten, rechts ein Brunnenbecken mit Vögeln, als stünden sie im Garten selbst. Rund um den Garten läuft ein Säulengang mit kannelierten Säulen; die Wände dahinter leuchten in Rot und Ocker. Das Haus gehörte wohl einem Zweig der Satrier, einer der führenden Familien in Pompejis letzten Jahren. Als der Vesuv ausbrach, wurde es gerade renoviert.\n\nAusgegraben wurde es 1933 bis 1935, und 1943 wurde es durch Bomben schwer beschädigt. Das große Venusbild wurde zuletzt 2016 restauriert.",
+    "en": "Walk through the house to the end of the garden. There, on the back wall, Venus floats across the sea in a giant pink shell, accompanied by two cupids, one of them riding a dolphin. She wears nothing but her jewellery: a necklace, bracelets and anklets. The picture is as wide as a room and turns the small garden into a view of the open sea.\n\nTo the left of Venus the painter added a statue of Mars, her lover, and to the right a fountain basin with birds, as if they stood in the garden itself. Around the garden runs a colonnade with fluted columns; the walls behind it glow red and ochre. The house probably belonged to a branch of the Satrii, one of the leading families in Pompeii’s last years. When Vesuvius erupted, it was being renovated.\n\nIt was excavated in 1933–35 and badly damaged by bombs in 1943. The great Venus painting was last restored in 2016.",
+    "la": "Per domum ad finem horti progredere. Ibi, in pariete postico, Venus in concha rosea ingenti super mare vehitur, comitantibus duobus Amoribus, quorum alter delphino insidet. Nihil gerit nisi ornamenta: monile, armillas, periscelides. Pictura tam lata est quam conclave et hortum parvum in prospectum maris aperti convertit.\n\nA sinistra Veneris pictor statuam Martis, amatoris eius, addidit, a dextra labrum fontis cum avibus, quasi in ipso horto starent. Circa hortum porticus columnarum striatarum currit; parietes post eam rubro et ochra lucent. Domus fortasse ad ramum Satriorum pertinebat, unius e familiis principibus Pompeiorum ultimis annis. Cum Vesuvius erupit, domus reficiebatur.\n\nAnnis MCMXXXIII–XXXV effossa est et anno MCMXLIII bombis graviter laesa. Magna pictura Veneris novissime anno MMXVI restituta est."
+   },
+   "more": {
+    "de": "Das Haus (II 3, 3), auch Haus des D. Lucretius Satrius Valens genannt, wurde 1933–35 und 1951–53 ausgegraben. Das Venusbild ist eine großformatige Gartenmalerei des Vierten Stils an der Südwand des Peristyls; zusammen mit Mars und dem Brunnenbecken erweitert es den realen Garten optisch in eine gemalte Landschaft. Bei den Luftangriffen von 1943 wurde das Haus beschädigt; die Restaurierung des Hauptbildes wurde 2016 abgeschlossen. Die Verbindung zu den Satriern stützt sich auf Wahlaufrufe an der Fassade.\n\nLiteratur: Wilhelmina F. Jashemski, The Gardens of Pompeii (1979); Pompei. Pitture e mosaici, Bd. III (1991); Paul Zanker, Pompeji. Stadtbild und Wohngeschmack (1995).",
+    "en": "The house (II 3, 3), also called the House of D. Lucretius Satrius Valens, was excavated in 1933–35 and 1951–53. The Venus picture is a large Fourth-Style garden painting on the south wall of the peristyle; together with Mars and the fountain basin it visually extends the real garden into a painted landscape. The house was damaged in the air raids of 1943; restoration of the main painting was completed in 2016. The link to the Satrii rests on electoral notices on the façade.\n\nFurther reading: Wilhelmina F. Jashemski, The Gardens of Pompeii (1979); Pompei. Pitture e mosaici, vol. III (1991); Paul Zanker, Pompeii: Public and Private Life (1998).",
+    "la": "Domus (II 3, 3), etiam domus D. Lucretii Satrii Valentis appellata, annis MCMXXXIII–XXXV et MCMLI–LIII effossa est. Pictura Veneris magna pictura hortensis stili quarti in pariete australi peristylii est; cum Marte et labro hortum verum in regionem pictam oculis extendit. Domus impetibus aeriis anni MCMXLIII laesa est; restitutio picturae principalis anno MMXVI perfecta est. Coniunctio cum Satriis programmatis electoralibus in fronte nititur.\n\nLibri: Wilhelmina F. Jashemski, The Gardens of Pompeii (1979); Pompei. Pitture e mosaici, vol. III (1991); Paul Zanker, Pompeji. Stadtbild und Wohngeschmack (1995)."
+   }
+  },
+  {
    "id": "herc-overlook",
    "site": "herculaneum",
    "address": "Rampa d'accesso",
    "coords": [
-    40.806,
-    14.3489
+    40.805912,
+    14.349028
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -1357,8 +1597,8 @@
    "site": "herculaneum",
    "address": "Antica spiaggia",
    "coords": [
-    40.8049,
-    14.3471
+    40.805759,
+    14.346066
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -1417,8 +1657,8 @@
    "site": "herculaneum",
    "address": "Terme Suburbane",
    "coords": [
-    40.8051,
-    14.348
+    40.805281,
+    14.346897
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1537,8 +1777,8 @@
    "site": "herculaneum",
    "address": "IV 21",
    "coords": [
-    40.8054,
-    14.3482
+    40.806255,
+    14.346975
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1597,8 +1837,8 @@
    "site": "herculaneum",
    "address": "IV 1–2",
    "coords": [
-    40.8054,
-    14.3477
+    40.806393,
+    14.346662
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1657,8 +1897,8 @@
    "site": "herculaneum",
    "address": "III 11",
    "coords": [
-    40.8058,
-    14.3472
+    40.806869,
+    14.346846
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1717,8 +1957,8 @@
    "site": "herculaneum",
    "address": "V 1",
    "coords": [
-    40.8057,
-    14.3476
+    40.806641,
+    14.347397
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1730,7 +1970,7 @@
       "en": "Entrance portal with Corinthian capitals of tufa",
       "la": "Ostium cum capitulis Corinthiis e tofo"
      },
-     "credit": "© Mentnafunangan"
+     "credit": "© Mentnafunangann"
     },
     {
      "src": "images/herc-samnite-house-2.jpg",
@@ -1777,8 +2017,8 @@
    "site": "herculaneum",
    "address": "VI 1–10",
    "coords": [
-    40.806,
-    14.3473
+    40.806186,
+    14.347901
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -1837,8 +2077,8 @@
    "site": "herculaneum",
    "address": "V 6–7",
    "coords": [
-    40.8061,
-    14.3477
+    40.806223,
+    14.347702
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1897,8 +2137,8 @@
    "site": "herculaneum",
    "address": "V 15–16",
    "coords": [
-    40.8064,
-    14.3476
+    40.806292,
+    14.348247
    ],
    "coordsVerified": true,
    "radius": 18,
@@ -1957,8 +2197,8 @@
    "site": "herculaneum",
    "address": "VI 21–24",
    "coords": [
-    40.8064,
-    14.347
+    40.806688,
+    14.348232
    ],
    "coordsVerified": true,
    "radius": 18,
@@ -2010,6 +2250,126 @@
     "de": "Der Bau an der Ecke von Cardo III und Decumanus Maximus wurde 1960–1961 ausgegraben. Lange als Curia gedeutet, wird er heute aufgrund der Inschrift als Sitz der Augustalen angesehen. Die Inschrift nennt Aulus Lucius Proculus und Aulus Lucius Iulianus als Stifter. Die beiden großen Herkules-Bilder im Vierten Stil sind das Hauptwerk der Ausmalung; Herkules als Stadtgründer war auch Namensgeber Herculaneums.\n\nPier Paolo Petrone und Kollegen beschrieben 2020 (New England Journal of Medicine) glasartiges Material im Schädel des Mannes als vitrifiziertes Hirngewebe. Eine Studie von Guido Giordano u. a. (Scientific Reports, 2025) argumentiert, dass Vitrifizierung eine kurzzeitige Hitze von über 510 °C und eine anschließende rasche Abkühlung voraussetzt, und schreibt sie einer heißen Aschewolke vor den eigentlichen pyroklastischen Strömen zu. Die Befunde sind Teil einer lebhaften Debatte über Temperaturen und Todesumstände in Herculaneum.\n\nLiteratur: Petrone u. a., NEJM 382 (2020); Giordano u. a., Scientific Reports (2025); Wallace-Hadrill 2011.",
     "en": "The building on the corner of Cardo III and the Decumanus Maximus was excavated in 1960–1961. Long interpreted as the curia, it is now considered the seat of the Augustales on the strength of its inscription, which names Aulus Lucius Proculus and Aulus Lucius Iulianus as donors. The two large Fourth Style paintings of Hercules are the centrepiece of the decoration; Hercules as founder also gave Herculaneum its name.\n\nIn 2020 Pier Paolo Petrone and colleagues (New England Journal of Medicine) described glassy material in the man’s skull as vitrified brain tissue. A study by Guido Giordano et al. (Scientific Reports, 2025) argues that vitrification requires brief heating above 510 °C followed by rapid cooling, and attributes it to a hot ash cloud preceding the main pyroclastic currents. These findings are part of a lively debate about temperatures and the circumstances of death at Herculaneum.\n\nFurther reading: Petrone et al., NEJM 382 (2020); Giordano et al., Scientific Reports (2025); Wallace-Hadrill 2011.",
     "la": "Aedificium in angulo cardinis III et decumani maximi annis MCMLX–MCMLXI effossum est. Diu ut curia interpretatum, hodie ob inscriptionem sedes Augustalium habetur, quae Aulum Lucium Proculum et Aulum Lucium Iulianum auctores nominat. Duae magnae picturae Herculis stilo quarto caput ornatus sunt; Hercules ut conditor etiam Herculaneo nomen dedit.\n\nPier Paolo Petrone et socii anno MMXX (New England Journal of Medicine) materiam vitream in calvaria viri ut cerebrum in vitrum versum descripserunt. Investigatio Guidonis Giordano et sociorum (Scientific Reports, MMXXV) contendit vitrificationem calorem brevem supra quingentos decem gradus Celsianos et refrigerationem celerem postea requirere, eamque nubi cineris ardenti ante flumina pyroclastica ipsa tribuit. Haec inventa ad vivam disputationem de caloribus et condicionibus mortis Herculanei pertinent.\n\nAd legendum: Petrone et al., NEJM 382 (2020); Giordano et al., Scientific Reports (2025); Wallace-Hadrill 2011."
+   }
+  },
+  {
+   "id": "herc-telephus-relief",
+   "site": "herculaneum",
+   "address": "Insula Orientalis I, 2–3",
+   "coords": [
+    40.805455,
+    14.347223
+   ],
+   "coordsVerified": true,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/herc-telephus-relief-1.jpg",
+     "caption": {
+      "de": "Das Atrium mit roten Säulen und Marmorscheiben (Oscilla, Kopien)",
+      "en": "The atrium with red columns and marble discs (oscilla, copies)",
+      "la": "Atrium cum columnis rubris et oscillis marmoreis (imitationibus)"
+     },
+     "credit": "© Norbert Nagel"
+    },
+    {
+     "src": "images/herc-telephus-relief-2.jpg",
+     "caption": {
+      "de": "Das Telephos-Relief: links Achilles beim Orakel, rechts heilt er Telephos (Original in Neapel)",
+      "en": "The Telephus relief: on the left Achilles at the oracle, on the right he heals Telephus (original in Naples)",
+      "la": "Anaglyphum Telephi: a sinistra Achilles apud oraculum, a dextra Telephum sanat (archetypum Neapoli)"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/herc-telephus-relief-3.jpg",
+     "caption": {
+      "de": "Herkules findet seinen Sohn Telephos, Wandbild aus dem Augusteum von Herculaneum (heute in Neapel)",
+      "en": "Hercules finds his son Telephus, wall painting from the Augusteum of Herculaneum (now in Naples)",
+      "la": "Hercules filium Telephum invenit, pictura ex Augusteo Herculanensi (nunc Neapoli)"
+     },
+     "credit": "© Stephen Chappell"
+    }
+   ],
+   "title": {
+    "de": "Haus des Telephos-Reliefs",
+    "en": "House of the Telephus Relief",
+    "la": "Domus anaglyphi Telephi"
+   },
+   "orientation": {
+    "de": "Am Südostrand der Stadt über der alten Küste, unterhalb der Terrasse des Nonius Balbus.",
+    "en": "On the south-eastern edge of the town above the old shoreline, below the Terrace of Nonius Balbus.",
+    "la": "In margine austro-orientali oppidi super litus antiquum, infra solarium Nonii Balbi."
+   },
+   "text": {
+    "de": "Treten Sie ins Atrium und schauen Sie nach oben: Zwischen roten Säulen hängen Marmorscheiben, Oscilla, mit Satyrn und Theatermasken. Sie drehten sich im Wind und fingen das Licht. Die heutigen Scheiben sind Kopien. Auch das Atrium selbst ist ungewöhnlich, mit Säulen an den Seiten wie in einem Gartenhof.\n\nMit rund 1800 Quadratmetern ist dies das zweitgrößte ausgegrabene Haus Herculaneums. Es lag am Rand der Stadt über dem Meer, mit Terrassen und einem prächtigen, mit farbigem Marmor verkleideten Saal. Sogar das Holzdach und die Decke dieses Saals hat man gefunden, vom Ausbruch auf den Strand geschleudert.\n\nSeinen Namen hat das Haus von einem Marmorrelief. Links befragt Achilles ein Orakel: Er wird Troja nur erreichen, wenn Telephos ihm den Weg zeigt. Rechts heilt Achilles den Telephos, den er selbst verwundet hatte, indem er Rost von seiner Lanze auf die Wunde schabt, denn nur die Waffe, die verletzt hatte, konnte heilen. Telephos war ein Sohn des Herkules, des sagenhaften Gründers von Herculaneum. Ein Wandbild aus dem Augusteum der Stadt, heute in Neapel, zeigt, wie Herkules das kleine Kind findet, das von einer Hirschkuh gesäugt wird.",
+    "en": "Step into the atrium and look up: between red columns hang marble discs, oscilla, carved with satyrs and theatre masks. They turned in the wind and caught the light. Today’s discs are copies. The atrium itself is unusual too, with columns along its sides like a garden courtyard.\n\nAt about 1,800 square metres, this is the second-largest house excavated in Herculaneum. It stood at the edge of the town above the sea, with terraces and a magnificent hall clad in coloured marble. Even the timber roof and ceiling of that hall have been found, hurled onto the beach by the eruption.\n\nThe house is named after a marble relief. On the left, Achilles consults an oracle: he will reach Troy only if Telephus shows him the way. On the right, Achilles heals Telephus, whom he himself had wounded, by scraping rust from his spear onto the wound, for only the weapon that had wounded could heal. Telephus was a son of Hercules, the legendary founder of Herculaneum. A wall painting from the town’s Augusteum, now in Naples, shows Hercules finding the infant, suckled by a doe.",
+    "la": "Ingredere atrium et suspice: inter columnas rubras oscilla marmorea pendent, satyris et personis scaenicis caelata. Vento versabantur et lucem capiebant. Quae hodie pendent, imitationes sunt. Etiam ipsum atrium insolitum est, columnis a lateribus ut in horto porticato.\n\nCirciter MDCCC metrorum quadratorum haec est secunda maxima domus Herculanei effossa. In margine oppidi super mare stabat, cum solariis et aula magnifica marmore colorato vestita. Etiam tectum ligneum et lacunar huius aulae reperta sunt, ab eruptione in litus proiecta.\n\nDomus nomen ab anaglypho marmoreo accepit. A sinistra Achilles oraculum consulit: Troiam non perventurum nisi Telepho duce. A dextra Achilles Telephum, quem ipse vulneraverat, sanat robiginem hastae in vulnus radendo, nam sola arma quae vulneraverant sanare poterant. Telephus filius Herculis erat, conditoris Herculanei fabulosi. Pictura ex Augusteo oppidi, nunc Neapoli, ostendit Herculem infantem invenientem, quem cerva lactat."
+   },
+   "more": {
+    "de": "Das Haus (Insula Orientalis I, 2–3) wurde 1934–36 unter Amedeo Maiuri ausgegraben. Maiuri bemerkte, dass hier das Säulenschema eines Peristyls erstmals auf ein Atrium übertragen wurde. Der Marmorsaal an der Südseite gehört zu den reichsten Ausstattungen Herculaneums; Dach und Hängedecke kamen bei Arbeiten des Herculaneum Conservation Project an der antiken Küste zutage. Das Relief aus pentelischem Marmor (52 × 120 cm, spätes 1. Jh. v. Chr.) war ursprünglich bemalt und hing wie ein Bild an der Wand. Das Herkules-Telephos-Fresko (MANN 9008) stammt aus dem sogenannten Augusteum (der früheren „Basilika“).\n\nLiteratur: Amedeo Maiuri, Ercolano. I nuovi scavi (1927–1958) (1958); Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Domenico Camardo, Mario Notomista, The Roof and Suspended Ceiling of the Marble Room in the House of the Telephus Relief, Journal of Roman Archaeology (2015).",
+    "en": "The house (Insula Orientalis I, 2–3) was excavated in 1934–36 under Amedeo Maiuri. Maiuri noted that here the columnar scheme of a peristyle was applied to an atrium for the first time. The marble hall on the south side is among the richest interiors in Herculaneum; its roof and suspended ceiling were found during work by the Herculaneum Conservation Project on the ancient shoreline. The relief of Pentelic marble (52 × 120 cm, late 1st century BC) was originally painted and hung on the wall like a picture. The fresco of Hercules and Telephus (MANN 9008) comes from the so-called Augusteum (formerly called the ‘Basilica’).\n\nFurther reading: Amedeo Maiuri, Ercolano. I nuovi scavi (1927–1958) (1958); Andrew Wallace-Hadrill, Herculaneum: Past and Future (2011); Domenico Camardo and Mario Notomista, ‘The roof and suspended ceiling of the marble room in the House of the Telephus Relief’, Journal of Roman Archaeology (2015).",
+    "la": "Domus (Insula Orientalis I, 2–3) annis MCMXXXIV–XXXVI duce Amedeo Maiuri effossa est. Maiuri animadvertit hic primum ordinem columnarum peristylii atrio adhibitum esse. Aula marmorea in latere australi inter ornatissima Herculanei est; tectum eius et lacunar pensile in operibus Herculaneum Conservation Project in litore antiquo reperta sunt. Anaglyphum marmoris Pentelici (52 × 120 cm, saeculi I a. Chr. n. exeuntis) olim pictum erat et ut tabula in pariete pendebat. Pictura Herculis et Telephi (MANN 9008) ex Augusteo quod dicitur (olim „basilica“ appellato) provenit.\n\nLibri: Amedeo Maiuri, Ercolano. I nuovi scavi (1958); Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Domenico Camardo, Mario Notomista, Journal of Roman Archaeology (2015)."
+   }
+  },
+  {
+   "id": "herc-boat-pavilion",
+   "site": "herculaneum",
+   "address": "Padiglione della Barca",
+   "coords": [
+    40.805314,
+    14.345671
+   ],
+   "coordsVerified": true,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/herc-boat-pavilion-1.jpg",
+     "caption": {
+      "de": "Amphoren verschiedener Herkunft",
+      "en": "Amphorae of different origins",
+      "la": "Amphorae variae originis"
+     },
+     "credit": "© Ad Meskens"
+    },
+    {
+     "src": "images/herc-boat-pavilion-2.jpg",
+     "caption": {
+      "de": "Das Boot, gefunden 1982 am antiken Strand",
+      "en": "The boat, found in 1982 on the ancient beach",
+      "la": "Navis, anno MCMLXXXII in litore antiquo reperta"
+     },
+     "credit": "© Ad Meskens"
+    },
+    {
+     "src": "images/herc-boat-pavilion-3.jpg",
+     "caption": {
+      "de": "Ankerstock aus Blei, gefunden im Meer vor den Bootshäusern; dahinter Ruder",
+      "en": "Lead anchor stock, found in the sea in front of the boat sheds; behind it, oars",
+      "la": "Robur ancorae plumbeum, in mari ante navalia repertum; post id remi"
+     },
+     "credit": "© Ad Meskens"
+    }
+   ],
+   "title": {
+    "de": "Bootspavillon",
+    "en": "Boat Pavilion",
+    "la": "Aedificium navis"
+   },
+   "orientation": {
+    "de": "Am Rand der antiken Uferzone, im Pavillon mit dem Glasdach.",
+    "en": "At the edge of the ancient shoreline, in the pavilion with the glass roof.",
+    "la": "In margine litoris antiqui, in aedificio tecto vitreo."
+   },
+   "text": {
+    "de": "Am 3. August 1982 tauchte vor den Vorstadtthermen der Kiel eines umgedrehten Bootes aus dem vulkanischen Schlamm auf. Er hatte dort 1903 Jahre gelegen. Das Boot ist über neun Meter lang und ähnelt einem modernen Ruderboot; drei Paar Ruderer bewegten es, ein Steuermann lenkte.\n\nHier liegt es in seinem eigenen Pavillon, verkohlt, aber so vollständig, dass man jede Spante und jede Planke sieht. Wer saß darin? Nach der neuesten Deutung war es ein Militärboot aus der Flotte, mit der Plinius der Ältere von Misenum aufbrach, um den Menschen an der Küste zu helfen. Nicht weit davon lag das Skelett eines Soldaten mit Schwert und Gürtel, vielleicht einer der Retter, die nicht mehr zurückkamen.\n\nUm das Boot herum liegen weitere Dinge aus dem Meer: Ruder, Seile, Angelhaken und Gewichte, Amphoren aus verschiedenen Gegenden des Mittelmeers und ein bleierner Ankerstock, gefunden im Wasser vor den Bootshäusern. Zusammen zeigen sie, wie eng diese Stadt mit dem Meer lebte. Im Antiquarium sind weitere Funde ausgestellt, darunter Holzmöbel, die den Ausbruch überstanden haben.",
+    "en": "On 3 August 1982, in front of the Suburban Baths, the keel of an upturned boat began to emerge from the volcanic mud. It had lain there for 1,903 years. The boat is over nine metres long and resembles a modern rowing boat; three pairs of oarsmen rowed it and a helmsman steered.\n\nHere it lies in its own pavilion, carbonised but so complete that you can see every rib and plank. Who was in it? The latest interpretation is that it was a military boat from the fleet with which Pliny the Elder set out from Misenum to help the people of the coast. Not far away lay the skeleton of a soldier with his sword and belt, perhaps one of the rescuers who never got back.\n\nAround the boat lie other things from the sea: oars, ropes, fishing hooks and weights, amphorae from different parts of the Mediterranean, and a lead anchor stock found in the water in front of the boat sheds. Together they show how closely this town lived with the sea. In the Antiquarium further finds are on display, among them wooden furniture that survived the eruption.",
+    "la": "Die III mensis Augusti anni MCMLXXXII ante thermas suburbanas carina navis eversae e limo vulcanio emergere coepit. Ibi annos MCMIII iacuerat. Navis plus quam novem metra longa est et scaphae hodiernae similis; tria paria remigum eam agebant, gubernator regebat.\n\nHic in suo aedificio iacet, carbonata sed tam integra ut omnes costas et tabulas videas. Quis in ea sedebat? Secundum interpretationem novissimam navis militaris erat ex classe qua Plinius Maior Miseno profectus est ut hominibus orae subveniret. Haud procul sceletus militis cum gladio et balteo iacebat, fortasse unius e servatoribus qui non redierunt.\n\nCirca navem alia ex mari iacent: remi, funes, hami et pondera, amphorae ex variis Maris Mediterranei regionibus, robur ancorae plumbeum in aqua ante navalia repertum. Simul ostendunt quam arte hoc oppidum cum mari vixerit. In Antiquario alia reperta exponuntur, inter ea supellex lignea quae eruptioni superfuit."
+   },
+   "more": {
+    "de": "Das Boot wurde im August 1982 gefunden, nachdem rund 20 Meter pyroklastisches Material bis auf die antike Küstenlinie abgetragen worden waren. Es lag kieloben; der Rumpf war von anderen Holzteilen durchschlagen. Eine erste Konservierung erfolgte 1982; 2008–09 wurden Glasfaser- und Silikonschichten dieser Behandlung entfernt und das Holz neu gefestigt. Seit 2009 ist es im Padiglione della Barca ausgestellt. Die Deutung als Militärboot der Flotte von Misenum ist eine Hypothese; sie stützt sich auch auf das 1982 gefundene Skelett eines Mannes mit Waffen, den F. Sirano als Offizier der Rettungsexpedition deutet.\n\nLiteratur: Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium und Padiglione della Barca (ercolano.cultura.gov.it); Plinius der Jüngere, Briefe 6,16.",
+    "en": "The boat was found in August 1982 after some 20 metres of pyroclastic material had been removed down to the ancient shoreline. It lay upside down, its hull broken through by other timbers. A first conservation took place in 1982; in 2008–09 the fibreglass and silicone layers of that treatment were removed and the wood consolidated anew. Since 2009 it has been on display in the Padiglione della Barca. Its identification as a military boat of the Misenum fleet is a hypothesis; it also rests on the skeleton of an armed man found in 1982, whom F. Sirano interprets as an officer of the rescue expedition.\n\nFurther reading: Andrew Wallace-Hadrill, Herculaneum: Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium and Boat Pavilion (ercolano.cultura.gov.it); Pliny the Younger, Letters 6.16.",
+    "la": "Navis mense Augusto anni MCMLXXXII reperta est, postquam circiter viginti metra materiae pyroclasticae usque ad litus antiquum remota sunt. Eversa iacebat, alveo aliis lignis perfracto. Prima conservatio anno MCMLXXXII facta est; annis MMVIII–IX strata vitri fibrosi et silicii illius curationis remota et lignum denuo firmatum est. Inde ab anno MMIX in aedificio navis exponitur. Navem militarem classis Misenensis fuisse coniectura est; nititur etiam sceleto viri armati anno MCMLXXXII reperto, quem F. Sirano praefectum expeditionis subsidiariae fuisse putat.\n\nLibri: Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium et aedificium navis (ercolano.cultura.gov.it); Plinius Minor, Epistulae 6,16."
    }
   }
  ]
