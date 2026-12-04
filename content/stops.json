@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "languages": [
   "de",
   "en",
@@ -37,8 +37,8 @@
    "site": "pompeii",
    "address": "Porta Marina",
    "coords": [
-    40.748607,
-    14.483162
+    40.748626,
+    14.483131
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -337,8 +337,8 @@
    "site": "pompeii",
    "address": "VII 12, 18",
    "coords": [
-    40.750428,
-    14.486837
+    40.750425,
+    14.486781
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -397,8 +397,8 @@
    "site": "pompeii",
    "address": "VII 1, 8",
    "coords": [
-    40.74987,
-    14.487358
+    40.749927,
+    14.487388
    ],
    "coordsVerified": true,
    "radius": 30,
@@ -457,8 +457,8 @@
    "site": "pompeii",
    "address": "VI 8, 3",
    "coords": [
-    40.75085,
-    14.48376
+    40.750937,
+    14.483755
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1057,8 +1057,8 @@
    "site": "pompeii",
    "address": "I 6, 7",
    "coords": [
-    40.750411,
-    14.48915
+    40.750369,
+    14.489155
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1117,8 +1117,8 @@
    "site": "pompeii",
    "address": "I 8, 8",
    "coords": [
-    40.751038,
-    14.490227
+    40.750934,
+    14.49023
    ],
    "coordsVerified": true,
    "radius": 12,
@@ -1417,8 +1417,8 @@
    "site": "pompeii",
    "address": "Regio V, Via del Vesuvio",
    "coords": [
-    40.753005,
-    14.48434
+    40.752966,
+    14.486178
    ],
    "coordsVerified": false,
    "radius": 25,
@@ -1477,8 +1477,8 @@
    "site": "pompeii",
    "address": "II 3, 3",
    "coords": [
-    40.752177,
-    14.492718
+    40.752068,
+    14.492773
    ],
    "coordsVerified": false,
    "radius": 25,
@@ -1657,8 +1657,8 @@
    "site": "herculaneum",
    "address": "Terme Suburbane",
    "coords": [
-    40.805281,
-    14.346897
+    40.805209,
+    14.346883
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1717,8 +1717,8 @@
    "site": "herculaneum",
    "address": "Terrazza di M. Nonio Balbo",
    "coords": [
-    40.8052,
-    14.3474
+    40.805309,
+    14.346786
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -2257,8 +2257,8 @@
    "site": "herculaneum",
    "address": "Insula Orientalis I, 2–3",
    "coords": [
-    40.805443,
-    14.347236
+    40.805447,
+    14.347239
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -2317,8 +2317,8 @@
    "site": "herculaneum",
    "address": "Padiglione della Barca",
    "coords": [
-    40.805314,
-    14.345671
+    40.805317,
+    14.345784
    ],
    "coordsVerified": true,
    "radius": 25,
