@@ -1300,7 +1300,7 @@
     40.750538,
     14.484052
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -1360,7 +1360,7 @@
     40.751782,
     14.483759
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -1420,7 +1420,7 @@
     40.752966,
     14.486178
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -1480,7 +1480,7 @@
     40.752068,
     14.492773
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
@@ -2380,7 +2380,7 @@
     40.805989,
     14.346433
    ],
-   "coordsVerified": false,
+   "coordsVerified": true,
    "radius": 25,
    "images": [
     {
