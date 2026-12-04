@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "languages": [
   "de",
   "en",
@@ -1777,8 +1777,8 @@
    "site": "herculaneum",
    "address": "IV 21",
    "coords": [
-    40.806255,
-    14.346975
+    40.805563,
+    14.346973
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1837,8 +1837,8 @@
    "site": "herculaneum",
    "address": "IV 1–2",
    "coords": [
-    40.806393,
-    14.346662
+    40.805771,
+    14.346777
    ],
    "coordsVerified": true,
    "radius": 20,
@@ -1897,8 +1897,8 @@
    "site": "herculaneum",
    "address": "III 11",
    "coords": [
-    40.806869,
-    14.346846
+    40.806202,
+    14.347069
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -1957,8 +1957,8 @@
    "site": "herculaneum",
    "address": "V 1",
    "coords": [
-    40.806641,
-    14.347397
+    40.806075,
+    14.347488
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -2017,8 +2017,8 @@
    "site": "herculaneum",
    "address": "VI 1–10",
    "coords": [
-    40.806186,
-    14.347901
+    40.806286,
+    14.347495
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -2078,7 +2078,7 @@
    "address": "V 6–7",
    "coords": [
     40.806223,
-    14.347702
+    14.347752
    ],
    "coordsVerified": true,
    "radius": 15,
@@ -2197,8 +2197,8 @@
    "site": "herculaneum",
    "address": "VI 21–24",
    "coords": [
-    40.806688,
-    14.348232
+    40.806811,
+    14.347835
    ],
    "coordsVerified": true,
    "radius": 18,
@@ -2257,8 +2257,8 @@
    "site": "herculaneum",
    "address": "Insula Orientalis I, 2–3",
    "coords": [
-    40.805455,
-    14.347223
+    40.805443,
+    14.347236
    ],
    "coordsVerified": true,
    "radius": 25,
@@ -2370,6 +2370,66 @@
     "de": "Das Boot wurde im August 1982 gefunden, nachdem rund 20 Meter pyroklastisches Material bis auf die antike Küstenlinie abgetragen worden waren. Es lag kieloben; der Rumpf war von anderen Holzteilen durchschlagen. Eine erste Konservierung erfolgte 1982; 2008–09 wurden Glasfaser- und Silikonschichten dieser Behandlung entfernt und das Holz neu gefestigt. Seit 2009 ist es im Padiglione della Barca ausgestellt. Die Deutung als Militärboot der Flotte von Misenum ist eine Hypothese; sie stützt sich auch auf das 1982 gefundene Skelett eines Mannes mit Waffen, den F. Sirano als Offizier der Rettungsexpedition deutet.\n\nLiteratur: Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium und Padiglione della Barca (ercolano.cultura.gov.it); Plinius der Jüngere, Briefe 6,16.",
     "en": "The boat was found in August 1982 after some 20 metres of pyroclastic material had been removed down to the ancient shoreline. It lay upside down, its hull broken through by other timbers. A first conservation took place in 1982; in 2008–09 the fibreglass and silicone layers of that treatment were removed and the wood consolidated anew. Since 2009 it has been on display in the Padiglione della Barca. Its identification as a military boat of the Misenum fleet is a hypothesis; it also rests on the skeleton of an armed man found in 1982, whom F. Sirano interprets as an officer of the rescue expedition.\n\nFurther reading: Andrew Wallace-Hadrill, Herculaneum: Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium and Boat Pavilion (ercolano.cultura.gov.it); Pliny the Younger, Letters 6.16.",
     "la": "Navis mense Augusto anni MCMLXXXII reperta est, postquam circiter viginti metra materiae pyroclasticae usque ad litus antiquum remota sunt. Eversa iacebat, alveo aliis lignis perfracto. Prima conservatio anno MCMLXXXII facta est; annis MMVIII–IX strata vitri fibrosi et silicii illius curationis remota et lignum denuo firmatum est. Inde ab anno MMIX in aedificio navis exponitur. Navem militarem classis Misenensis fuisse coniectura est; nititur etiam sceleto viri armati anno MCMLXXXII reperto, quem F. Sirano praefectum expeditionis subsidiariae fuisse putat.\n\nLibri: Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Parco Archeologico di Ercolano, Antiquarium et aedificium navis (ercolano.cultura.gov.it); Plinius Minor, Epistulae 6,16."
+   }
+  },
+  {
+   "id": "herc-albergo",
+   "site": "herculaneum",
+   "address": "Insula III, 1–2, 18–19",
+   "coords": [
+    40.805989,
+    14.346433
+   ],
+   "coordsVerified": false,
+   "radius": 25,
+   "images": [
+    {
+     "src": "images/herc-albergo-1.jpg",
+     "caption": {
+      "de": "Blick von der Küstenseite über das Südende der Stadt",
+      "en": "View from the shore side across the southern end of the town",
+      "la": "Prospectus a litore in extremam oppidi partem australem"
+     },
+     "credit": "© tm"
+    },
+    {
+     "src": "images/herc-albergo-2.jpg",
+     "caption": {
+      "de": "Der große Gartenhof mit Säulen aus Ziegel und Tuff, heute mit Obstbäumen",
+      "en": "The large garden court with columns of brick and tufa, now with fruit trees",
+      "la": "Hortus magnus cum columnis e latere et tofo, nunc arboribus fructiferis consitus"
+     },
+     "credit": "© Mentnafunangann"
+    },
+    {
+     "src": "images/herc-albergo-3.jpg",
+     "caption": {
+      "de": "Ein Wohnraum mit Wandmalerei in Grün und Blau",
+      "en": "A living room with wall painting in green and blue",
+      "la": "Conclave cum pictura parietis viridi et caerulea"
+     },
+     "credit": "© Mentnafunangann"
+    }
+   ],
+   "title": {
+    "de": "Haus des Gasthofs (Casa dell’Albergo)",
+    "en": "House of the Inn (Casa dell’Albergo)",
+    "la": "Domus Deversorii (Casa dell’Albergo)"
+   },
+   "orientation": {
+    "de": "Am unteren Ende des Cardo III, am Südrand der Stadt über der alten Küste.",
+    "en": "At the lower end of Cardo III, on the southern edge of the town above the old shoreline.",
+    "la": "In imo cardine III, in margine australi oppidi super litus antiquum."
+   },
+   "text": {
+    "de": "Dies war das größte Haus Herculaneums: rund 2150 Quadratmeter, fast das ganze Südende eines Häuserblocks, mit Blick über das Meer. Gebaut wurde es unter Kaiser Augustus, gegen Ende des 1. Jahrhunderts v. Chr.\n\nSeinen Namen verdankt es einem Irrtum. Die Ausgräber der 1920er-Jahre sahen rund dreißig Räume, mehrere Gärten und ein eigenes Bad und hielten das Ganze für einen Gasthof. Heute gilt es als privater Wohnsitz, einer der reichsten der Stadt.\n\nMittelpunkt ist der große Gartenhof. Seine Säulen sind aus Tuffstein und Ziegelbändern gemauert und waren einst verputzt und bemalt. Heute stehen dort wieder Obstbäume; Untersuchungen von Pflanzenresten helfen zu klären, was hier in römischer Zeit wuchs. In den Wohnräumen sind Reste von Wandmalerei in Grün und Blau erhalten.\n\nNach dem Erdbeben von 62 n. Chr. wurden Bau und Ausstattung erneuert. Der Südflügel über der Küstenmauer, wo Terrassen zum Meer lagen, ist heute stark zerstört, und das private Bad ist nicht zugänglich.",
+    "en": "This was the largest house in Herculaneum: about 2,150 square metres, almost the whole southern end of a block, with a view over the sea. It was built under the emperor Augustus, towards the end of the 1st century BC.\n\nIts name comes from a mistake. The excavators of the 1920s saw some thirty rooms, several gardens and a bath suite of its own, and took the whole for an inn. Today it is regarded as a private residence, one of the richest in the town.\n\nAt its heart lies the large garden court. Its columns are built of tufa with bands of brick, and were once plastered and painted. Today fruit trees grow there again; studies of plant remains help to establish what grew here in Roman times. In the living rooms, remains of wall painting in green and blue survive.\n\nAfter the earthquake of AD 62, the building and its decoration were renewed. The south wing above the sea wall, where terraces looked out over the sea, is now badly ruined, and the private baths are closed to visitors.",
+    "la": "Haec maxima domus Herculanei erat: circiter MMCL metra quadrata, fere tota pars australis insulae, cum prospectu maris. Sub Augusto imperatore aedificata est, exeunte saeculo I a. Chr. n.\n\nNomen errori debet. Effossores annorum MCMXX circiter triginta conclavia, plures hortos et balneum proprium viderunt et totum deversorium esse putaverunt. Hodie domus privata habetur, una ex ditissimis oppidi.\n\nIn medio est hortus magnus. Columnae eius e tofo cum fasciis laterum structae sunt et olim tectorio pictae. Hodie ibi rursus arbores fructiferae stant; investigationes reliquiarum plantarum explicare iuvant quid hic aetate Romana creverit. In conclavibus reliquiae picturae viridis et caeruleae servatae sunt.\n\nPost terrae motum anni LXII p. Chr. n. aedificium et ornatus renovata sunt. Ala australis super murum litoris, ubi solaria ad mare spectabant, nunc graviter diruta est, et balneum privatum non patet."
+   },
+   "more": {
+    "de": "Die Casa dell’Albergo (Insula III, 1–2, 18–19) wurde 1928–29 und in den folgenden Jahren unter Amedeo Maiuri ausgegraben; der Haupteingang liegt bei III 19 am Cardo IV. Das Haus entstand in augusteischer Zeit und wurde nach dem Erdbeben von 62 n. Chr. umgebaut. Wallace-Hadrill zählt rund dreißig Räume, deren Zahl und Ausdehnung unsicher bleiben, weil der Teil über der Küstenmauer zerstört ist. Das Bad mit seinen Malereien wurde 2013 neu untersucht. Maiuris Deutung als Herberge beruhte auf Größe, Raumzahl und Bad; die Forschung sieht darin heute meist eine Domus der Oberschicht. Die Gärten des Hauses sind Gegenstand einer archäobotanischen Fallstudie.\n\nLiteratur: Amedeo Maiuri, Ercolano. I nuovi scavi (1927–1958) (1958); Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Riccardo Helg, Angelalea Malgieri, Chiara Pascucci, Le pitture del settore termale della Casa dell’Albergo a Ercolano: osservazioni preliminari (2013); Chiara Romano, Els jardins de la ciutat romana d’Herculà. La Casa dell’Albergo, Quaderns Agraris 56–57 (2024–25).",
+    "en": "The Casa dell’Albergo (Insula III, 1–2, 18–19) was excavated from 1928–29 onwards under Amedeo Maiuri; the main entrance is at III 19 on Cardo IV. The house dates from the Augustan period and was remodelled after the earthquake of AD 62. Wallace-Hadrill counts about thirty rooms, though their number and extent remain uncertain because the part above the sea wall is ruined. The bath suite and its paintings were re-examined in 2013. Maiuri’s reading as an inn rested on its size, number of rooms and bath; scholars now mostly see it as an elite domus. The gardens of the house are the subject of an archaeobotanical case study.\n\nFurther reading: Amedeo Maiuri, Ercolano. I nuovi scavi (1927–1958) (1958); Andrew Wallace-Hadrill, Herculaneum: Past and Future (2011); Riccardo Helg, Angelalea Malgieri and Chiara Pascucci, ‘Le pitture del settore termale della Casa dell’Albergo a Ercolano: osservazioni preliminari’ (2013); Chiara Romano, ‘Els jardins de la ciutat romana d’Herculà. La Casa dell’Albergo’, Quaderns Agraris 56–57 (2024–25).",
+    "la": "Casa dell’Albergo (Insula III, 1–2, 18–19) inde ab annis MCMXXVIII–XXIX duce Amedeo Maiuri effossa est; aditus principalis est ad III 19 in cardine IV. Domus aetate Augustea orta est et post terrae motum anni LXII p. Chr. n. reficta. Wallace-Hadrill circiter triginta conclavia numerat, quorum numerus et amplitudo incerta manent, quia pars super murum litoris diruta est. Balneum cum picturis anno MMXIII denuo investigatum est. Interpretatio Maiuri, deversorium fuisse, magnitudine, numero conclavium et balneo nitebatur; docti nunc plerumque domum hominum primariorum esse censent. Horti domus argumentum studii archaeobotanici sunt.\n\nLibri: Amedeo Maiuri, Ercolano. I nuovi scavi (1958); Andrew Wallace-Hadrill, Herculaneum. Past and Future (2011); Riccardo Helg, Angelalea Malgieri, Chiara Pascucci, Le pitture del settore termale della Casa dell’Albergo a Ercolano (2013); Chiara Romano, Quaderns Agraris 56–57 (2024–25)."
    }
   }
  ]
